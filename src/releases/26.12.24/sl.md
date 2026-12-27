@@ -1,12 +1,12 @@
 ---
-title: "Uporabniške pravice so zdaj neprebojne"
-description: "Varnostna posodobitev za podjeme z več kot enim uporabnikom. Omejitve, ki jih določite za vsakega uporabnika, se zdaj vsakič preverijo dvakrat, ne glede na to, po kateri poti zahteva pride do Managerja."
-sourceHash: "93a2a8faa6e4"
+title: "Uporabniške pravice se zdaj uveljavljajo na več mestih kot prej"
+description: "Varnostna posodobitev za podjeme z več kot enim uporabnikom. Na več mestih se je Manager zanašal na to, da uporabniku ne ponudi tistega, česar ne sme početi. Zdaj omejitve, ki ste jih določili, preveri še enkrat, ko zahteva prispe."
 labels:
   "Delete": "Zbriši"
   "Users": "Uporabniki"
+sourceHash: "097f54acedef"
 ---
-Če Manager delite z zaposlenimi ali računovodjo, vi odločate, kaj sme vsak od njih videti in početi. Ta izdaja poskrbi, da te omejitve držijo v vsakem primeru, ne le na zaslonih, ki jih ljudje običajno uporabljajo.
+Če Manager delite z zaposlenimi ali računovodjo, vi odločate, kaj sme vsak od njih videti in početi. Ta izdaja zapira več vrzeli, pri katerih so te omejitve držale na zaslonih, ki jih ljudje običajno uporabljajo, ne pa tudi pri zahtevi, poslani neposredno Managerju.
 
 Po posodobitvi ni nič videti drugače in nihče ne izgubi dostopa, ki ste mu ga dodelili.
 
@@ -20,14 +20,14 @@ Kadar uporabnik nečesa ne sme storiti, mu Manager tega ne ponudi: zavihka ni al
 
 Toda odločnemu človeku z nekaj tehničnega znanja gumbov ni treba uporabljati. Managerju je lahko poslal zahtevo, ki mu je Manager nikoli ni ponudil. Na več mestih se je Manager zanašal na to, da gumba ni, in ni še enkrat vprašal, ali uporabnik to sme.
 
-Zdaj vpraša vedno. Predstavljajte si, da se vstopnica ne preveri le pri blagajni, ampak tudi pri vhodu v dvorano.
+Na teh mestih zdaj vpraša. Predstavljajte si, da se vstopnica ne preveri le pri blagajni, ampak tudi pri vhodu v dvorano.
 
-## Kaj se zdaj preveri vsakič
+## Kaj se zdaj preveri
 
 - **Brisanje.** Brišejo lahko samo uporabniki, ki ste jim brisanje dovolili. To velja za posamezne zapise, za brisanje več zapisov hkrati in za odstranjevanje prilog.
 - **Ustvarjanje.** Uporabnik, ki sme urejati obstoječe zapise, ne sme pa ustvarjati novih, zapisa ne more ustvariti skozi stranska vrata.
 - **Vsak na svojem področju.** Pravice za eno vrsto zapisov ni mogoče uporabiti za spreminjanje druge vrste. Uporabnik, ki sme urejati samo izdane račune, prek zaslona računa ne more do strank, nastavitev ali česarkoli drugega.
-- **Ogled.** Zasloni, ki si jih uporabnik ne sme ogledati, so zavrnjeni v vsaki obliki, tudi deli strani, ki jih Manager naloži posebej.
+- **Ogled.** Zaslon, ki si ga uporabnik ne sme ogledati, je zdaj zavrnjen tudi, kadar je zahtevan le njegov del, na primer deli strani, ki jih Manager naloži posebej.
 - **Pravi podjem.** Uporabnik lahko dela samo v podjemih, ki ste mu jih dodelili.
 
 Enaka pravila veljajo za dostopne žetone, ki jih uporabljajo drugi programi.

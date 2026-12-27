@@ -1,7 +1,6 @@
 ---
-title: "Ennen laskua liikkuneet tavarat pysyvät nyt aina näkyvissä"
+title: "Ennen laskua liikkuneet tavarat saavat omat sarakkeensa"
 description: "Kaksi uutta saraketta näyttää, mitä olet toimittanut mutta et vielä laskuttanut, ja mitä olet vastaanottanut mutta mistä sinua ei ole vielä laskutettu. Tilaukset saavat yhden selkeän tilan. Ja 62 kielen käännökset siistittiin."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 tuolia (varastonimike)"
   "10 hours of consulting": "10 tuntia konsultointia"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Valmis"
   "Cancelled": "Peruutettu"
   "Delivered": "Toimitettu"
+sourceHash: "0f3c444257a7"
 ---
 Tosielämässä tavarat liikkuvat usein ennen papereita. Annat tuolit asiakkaalle tänään ja laskutat kuun lopussa. Toimittaja tuo lavan, ja lasku seuraa viikkoa myöhemmin.
 
-Manager on aina kirjannut tämän oikein. Sen *näyttämisessä* se ei kuitenkaan ollut hyvä. Tämä julkaisu korjaa asian.
+Manager kirjasi tämän jo ennestään oikein. Sen *näyttämisessä* se ei kuitenkaan ollut hyvä. Tämä julkaisu korjaa asian.
 
 ## Kaksi uutta saraketta tavaroille, joilla ei ole laskua
 
@@ -71,7 +71,7 @@ Manager on aina kirjannut tämän oikein. Sen *näyttämisessä* se ei kuitenkaa
 
 Ota ne käyttöön painikkeella `Edit columns`. Napsauta mitä tahansa lukua, niin näet, mitkä asiakkaat, toimittajat ja nimikkeet sen takana ovat, ja napsauta uudelleen, niin itse asiakirjat avautuvat.
 
-**Miksi tämä on parempi:** juuri nämä tavarat unohtuvat. Varastosta ilman laskua lähtenyt tavara on rahaa, jota et ole vielä pyytänyt. Ilman laskua saapunut tavara on lasku, joka on tulossa. Nyt kummallakin on luku, jonka näet yhdellä silmäyksellä, ja luettelo, jonka voit käydä läpi.
+**Miksi tämä on parempi:** nämä ovat ne tavarat, jotka unohtuvat helposti. Varastosta ilman laskua lähtenyt tavara on rahaa, jota et ole vielä pyytänyt. Ilman laskua saapunut tavara on lasku, joka on tulossa. Nyt kummallakin on luku, jonka näet yhdellä silmäyksellä, ja luettelo, jonka voit käydä läpi.
 
 ## Se, mitä olet vielä velkaa, ei enää jää piiloon
 
@@ -119,7 +119,7 @@ Katso ero itse:
 
 <div data-widget="order-status"></div>
 
-Tavaratilauksen tila on `Completed` heti, kun jokainen sen nimike on laskutettu *tai* toimitettu, kumpi vain tapahtuu ensin. Se voi kuulostaa aikaiselta, mutta se on tarkoituksellista. Tilaus on lupaus. Kun laskutat tai toimitat, lupauksesta on tullut jotakin todellista, ja Manager seuraa sitä puolestasi asiakkaan kohdalla: sarakkeessa `Qty to deliver`, jos laskutit ensin, ja sarakkeessa `Qty to invoice`, jos toimitit ensin. Mikään ei pääse livahtamaan ohi.
+Tavaratilauksen tila on `Completed` heti, kun jokainen sen nimike on laskutettu *tai* toimitettu, kumpi vain tapahtuu ensin. Se voi kuulostaa aikaiselta, mutta se on tarkoituksellista. Tilaus on lupaus. Kun laskutat tai toimitat, lupauksesta on tullut jotakin todellista, ja Manager seuraa sitä puolestasi asiakkaan kohdalla: sarakkeessa `Qty to deliver`, jos laskutit ensin, ja sarakkeessa `Qty to invoice`, jos toimitit ensin. Kummassakin tapauksessa se pysyy näkyvissä.
 
 ::: action
 Jos olet tallentanut tarkennetun haun, joka etsii tilauksia vanhalla tilalla `Delivered`, avaa se ja tarkista, että se näyttää edelleen sen, mitä odotat.
@@ -133,4 +133,4 @@ Manageria kääntävät vapaaehtoiset eri puolilla maailmaa. Vuosien varrella ol
 
 Kävimme läpi kaikki 62 kieltä ja siivosimme nämä pois. Yhtään sanamuotoa ei muutettu. Jos nimi oli päätynyt väärälle kielelle, se näytetään englanniksi, kunnes kääntäjä täydentää sen. Myös uusi nimi `Qty awaiting invoice` on toistaiseksi englanniksi.
 
-Tästä eteenpäin automaattinen tarkistus estää tällaisia kauneusvirheitä pääsemästä julkaisuun uudelleen.
+Automaattinen tarkistus etsii nyt tällaisia kauneusvirheitä aina, kun Managerin uutta versiota kootaan.

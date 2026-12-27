@@ -1,7 +1,6 @@
 ---
-title: "Drošāka pieteikšanās un Manager, kas arī slodzes laikā darbojas raiti"
-description: "Iziešana un paroles maiņa tagad attiecas uz visām ierīcēm, kurās esat pieteicies. Un, kad cita programma sūta Manager pieprasījumu straumi, cilvēkiem, kas ar to strādā, vairs nav jāgaida."
-sourceHash: "61c35f61ac2b"
+title: "Drošāka pieteikšanās, un aizņemtas programmas mazāk bremzē Manager"
+description: "Iziešana un paroles maiņa tagad attiecas uz visām ierīcēm, kurās esat pieteicies. Un, kad cita programma sūta Manager pieprasījumu straumi, šie pieprasījumi tagad gaida savu kārtu, tāpēc cilvēki, kas strādā ar Manager, tiek kavēti mazāk."
 strings:
   "A copy of the laptop's login": "Klēpjdatora pieteikšanās kopija"
   "Before": "Iepriekš"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Jūs esat pieteicies trīs ierīcēs"
 labels:
   "Logout": "Iziet"
+sourceHash: "3e71089c334a"
 ---
-Trīs uzlabojumi uzņēmumiem, kas Manager lieto tiešsaistē: mākoņa versijā un servera versijā. Divi padara jūsu pieteikšanos drošāku. Trešais gādā, lai Manager cilvēkiem darbotos raiti arī tad, kad ar to rosās citas programmas.
+Trīs uzlabojumi uzņēmumiem, kas Manager lieto tiešsaistē: mākoņa versijā un servera versijā. Divi padara jūsu pieteikšanos drošāku. Trešais nozīmē, ka cilvēki tiek kavēti mazāk, kamēr ar Manager rosās citas programmas.
 
-## Paroles maiņa aizsargā visas ierīces
+## Paroles maiņa izraksta jūs no pārējām ierīcēm
 
 Parasti paroli maina tad, kad ir bažas, ka to zina vēl kāds. Līdz šim paroles maiņa nekādi neskāra tos, kas jau bija pieteikušies. Viņi vienkārši palika sistēmā.
 
@@ -56,14 +56,14 @@ Poga `Logout` tagad atceļ jūsu pieteikšanos pašā Manager, nevis tikai pārl
 
 Iepriekš pārlūkprogramma aizmirsa, ka esat pieteicies, taču Manager joprojām būtu pieņēmis to pašu pieteikšanos, ja kādam būtu izdevies to nokopēt. Tas prasīja pūles un ļaunu nolūku, taču koplietotā vai aizlienētā datorā tieši to jūs gribat izslēgt. Tagad tas ir izslēgts: kad esat izgājis, šī pieteikšanās ir beigusies visur.
 
-## Manager darbojas raiti arī tad, kad citas programmas ir aizņemtas
+## Aizņemtas programmas mazāk bremzē Manager
 
 Daudzi uzņēmumi savieno Manager ar citu programmatūru: interneta veikalu, kas veido rēķinus, vai skriptu, kas naktī importē bankas transakcijas. Šīs programmas var sūtīt pieprasījumus daudz ātrāk, nekā cilvēks spēj klikšķināt.
 
-Mainījušās divas lietas, lai cilvēki, kas strādā ar Manager, to nejustu:
+Mainījušās divas lietas, lai cilvēki, kas strādā ar Manager, to justu mazāk:
 
-- **Programmu pieprasījumi gaida savu kārtu.** Ja programma sūta vairāk, nekā serveris spēj apstrādāt vienlaikus, liekie pieprasījumi gaida īsā rindā. Programma atbildes vienkārši saņem mazliet vēlāk. Cilvēki, kas Manager lieto pārlūkprogrammā, šajā rindā nekad negaida.
-- **Programmas tiek atpazītas ātrāk.** Paroles pārbaude ir lēna ar nolūku, lai minēšana būtu bezcerīga. Agrāk programmai šī pārbaude bija jāiziet katrā atsevišķā pieprasījumā. Tagad Manager atceras programmu, kuru jau ir ielaidis, tāpēc pārbaude notiek vienreiz. Nepareizas paroles joprojām tiek pārbaudītas pilnībā, katru reizi.
+- **Programmu pieprasījumi gaida savu kārtu.** Ja programma sūta vairāk, nekā serveris spēj apstrādāt vienlaikus, liekie pieprasījumi gaida īsā rindā. Programma atbildes vienkārši saņem mazliet vēlāk. Cilvēki, kas Manager lieto pārlūkprogrammā, šajā rindā negaida.
+- **Programmas tiek atpazītas ātrāk.** Paroles pārbaude ir lēna ar nolūku, lai palēninātu ikvienu, kas mēģina paroli uzminēt. Agrāk programmai šī pārbaude bija jāiziet katrā atsevišķā pieprasījumā. Tagad Manager atceras programmu, kuru jau ir ielaidis, tāpēc pārbaude notiek vienreiz. Nepareizas paroles joprojām tiek pārbaudītas pilnībā, katru reizi.
 
 **Kāpēc tas ir svarīgi:** nakts imports vai noslogota integrācija nekad nedrīkst būt iemesls, kāpēc jūsu ekrāns šķiet lēns.
 

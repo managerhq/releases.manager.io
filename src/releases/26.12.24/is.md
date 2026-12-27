@@ -1,12 +1,12 @@
 ---
-title: "Aðgangsheimildir notenda eru nú vatnsheldar"
-description: "Öryggisuppfærsla fyrir fyrirtæki með fleiri en einn notanda. Mörkin sem þú setur hverjum notanda eru nú sannreynd í hvert einasta skipti, sama hvaða leið beiðni berst til Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Aðgangsheimildum notenda er nú framfylgt á fleiri stöðum"
+description: "Öryggisuppfærsla fyrir fyrirtæki með fleiri en einn notanda. Á nokkrum stöðum treysti Manager á að bjóða notanda ekki það sem hann má ekki gera. Nú athugar Manager mörkin sem þú settir aftur þegar beiðnin berst."
 labels:
   "Delete": "Eyða"
   "Users": "Notendur"
+sourceHash: "097f54acedef"
 ---
-Ef þú deilir Manager með starfsfólki eða bókara ákveður þú hvað hver og einn má sjá og gera. Þessi útgáfa tryggir að þau mörk haldi við allar aðstæður, ekki aðeins á þeim skjám sem fólk notar venjulega.
+Ef þú deilir Manager með starfsfólki eða bókara ákveður þú hvað hver og einn má sjá og gera. Þessi útgáfa lokar nokkrum glufum þar sem þau mörk héldu á þeim skjám sem fólk notar venjulega, en ekki gagnvart beiðni sem send var beint til Manager.
 
 Ekkert lítur öðruvísi út eftir uppfærsluna og enginn missir aðgang sem honum var veittur.
 
@@ -20,14 +20,14 @@ Ef þú keyrir þjónustuútgáfuna og ert með notendur með takmarkaðan aðga
 
 En einbeitt manneskja með einhverja tækniþekkingu þarf ekki að nota hnappana. Hún gat sent Manager beiðni sem henni var aldrei boðið upp á. Á nokkrum stöðum treysti Manager á að hnappinn vantaði og spurði ekki aftur hvort notandinn hefði leyfi.
 
-Nú er alltaf spurt. Hugsaðu þér að miðinn sé skoðaður við dyrnar líka, ekki bara í miðasölunni.
+Á þeim stöðum er nú spurt. Hugsaðu þér að miðinn sé skoðaður við dyrnar líka, ekki bara í miðasölunni.
 
-## Hvað er nú athugað í hvert skipti
+## Hvað er nú athugað
 
 - **Eyðing.** Aðeins notendur sem þú hefur leyft að eyða geta eytt. Þetta nær til stakra skráninga, eyðingar á mörgum í einu og þess að fjarlægja viðhengi.
 - **Stofnun.** Notandi sem má breyta skráningum sem fyrir eru, en ekki stofna nýjar, getur ekki stofnað skráningu bakdyramegin.
 - **Hver á sínu sviði.** Heimild fyrir eina tegund skráninga er ekki hægt að nota til að breyta annarri tegund. Notandi sem má aðeins breyta sölureikningum kemst ekki í viðskiptamenn, stillingar eða neitt annað í gegnum reikningsskjáinn.
-- **Skoðun.** Skjám sem notandi má ekki skoða er hafnað í hvaða mynd sem er, líka þeim hlutum síðu sem Manager sækir sérstaklega.
+- **Skoðun.** Skjá sem notandi má ekki skoða er nú einnig hafnað þegar aðeins er beðið um hluta hans, til dæmis þá hluta síðu sem Manager sækir sérstaklega.
 - **Rétta fyrirtækið.** Notandi getur aðeins unnið í þeim fyrirtækjum sem þú hefur úthlutað honum.
 
 Sömu reglur gilda um aðgangslykla sem önnur forrit nota.

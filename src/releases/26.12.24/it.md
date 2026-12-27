@@ -1,12 +1,12 @@
 ---
-title: "I permessi degli utenti ora sono a tenuta stagna"
-description: "Un aggiornamento di sicurezza per le aziende con più di un utente. I limiti che imposti a ciascun utente ora vengono ricontrollati ogni volta, in qualunque modo una richiesta arrivi a Manager."
-sourceHash: "93a2a8faa6e4"
+title: "I permessi degli utenti ora vengono fatti rispettare in più punti"
+description: "Un aggiornamento di sicurezza per le aziende con più di un utente. In diversi punti, Manager si affidava al fatto di non proporre a un utente ciò che non può fare. Ora ricontrolla i limiti che hai impostato quando la richiesta arriva."
 labels:
   "Delete": "Elimina"
   "Users": "Utenti"
+sourceHash: "097f54acedef"
 ---
-Se condividi Manager con i collaboratori o con un commercialista, sei tu a decidere che cosa ciascuno può vedere e fare. Questa versione garantisce che quei limiti reggano in ogni situazione, non solo nelle schermate che le persone usano normalmente.
+Se condividi Manager con i collaboratori o con un commercialista, sei tu a decidere che cosa ciascuno può vedere e fare. Questa versione chiude diverse falle per cui quei limiti reggevano nelle schermate che le persone usano normalmente, ma non di fronte a una richiesta inviata direttamente a Manager.
 
 Dopo l'aggiornamento nulla ha un aspetto diverso, e nessuno perde l'accesso che gli era stato dato.
 
@@ -20,14 +20,14 @@ Quando un utente non è autorizzato a fare qualcosa, Manager non glielo propone:
 
 Ma una persona determinata e con qualche competenza tecnica non è obbligata a usare i pulsanti. Poteva inviare a Manager una richiesta che non le era mai stata proposta. In diversi punti, Manager si affidava al pulsante mancante e non chiedeva di nuovo se l'utente fosse autorizzato.
 
-Ora lo chiede sempre. È come controllare il biglietto anche all'ingresso, oltre che alla biglietteria.
+In quei punti, ora lo chiede. È come controllare il biglietto anche all'ingresso, oltre che alla biglietteria.
 
-## Che cosa viene ora controllato ogni volta
+## Che cosa viene ora controllato
 
 - **Eliminare.** Solo gli utenti a cui hai permesso di eliminare possono eliminare. Vale per i singoli record, per l'eliminazione di più record insieme e per la rimozione degli allegati.
 - **Creare.** Un utente che può modificare i record esistenti, ma non crearne di nuovi, non può creare un record passando dalla porta di servizio.
 - **Ognuno nel proprio ambito.** Il permesso per un tipo di record non può essere usato per modificarne un altro. Un utente che può modificare solo le fatture di vendita non può arrivare a clienti, impostazioni o altro passando dalla schermata delle fatture.
-- **Visualizzare.** Le schermate che un utente non può visualizzare vengono rifiutate in ogni forma, comprese le parti di una pagina che Manager carica separatamente.
+- **Visualizzare.** Una schermata che un utente non può visualizzare ora viene rifiutata anche quando ne viene richiesta solo una parte, come le parti di una pagina che Manager carica separatamente.
 - **L'azienda giusta.** Un utente può lavorare solo nelle aziende che gli hai assegnato.
 
 Le stesse regole valgono per i token di accesso usati da altri programmi.

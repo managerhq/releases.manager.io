@@ -1,12 +1,12 @@
 ---
-title: "Pèmisyon itilizatè yo pa kite okenn twou ankò"
-description: "Yon mizajou sekirite pou komès ki gen plis pase yon itilizatè. Limit ou fikse pou chak itilizatè yo verifye de fwa kounye a, chak fwa, kèlkeswa jan yon demann rive nan Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Pèmisyon itilizatè yo aplike nan plis kote kounye a"
+description: "Yon mizajou sekirite pou komès ki gen plis pase yon itilizatè. Nan plizyè kote, Manager te konte sou lefèt li pa ofri yon itilizatè sa li pa gen dwa fè. Kounye a li verifye limit ou fikse yo ankò lè demann nan rive."
 labels:
   "Delete": "Efase"
   "Users": "Itilizatè"
+sourceHash: "097f54acedef"
 ---
-Si ou pataje Manager ak anplwaye oswa ak yon kontab, se ou ki deside sa chak moun ka wè ak sa yo ka fè. Vèsyon sa a asire limit sa yo kenbe nan tout sitiyasyon, pa sèlman sou ekran moun konn itilize nòmalman.
+Si ou pataje Manager ak anplwaye oswa ak yon kontab, se ou ki deside sa chak moun ka wè ak sa yo ka fè. Vèsyon sa a fèmen plizyè twou kote limit sa yo te kenbe sou ekran moun konn itilize nòmalman, men pa kont yon demann yo voye dirèkteman bay Manager.
 
 Anyen pa parèt diferan apre ou fin mete ajou, epi pèsonn pa pèdi aksè yo te ba li.
 
@@ -20,14 +20,14 @@ Lè yon itilizatè pa gen dwa fè yon bagay, Manager pa ofri l li: onglè a pa l
 
 Men yon moun ki detèmine epi ki gen kèk konesans teknik pa oblije sèvi ak bouton yo. Li te ka voye bay Manager yon demann Manager pa t janm ofri l. Nan plizyè kote, Manager te konte sou bouton ki pa la a epi li pa t mande ankò si itilizatè a te gen dwa.
 
-Kounye a li toujou mande. Panse ak sa tankou lè yo verifye tikè a nan pòt la tou, pa sèlman nan gichè a.
+Nan kote sa yo, li mande kounye a. Panse ak sa tankou lè yo verifye tikè a nan pòt la tou, pa sèlman nan gichè a.
 
-## Sa ki verifye kounye a chak fwa
+## Sa ki verifye kounye a
 
 - **Efase.** Se sèlman itilizatè ou te bay dwa efase ki ka efase. Sa kouvri yon sèl anrejistreman, efase plizyè alafwa, ak retire p'jwenti.
 - **Kreye.** Yon itilizatè ki ka modifye anrejistreman ki egziste deja, men ki pa ka kreye nouvo, pa ka kreye yon anrejistreman pa yon pòt dèyè.
 - **Chak moun rete nan wout pa l.** Pèmisyon pou yon kalite anrejistreman pa ka sèvi pou chanje yon lòt kalite. Yon itilizatè ki ka modifye fakti vant sèlman pa ka rive nan kliyan, reglaj oswa nenpòt lòt bagay atravè ekran fakti a.
-- **Gade.** Ekran yon itilizatè pa gen dwa gade yo refize sou tout fòm, menm pati nan yon paj Manager chaje apa.
+- **Gade.** Yon ekran yon itilizatè pa gen dwa gade refize kounye a tou lè se sèlman yon pati ladan l yo mande, tankou pati nan yon paj Manager chaje apa.
 - **Bon komès la.** Yon itilizatè ka travay sèlman nan komès ou te ba li yo.
 
 Menm règ yo aplike pou token akse lòt pwogram itilize.

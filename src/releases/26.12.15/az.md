@@ -1,7 +1,6 @@
 ---
-title: "Daha təhlükəsiz giriş və yük altında da sürətli qalan Manager"
-description: "Hesabdan çıxmaq və şifrəni dəyişmək indi daxil olduğunuz bütün cihazlara təsir edir. Başqa bir proqram Manager-ə sorğu axını göndərəndə isə ondan istifadə edən insanlar artıq gözləməli olmur."
-sourceHash: "61c35f61ac2b"
+title: "Daha təhlükəsiz giriş və məşğul proqramlar Manager-i daha az ləngidir"
+description: "Hesabdan çıxmaq və şifrəni dəyişmək indi daxil olduğunuz bütün cihazlara təsir edir. Başqa bir proqram Manager-ə sorğu axını göndərəndə isə həmin sorğular indi növbə ilə icra olunur, beləliklə Manager-dən istifadə edən insanlar daha az ləngiyir."
 strings:
   "A copy of the laptop's login": "Noutbukdakı girişin surəti"
   "Before": "Əvvəl"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Üç cihazda daxil olmusunuz"
 labels:
   "Logout": "Çıxış"
+sourceHash: "3e71089c334a"
 ---
-Manager-dən onlayn istifadə edən təşkilatlar üçün üç təkmilləşdirmə: bulud nəşri və server nəşri. İkisi girişinizi daha təhlükəsiz edir. Biri isə başqa proqramlar Manager ilə məşğul olanda onu insanlar üçün sürətli saxlayır.
+Manager-dən onlayn istifadə edən təşkilatlar üçün üç təkmilləşdirmə: bulud nəşri və server nəşri. İkisi girişinizi daha təhlükəsiz edir. Biri isə başqa proqramlar Manager ilə məşğul olanda insanların daha az ləngiməsini təmin edir.
 
-## Şifrəni dəyişmək bütün cihazları qoruyur
+## Şifrəni dəyişmək sizi digər cihazlarınızda hesabdan çıxarır
 
 Şifrəni dəyişməyin adi səbəbi onu başqa birinin bildiyindən narahat olmaqdır. İndiyədək şifrəni dəyişmək artıq daxil olmuş şəxsə heç bir təsir göstərmirdi. O, sadəcə içəridə qalırdı.
 
@@ -56,14 +56,14 @@ Heç nəyi sazlamaq lazım deyil. Sadəcə şifrənizi dəyişdikdən sonra dig�
 
 Əvvəllər brauzer sizin daxil olduğunuzu unudurdu, amma kimsə həmin girişi kopyalaya bilsəydi, Manager onu yenə də qəbul edərdi. Bunun üçün zəhmət və pis niyyət lazım idi, lakin ortaq və ya başqasından götürülmüş kompüterdə məhz bunun qarşısını almaq istəyirsiniz. İndi bunun qarşısı alınıb: hesabdan çıxan kimi həmin giriş hər yerdə bitir.
 
-## Başqa proqramlar məşğul olanda Manager sürətli qalır
+## Məşğul proqramlar Manager-i daha az ləngidir
 
 Bir çox təşkilat Manager-ə başqa proqramlar qoşur: fakturalar yaradan internet mağaza, gecə ərzində bank əməliyyatlarını idxal edən skript. Bu proqramlar sorğuları insanın kliklədiyindən qat-qat sürətli göndərə bilir.
 
-Manager-də işləyən insanların bunu hiss etməməsi üçün iki şey dəyişdi:
+Manager-də işləyən insanların bunu daha az hiss etməsi üçün iki şey dəyişdi:
 
-- **Proqramların sorğuları növbə ilə icra olunur.** Proqram serverin bir anda öhdəsindən gələ biləcəyindən çox sorğu göndərəndə artıq sorğular qısa növbədə gözləyir. Proqram cavablarını sadəcə bir az gec alır. Manager-dən brauzerdə istifadə edən insanlar isə həmin növbədə heç vaxt gözləmir.
-- **Proqramlar daha tez tanınır.** Şifrənin yoxlanması qəsdən ləng edilib ki, onu təxmin etməyə çalışmaq ümidsiz olsun. Əvvəllər proqram hər bir sorğuda bu yoxlamadan keçirdi. İndi Manager artıq içəri buraxdığı proqramı yadda saxlayır və yoxlama bir dəfə aparılır. Yanlış şifrələr isə yenə də hər dəfə tam yoxlanılır.
+- **Proqramların sorğuları növbə ilə icra olunur.** Proqram serverin bir anda öhdəsindən gələ biləcəyindən çox sorğu göndərəndə artıq sorğular qısa növbədə gözləyir. Proqram cavablarını sadəcə bir az gec alır. Manager-dən brauzerdə istifadə edən insanlar isə həmin növbədə gözləmir.
+- **Proqramlar daha tez tanınır.** Şifrənin yoxlanması qəsdən ləng edilib ki, onu təxmin etməyə çalışan hər kəsi ləngitsin. Əvvəllər proqram hər bir sorğuda bu yoxlamadan keçirdi. İndi Manager artıq içəri buraxdığı proqramı yadda saxlayır və yoxlama bir dəfə aparılır. Yanlış şifrələr isə yenə də hər dəfə tam yoxlanılır.
 
 **Bu nə üçün vacibdir:** gecə idxalı və ya yüklü inteqrasiya heç vaxt ekranınızın ləng işləməsinin səbəbi olmamalıdır.
 

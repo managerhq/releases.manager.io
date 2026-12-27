@@ -1,7 +1,6 @@
 ---
-title: "Ne perdez plus jamais de vue les marchandises parties avant la facture"
+title: "Les marchandises parties avant la facture ont leurs propres colonnes"
 description: "Deux nouvelles colonnes montrent ce que vous avez livré sans l'avoir encore facturé, et ce que vous avez reçu sans qu'on vous l'ait encore facturé. Les commandes ont désormais un seul Statut, clair. Et les traductions dans 62 langues ont été remises au propre."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chaises (un item d'inventaire)"
   "10 hours of consulting": "10 heures de conseil"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Terminé"
   "Cancelled": "Annulé"
   "Delivered": "Livré"
+sourceHash: "0f3c444257a7"
 ---
 Dans la vraie vie, les marchandises circulent souvent avant les papiers. Vous remettez des chaises à un client aujourd'hui et vous facturez à la fin du mois. Un fournisseur dépose une palette et sa facture suit une semaine plus tard.
 
-Manager a toujours enregistré cela correctement. Ce qu'il faisait moins bien, c'était le *montrer*. Cette version y remédie.
+Manager enregistrait déjà cela correctement. Ce qu'il faisait moins bien, c'était le *montrer*. Cette version y remédie.
 
 ## Deux nouvelles colonnes pour les marchandises sans facture
 
@@ -71,7 +71,7 @@ Manager a toujours enregistré cela correctement. Ce qu'il faisait moins bien, c
 
 Activez-les avec `Edit columns`. Cliquez sur un chiffre pour voir quels clients, fournisseurs et items se cachent derrière, puis cliquez encore pour ouvrir les documents eux-mêmes.
 
-**Pourquoi c'est mieux :** ce sont précisément ces marchandises-là que l'on oublie. Du stock parti sans facture, c'est de l'argent que vous n'avez pas réclamé. Du stock arrivé sans facture, c'est une facture en chemin. Désormais, chacun a son chiffre, visible d'un coup d'œil, et sa liste, à traiter ligne par ligne.
+**Pourquoi c'est mieux :** ce sont ces marchandises-là que l'on oublie facilement. Du stock parti sans facture, c'est de l'argent que vous n'avez pas réclamé. Du stock arrivé sans facture, c'est une facture en chemin. Désormais, chacun a son chiffre, visible d'un coup d'œil, et sa liste, à traiter ligne par ligne.
 
 ## Ce que vous devez encore n'est plus masqué
 
@@ -119,7 +119,7 @@ Voyez la différence par vous-même :
 
 <div data-widget="order-status"></div>
 
-Une commande de marchandises passe à `Completed` dès que chacun de ses articles est facturé *ou* livré, selon ce qui arrive en premier. Cela peut sembler tôt, mais c'est voulu. Une commande est une promesse. Dès que vous facturez ou livrez, la promesse est devenue quelque chose de concret, et Manager continue de la suivre pour vous au niveau du client : dans `Qty to deliver` si vous avez facturé d'abord, dans `Qty to invoice` si vous avez livré d'abord. Rien ne passe entre les mailles du filet.
+Une commande de marchandises passe à `Completed` dès que chacun de ses articles est facturé *ou* livré, selon ce qui arrive en premier. Cela peut sembler tôt, mais c'est voulu. Une commande est une promesse. Dès que vous facturez ou livrez, la promesse est devenue quelque chose de concret, et Manager continue de la suivre pour vous au niveau du client : dans `Qty to deliver` si vous avez facturé d'abord, dans `Qty to invoice` si vous avez livré d'abord. Dans les deux cas, elle reste visible.
 
 ::: action
 Si vous avez enregistré une requête avancée qui recherche les commandes ayant l'ancien statut `Delivered`, ouvrez-la et vérifiez qu'elle affiche toujours ce que vous attendez.
@@ -133,4 +133,4 @@ Manager est traduit par des bénévoles du monde entier. Au fil des années, de 
 
 Nous avons passé en revue les 62 langues et corrigé tout cela. Aucune formulation n'a été modifiée. Là où un libellé s'était retrouvé dans la mauvaise langue, il s'affiche en anglais jusqu'à ce qu'un traducteur le complète. Le nouveau libellé `Qty awaiting invoice` est lui aussi en anglais pour le moment.
 
-À l'avenir, un contrôle automatique empêchera des défauts de ce genre de se glisser à nouveau dans une version.
+Un contrôle automatique recherche désormais les défauts de ce genre chaque fois qu'une nouvelle version de Manager est préparée.

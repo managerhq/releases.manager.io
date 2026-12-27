@@ -1,7 +1,6 @@
 ---
-title: "Nepameskite iš akių prekių, kurios pajudėjo anksčiau už sąskaitą"
+title: "Prekės, pajudėjusios anksčiau už sąskaitą, gauna atskirus stulpelius"
 description: "Du nauji stulpeliai rodo, ką pristatėte, bet dar neišrašėte sąskaitos, ir ką gavote, bet sąskaitos dar negavote. Užsakymai gauna vieną aiškią būseną. O vertimai 62 kalbomis buvo sutvarkyti."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kėdžių (inventoriaus elementas)"
   "10 hours of consulting": "10 valandų konsultacijų"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Užbaigtas"
   "Cancelled": "Atšaukta"
   "Delivered": "Pristatyta"
+sourceHash: "0f3c444257a7"
 ---
 Tikrame gyvenime prekės dažnai pajuda anksčiau nei dokumentai. Šiandien klientui perduodate kėdes, o sąskaitą išrašote mėnesio pabaigoje. Tiekėjas iškrauna padėklą, o jo sąskaita atkeliauja po savaitės.
 
-Manager visada tai užregistruodavo teisingai. Tik *parodyti* tai jai sekėsi prasčiau. Ši versija tai ištaiso.
+Manager tai ir anksčiau užregistruodavo teisingai. Tik *parodyti* tai jai sekėsi prasčiau. Ši versija tai ištaiso.
 
 ## Du nauji stulpeliai prekėms be sąskaitos
 
@@ -71,7 +71,7 @@ Manager visada tai užregistruodavo teisingai. Tik *parodyti* tai jai sekėsi pr
 
 Įjunkite juos paspaudę `Edit columns`. Spustelėkite bet kurį skaičių ir pamatysite, kokie klientai, tiekėjai ir prekės už jo slypi, o spustelėję dar kartą atversite pačius dokumentus.
 
-**Kodėl taip geriau:** būtent šios prekės ir pasimiršta. Prekės, išvežtos be sąskaitos, yra pinigai, kurių dar nepaprašėte. Prekės, atvežtos be sąskaitos, yra sąskaita, kuri jau pakeliui. Dabar kiekvienai iš jų turite skaičių, į kurį galite žvilgtelėti, ir sąrašą, kurį galite eilės tvarka peržiūrėti.
+**Kodėl taip geriau:** šias prekes lengva pamiršti. Prekės, išvežtos be sąskaitos, yra pinigai, kurių dar nepaprašėte. Prekės, atvežtos be sąskaitos, yra sąskaita, kuri jau pakeliui. Dabar kiekvienai iš jų turite skaičių, į kurį galite žvilgtelėti, ir sąrašą, kurį galite eilės tvarka peržiūrėti.
 
 ## Tai, ką dar esate skolingi, nebeslepiama
 
@@ -119,7 +119,7 @@ Pamatykite skirtumą patys:
 
 <div data-widget="order-status"></div>
 
-Prekių užsakymas įgyja būseną `Completed`, vos tik kiekvienai jo prekei išrašoma sąskaita *arba* ji pristatoma, žiūrint, kas įvyksta pirmiau. Gali atrodyti, kad tai per anksti, bet taip padaryta sąmoningai. Užsakymas yra pažadas. Kai išrašote sąskaitą arba pristatote, pažadas virsta kažkuo tikru, ir Manager toliau jį seka už jus prie kliento: stulpelyje `Qty to deliver`, jei pirmiau išrašėte sąskaitą, arba stulpelyje `Qty to invoice`, jei pirmiau pristatėte. Niekas nepasimeta pakeliui.
+Prekių užsakymas įgyja būseną `Completed`, vos tik kiekvienai jo prekei išrašoma sąskaita *arba* ji pristatoma, žiūrint, kas įvyksta pirmiau. Gali atrodyti, kad tai per anksti, bet taip padaryta sąmoningai. Užsakymas yra pažadas. Kai išrašote sąskaitą arba pristatote, pažadas virsta kažkuo tikru, ir Manager toliau jį seka už jus prie kliento: stulpelyje `Qty to deliver`, jei pirmiau išrašėte sąskaitą, arba stulpelyje `Qty to invoice`, jei pirmiau pristatėte. Bet kuriuo atveju jis lieka matomas.
 
 ::: action
 Jei esate išsaugoję pažangiąją užklausą, kuri ieško užsakymų su senąja būsena `Delivered`, atidarykite ją ir patikrinkite, ar ji vis dar rodo tai, ko tikitės.
@@ -133,4 +133,4 @@ Manager verčia savanoriai iš viso pasaulio. Bėgant metams susikaupė smulkių
 
 Peržiūrėjome visas 62 kalbas ir tai sutvarkėme. Jokios formuluotės nebuvo pakeistos. Jei užrašas buvo atsidūręs ne toje kalboje, jis rodomas angliškai, kol vertėjas jį užpildys. Naujasis užrašas `Qty awaiting invoice` kol kas taip pat rodomas angliškai.
 
-Nuo šiol automatinė patikra neleis tokiems netikslumams vėl patekti į išleidžiamą versiją.
+Dabar automatinė patikra ieško tokių netikslumų kaskart, kai rengiama nauja Manager versija.

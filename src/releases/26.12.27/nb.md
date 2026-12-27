@@ -1,7 +1,6 @@
 ---
-title: "Mist aldri oversikten over varer som flyttet seg før fakturaen"
+title: "Varer som flyttet seg før fakturaen, får egne kolonner"
 description: "To nye kolonner viser hva du har levert, men ennå ikke fakturert, og hva du har mottatt, men ennå ikke fått faktura for. Ordrer får én tydelig Status. Og oversettelsene på 62 språk er ryddet opp."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoler (en lagervare)"
   "10 hours of consulting": "10 timer rådgivning"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Fullført"
   "Cancelled": "Avlyst"
   "Delivered": "Leverte"
+sourceHash: "0f3c444257a7"
 ---
 I virkeligheten flytter varene seg ofte før papirene gjør det. Du gir stoler til en kunde i dag og fakturerer i slutten av måneden. En leverandør setter av en pall, og fakturaen deres kommer en uke senere.
 
-Manager har alltid registrert dette riktig. Det den ikke var god til, var å *vise* det. Denne versjonen retter på det.
+Manager registrerte allerede dette riktig. Det den ikke var god til, var å *vise* det. Denne versjonen retter på det.
 
 ## To nye kolonner for varer uten faktura
 
@@ -70,7 +70,7 @@ Manager har alltid registrert dette riktig. Det den ikke var god til, var å *vi
 
 Slå dem på med `Edit columns`. Klikk på et tall for å se hvilke kunder, leverandører og varer som ligger bak det, og klikk en gang til for å åpne selve dokumentene.
 
-**Hvorfor dette er bedre:** Det er nettopp disse varene som blir glemt. Varer som gikk ut uten faktura, er penger du ikke har bedt om. Varer som kom inn uten faktura, er en regning som er på vei. Nå har hver av dem et tall du kan kaste et blikk på, og en liste du kan jobbe deg gjennom.
+**Hvorfor dette er bedre:** Det er disse varene som er lette å glemme. Varer som gikk ut uten faktura, er penger du ikke har bedt om. Varer som kom inn uten faktura, er en regning som er på vei. Nå har hver av dem et tall du kan kaste et blikk på, og en liste du kan jobbe deg gjennom.
 
 ## Det du fortsatt skylder, er ikke lenger skjult
 
@@ -118,7 +118,7 @@ Se forskjellen selv:
 
 <div data-widget="order-status"></div>
 
-En ordre på varer får statusen `Completed` så snart hver vare på den er fakturert *eller* levert, avhengig av hva som kommer først. Det kan høres tidlig ut, men det er med vilje. En ordre er et løfte. Når du fakturerer eller leverer, er løftet blitt til noe virkelig, og Manager følger det videre for deg under kunden: i `Qty to deliver` hvis du fakturerte først, i `Qty to invoice` hvis du leverte først. Ingenting faller mellom to stoler.
+En ordre på varer får statusen `Completed` så snart hver vare på den er fakturert *eller* levert, avhengig av hva som kommer først. Det kan høres tidlig ut, men det er med vilje. En ordre er et løfte. Når du fakturerer eller leverer, er løftet blitt til noe virkelig, og Manager følger det videre for deg under kunden: i `Qty to deliver` hvis du fakturerte først, i `Qty to invoice` hvis du leverte først. Uansett forblir det synlig.
 
 ::: action
 Hvis du har lagret en avansert spørring som leter etter ordrer med den gamle statusen `Delivered`, bør du åpne den og sjekke at den fortsatt viser det du forventer.
@@ -132,4 +132,4 @@ Manager oversettes av frivillige over hele verden. Gjennom årene hadde det saml
 
 Vi har gått gjennom alle de 62 språkene og ryddet opp i dette. Ingen formuleringer er endret. Der en etikett hadde havnet på feil språk, vises den på engelsk til en oversetter fyller den inn. Den nye etiketten `Qty awaiting invoice` er også på engelsk inntil videre.
 
-Fra nå av sørger en automatisk kontroll for at slike skjønnhetsfeil ikke kommer med i en versjon igjen.
+En automatisk kontroll ser nå etter slike skjønnhetsfeil hver gang en ny versjon av Manager settes sammen.

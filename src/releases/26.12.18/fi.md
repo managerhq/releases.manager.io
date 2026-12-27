@@ -1,7 +1,6 @@
 ---
 title: "Takautuvasti kirjatut tapahtumat näkyvät nyt joka päivämäärällä"
-description: "Jos kirjasit tapahtuman, jonka päivämäärä oli aikaisempi kuin mikään tilillä jo oleva, se saattoi puuttua väliin jäävien päivämäärien saldoista. Nyt saldot ovat oikein joka päivämäärällä."
-sourceHash: "705c55d47e04"
+description: "Jos kirjasit tapahtuman, jonka päivämäärä oli aikaisempi kuin mikään tilillä jo oleva, se saattoi puuttua väliin jäävien päivämäärien saldoista. Nyt se on mukana noissa saldoissa."
 strings:
   "1 March": "1. maaliskuuta"
   "10 January": "10. tammikuuta"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Näytä saldo päivämäärällä"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Tämä päivämäärä on ennen 1. maaliskuuta, joka oli aiemmin tilin ensimmäinen päivä. Manager toimi ikään kuin mitään ei olisi voinut tapahtua niin aikaisin ja jätti tammikuun vuokran pois."
   "Transaction": "Tapahtuma"
+sourceHash: "278fc2e343c7"
 ---
 Tässä julkaisussa on yksi korjaus. Se koskee harvinaista tilannetta, jossa Manager näytti saldon, josta puuttui kirjaamasi tapahtuma.
 
@@ -49,9 +49,9 @@ Vain sinua, jos kirjasit jotakin, jonka päivämäärä oli *ennen* tilin siihen
 
 Ongelma ei rajoittunut pankkitileihin. Sama saattoi tapahtua millä tahansa tilillä sekä työntekijöiden, käyttöomaisuuden ja varastonimikkeiden saldoissa.
 
-## Tietosi olivat koko ajan turvassa
+## Tietoihisi tämä ei vaikuttanut
 
-Mitään ei kadonnut eikä tallentunut väärin. Tapahtuma tallennettiin täsmälleen sellaisena kuin sen kirjasit. Manager pitää yllä juoksevia summia, jotta saldot näkyvät heti, ja yksi näistä summista jätti uuden kirjauksen huomiotta varhaisilla päivämäärillä.
+Mitään ei kadonnut eikä tallentunut väärin. Tapahtuma tallennettiin täsmälleen sellaisena kuin sen kirjasit. Manager pitää yllä juoksevia summia, jotta saldot näkyvät nopeasti, ja yksi näistä summista jätti uuden kirjauksen huomiotta varhaisilla päivämäärillä.
 
 ## Mikä muuttui
 

@@ -1,7 +1,6 @@
 ---
-title: "Jangan sesekali terlepas pandang barangan yang bergerak sebelum invois"
+title: "Barangan yang bergerak sebelum invois mendapat lajur tersendiri"
 description: "Dua lajur baharu menunjukkan apa yang telah anda hantar tetapi belum diinvois, dan apa yang telah anda terima tetapi belum diinvois kepada anda. Pesanan mendapat satu Taraf yang jelas. Dan terjemahan dalam 62 bahasa telah dikemaskan."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kerusi (butiran inventori)"
   "10 hours of consulting": "10 jam perundingan"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Selesai"
   "Cancelled": "Dibatalkan"
   "Delivered": "Dihantar"
+sourceHash: "0f3c444257a7"
 ---
 Dalam kehidupan sebenar, barangan sering bergerak sebelum kertas kerjanya. Anda menyerahkan kerusi kepada pelanggan hari ini dan menginvois pada hujung bulan. Pembekal menurunkan satu palet dan invois mereka menyusul seminggu kemudian.
 
-Manager sentiasa merekodkan perkara ini dengan betul. Apa yang kurang baik ialah cara ia *memaparkannya*. Keluaran ini membetulkannya.
+Manager sudah pun merekodkan perkara ini dengan betul. Apa yang kurang baik ialah cara ia *memaparkannya*. Keluaran ini membetulkannya.
 
 ## Dua lajur baharu untuk barangan tanpa invois
 
@@ -71,7 +71,7 @@ Manager sentiasa merekodkan perkara ini dengan betul. Apa yang kurang baik ialah
 
 Hidupkan lajur ini dengan `Edit columns`. Klik mana-mana angka untuk melihat pelanggan, pembekal dan butiran mana yang berada di sebaliknya, dan klik sekali lagi untuk membuka dokumen itu sendiri.
 
-**Mengapa ini lebih baik:** inilah barangan yang selalu terlupa. Stok yang keluar tanpa invois ialah wang yang belum anda tuntut. Stok yang tiba tanpa invois ialah bil yang sedang dalam perjalanan. Kini setiap satunya mempunyai angka yang boleh anda lihat sepintas lalu, dan senarai yang boleh anda selesaikan satu demi satu.
+**Mengapa ini lebih baik:** inilah barangan yang mudah terlupa. Stok yang keluar tanpa invois ialah wang yang belum anda tuntut. Stok yang tiba tanpa invois ialah bil yang sedang dalam perjalanan. Kini setiap satunya mempunyai angka yang boleh anda lihat sepintas lalu, dan senarai yang boleh anda selesaikan satu demi satu.
 
 ## Apa yang masih anda hutang tidak lagi tersembunyi
 
@@ -119,7 +119,7 @@ Lihat sendiri perbezaannya:
 
 <div data-widget="order-status"></div>
 
-Pesanan untuk barangan menjadi `Completed` sebaik sahaja setiap butiran padanya diinvois *atau* dihantar, yang mana lebih dahulu. Itu mungkin kedengaran terlalu awal, tetapi ia memang disengajakan. Pesanan ialah satu janji. Sebaik sahaja anda menginvois atau menghantar, janji itu telah menjadi sesuatu yang nyata, dan Manager terus mengikutinya untuk anda di bawah pelanggan tersebut: dalam `Qty to deliver` jika anda menginvois dahulu, dalam `Qty to invoice` jika anda menghantar dahulu. Tiada apa-apa yang tercicir.
+Pesanan untuk barangan menjadi `Completed` sebaik sahaja setiap butiran padanya diinvois *atau* dihantar, yang mana lebih dahulu. Itu mungkin kedengaran terlalu awal, tetapi ia memang disengajakan. Pesanan ialah satu janji. Sebaik sahaja anda menginvois atau menghantar, janji itu telah menjadi sesuatu yang nyata, dan Manager terus mengikutinya untuk anda di bawah pelanggan tersebut: dalam `Qty to deliver` jika anda menginvois dahulu, dalam `Qty to invoice` jika anda menghantar dahulu. Dalam kedua-dua keadaan, ia kekal kelihatan.
 
 ::: action
 Jika anda menyimpan pertanyaan lanjutan yang mencari pesanan dengan taraf lama `Delivered`, buka pertanyaan itu dan semak sama ada ia masih menunjukkan apa yang anda jangkakan.
@@ -133,4 +133,4 @@ Manager diterjemahkan oleh sukarelawan di seluruh dunia. Selama bertahun-tahun, 
 
 Kami telah meneliti kesemua 62 bahasa dan membersihkannya. Tiada perkataan yang diubah. Jika sesuatu label tersasar ke dalam bahasa yang salah, ia dipaparkan dalam bahasa Inggeris sehingga seorang penterjemah mengisinya. Label baharu `Qty awaiting invoice` juga dalam bahasa Inggeris buat masa ini.
 
-Mulai sekarang, semakan automatik menghalang cacat-cela sebegini daripada masuk ke dalam mana-mana keluaran lagi.
+Semakan automatik kini mencari cacat-cela sebegini setiap kali versi baharu Manager disediakan.

@@ -1,12 +1,12 @@
 ---
-title: "Los permisos de usuario son ahora a prueba de todo"
-description: "Una actualización de seguridad para empresas con más de un usuario. Los límites que usted fija para cada usuario se comprueban ahora dos veces, siempre, llegue como llegue una petición a Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Los permisos de usuario se aplican ahora en más lugares"
+description: "Una actualización de seguridad para empresas con más de un usuario. En varios lugares, Manager confiaba en no ofrecer a un usuario lo que no puede hacer. Ahora vuelve a comprobar los límites que usted ha fijado cuando llega la petición."
 labels:
   "Delete": "Eliminar"
   "Users": "Usuarios"
+sourceHash: "097f54acedef"
 ---
-Si comparte Manager con su personal o con un asesor contable, usted decide qué puede ver y hacer cada persona. Esta versión se asegura de que esos límites se cumplan en todas las situaciones, no solo en las pantallas que la gente usa normalmente.
+Si comparte Manager con su personal o con un asesor contable, usted decide qué puede ver y hacer cada persona. Esta versión cierra varios huecos en los que esos límites se cumplían en las pantallas que la gente usa normalmente, pero no frente a una petición enviada directamente a Manager.
 
 Nada se ve distinto después de actualizar, y nadie pierde el acceso que se le había dado.
 
@@ -20,14 +20,14 @@ Cuando un usuario no tiene permiso para hacer algo, Manager no se lo ofrece: la 
 
 Pero una persona decidida y con ciertos conocimientos técnicos no tiene por qué usar los botones. Podía enviar a Manager una petición que este nunca le había ofrecido. En varios sitios, Manager se fiaba de que el botón no estaba y no volvía a preguntar si el usuario tenía permiso.
 
-Ahora pregunta siempre. Es como revisar la entrada en la puerta, además de en la taquilla.
+En esos lugares, ahora pregunta. Es como revisar la entrada en la puerta, además de en la taquilla.
 
-## Qué se comprueba ahora todas las veces
+## Qué se comprueba ahora
 
 - **Eliminar.** Solo pueden eliminar los usuarios a los que usted ha dado permiso para eliminar. Esto incluye registros sueltos, la eliminación de varios a la vez y la eliminación de archivos adjuntos.
 - **Crear.** Un usuario que puede editar registros existentes, pero no crear nuevos, no puede crear un registro por la puerta de atrás.
 - **Cada uno a lo suyo.** El permiso para un tipo de registro no se puede usar para modificar otro tipo. Un usuario que solo puede editar facturas de venta no puede llegar a los clientes, a la configuración ni a nada más a través de la pantalla de facturas.
-- **Ver.** Las pantallas que un usuario no puede ver se rechazan en todas sus formas, incluidas las partes de una página que Manager carga por separado.
+- **Ver.** Una pantalla que un usuario no puede ver ahora también se rechaza cuando solo se solicita una parte de ella, como las partes de una página que Manager carga por separado.
 - **La empresa correcta.** Un usuario solo puede trabajar en las empresas que usted le ha asignado.
 
 Las mismas reglas se aplican a los tokens de acceso que usan otros programas.

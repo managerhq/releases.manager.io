@@ -1,7 +1,6 @@
 ---
 title: "Antre ki gen yon dat pase parèt kounye a nan tout dat"
-description: "Si ou te antre yon tranzaksyon ki gen yon dat pi bonè pase tout sa ki te deja nan yon kont, balans pou dat ki nan mitan yo te ka manke l. Kounye a yo kòrèk nan tout dat."
-sourceHash: "705c55d47e04"
+description: "Si ou te antre yon tranzaksyon ki gen yon dat pi bonè pase tout sa ki te deja nan yon kont, balans pou dat ki nan mitan yo te ka manke l. Kounye a balans sa yo genyen l ladan yo."
 strings:
   "1 March": "1ye mas"
   "10 January": "10 janvye"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Montre balans nan dat"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Dat sa a anvan 1ye mas, ki te konn premye jou kont lan. Manager te aji tankou si anyen pa t ka pase bonè konsa epi li te kite lwaye janvye a deyò."
   "Transaction": "Tranzaksyon"
+sourceHash: "278fc2e343c7"
 ---
 Yon sèl koreksyon nan vèsyon sa a, pou yon sitiyasyon ki ra kote Manager te montre yon balans ki te manke yon tranzaksyon ou te antre.
 
@@ -49,9 +49,9 @@ Sèlman si ou te antre yon bagay ki gen dat *anvan* tranzaksyon ki pi bonè ki t
 
 Sa pa t konsène kont an bank sèlman. Menm bagay la te ka rive ak nenpòt kont, ak balans anplwaye, imobilizasyon ak itèm envantè tou.
 
-## Done ou yo te toujou an sekirite
+## Done ou yo pa t afekte
 
-Anyen pa t pèdi, anyen pa t anrejistre mal. Tranzaksyon an te sove egzakteman jan ou te antre l la. Manager kenbe total ki mete ajou pandan w ap travay, pou balans yo parèt menm kote a, epi youn nan total sa yo pa t wè nouvo antre a pou dat bonè yo.
+Anyen pa t pèdi, anyen pa t anrejistre mal. Tranzaksyon an te sove egzakteman jan ou te antre l la. Manager kenbe total ki mete ajou pandan w ap travay, pou balans yo parèt rapid, epi youn nan total sa yo pa t wè nouvo antre a pou dat bonè yo.
 
 ## Sa ki chanje
 

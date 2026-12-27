@@ -1,7 +1,6 @@
 ---
-title: "Towar, który ruszył przed fakturą, już nie zniknie Ci z oczu"
+title: "Towar, który ruszył przed fakturą, ma teraz własne kolumny"
 description: "Dwie nowe kolumny pokazują, co zostało dostarczone, ale jeszcze niezafakturowane, oraz co zostało odebrane, ale dostawca jeszcze tego nie zafakturował. Zamówienia mają jeden przejrzysty Status. A tłumaczenia w 62 językach zostały uporządkowane."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 krzeseł (pozycja zapasów)"
   "10 hours of consulting": "10 godzin doradztwa"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Zakończony"
   "Cancelled": "Anulowany"
   "Delivered": "Dostarczono"
+sourceHash: "0f3c444257a7"
 ---
 W prawdziwym życiu towar często rusza w drogę wcześniej niż dokumenty. Dziś wydajesz klientowi krzesła, a fakturę wystawiasz na koniec miesiąca. Dostawca zostawia paletę, a jego faktura przychodzi tydzień później.
 
-Manager zawsze zapisywał to poprawnie. Słabo natomiast to *pokazywał*. To wydanie to naprawia.
+Manager już wcześniej zapisywał to poprawnie. Słabo natomiast to *pokazywał*. To wydanie to naprawia.
 
 ## Dwie nowe kolumny dla towaru bez faktury
 
@@ -70,7 +70,7 @@ Manager zawsze zapisywał to poprawnie. Słabo natomiast to *pokazywał*. To wyd
 
 Włączysz je przyciskiem `Edit columns`. Kliknij dowolną liczbę, żeby zobaczyć, którzy klienci, dostawcy i które pozycje się za nią kryją, a potem kliknij jeszcze raz, żeby otworzyć same dokumenty.
 
-**Dlaczego tak jest lepiej:** to właśnie o takim towarze najłatwiej zapomnieć. Towar, który wyszedł bez faktury, to pieniądze, o które jeszcze nikt się nie upomniał. Towar, który przyszedł bez faktury, to rachunek, który jest już w drodze. Teraz każda z tych spraw ma liczbę, na którą wystarczy rzucić okiem, i listę, którą można przejść punkt po punkcie.
+**Dlaczego tak jest lepiej:** to o takim towarze łatwo zapomnieć. Towar, który wyszedł bez faktury, to pieniądze, o które jeszcze nikt się nie upomniał. Towar, który przyszedł bez faktury, to rachunek, który jest już w drodze. Teraz każda z tych spraw ma liczbę, na którą wystarczy rzucić okiem, i listę, którą można przejść punkt po punkcie.
 
 ## To, co nadal masz do dostarczenia, nie jest już ukryte
 
@@ -118,7 +118,7 @@ Zobacz różnicę na własne oczy:
 
 <div data-widget="order-status"></div>
 
-Zamówienie na towar otrzymuje status `Completed`, gdy tylko każda jego pozycja zostanie zafakturowana *albo* dostarczona, zależnie od tego, co nastąpi wcześniej. Może się wydawać, że to za wcześnie, ale tak ma być. Zamówienie to obietnica. Gdy wystawisz fakturę albo dostarczysz towar, obietnica staje się czymś rzeczywistym, a Manager dalej pilnuje jej za Ciebie przy kliencie: w kolumnie `Qty to deliver`, jeśli najpierw była faktura, albo w kolumnie `Qty to invoice`, jeśli najpierw była dostawa. Nic nie umknie.
+Zamówienie na towar otrzymuje status `Completed`, gdy tylko każda jego pozycja zostanie zafakturowana *albo* dostarczona, zależnie od tego, co nastąpi wcześniej. Może się wydawać, że to za wcześnie, ale tak ma być. Zamówienie to obietnica. Gdy wystawisz fakturę albo dostarczysz towar, obietnica staje się czymś rzeczywistym, a Manager dalej pilnuje jej za Ciebie przy kliencie: w kolumnie `Qty to deliver`, jeśli najpierw była faktura, albo w kolumnie `Qty to invoice`, jeśli najpierw była dostawa. Tak czy inaczej, pozostaje ona widoczna.
 
 ::: action
 Jeśli masz zapisane zaawansowane zapytanie, które wyszukuje zamówienia ze starym statusem `Delivered`, otwórz je i sprawdź, czy nadal pokazuje to, czego oczekujesz.
@@ -132,4 +132,4 @@ Managera tłumaczą wolontariusze z całego świata. Z biegiem lat nazbierało s
 
 Przeszliśmy przez wszystkie 62 języki i to uporządkowaliśmy. Nie zmieniono żadnego sformułowania. Tam, gdzie etykieta znalazła się w niewłaściwym języku, jest wyświetlana po angielsku, dopóki tłumacz jej nie uzupełni. Nowa etykieta `Qty awaiting invoice` też jest na razie po angielsku.
 
-Od teraz automatyczna kontrola nie pozwala, żeby takie usterki znów trafiły do wydania.
+Automatyczna kontrola szuka teraz takich usterek za każdym razem, gdy przygotowywana jest nowa wersja Managera.

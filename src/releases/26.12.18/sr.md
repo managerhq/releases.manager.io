@@ -1,7 +1,6 @@
 ---
 title: "Unosi sa ranijim datumom sada se vide na svaki datum"
-description: "Ako ste uneli transakciju sa datumom ranijim od svega što je već bilo na nekom računu, salda za datume između mogla su da je izostave. Sada su tačna na svaki datum."
-sourceHash: "705c55d47e04"
+description: "Ako ste uneli transakciju sa datumom ranijim od svega što je već bilo na nekom računu, salda za datume između mogla su da je izostave. Ta salda je sada uključuju."
 strings:
   "1 March": "1. mart"
   "10 January": "10. januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Prikaži saldo na dan"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ovaj datum je pre 1. marta, koji je ranije bio prvi dan računa. Manager se ponašao kao da se tako rano ništa nije moglo desiti i izostavljao je januarsku kiriju."
   "Transaction": "Transakcija"
+sourceHash: "278fc2e343c7"
 ---
 Jedna ispravka u ovoj verziji, za retku situaciju u kojoj je Manager prikazivao saldo bez transakcije koju ste uneli.
 
@@ -49,9 +49,9 @@ Samo ako ste uneli nešto sa datumom *pre* najranije transakcije koja je već bi
 
 Nije bilo ograničeno na račune u banci. Isto je moglo da se desi sa bilo kojim računom, kao i sa saldima zaposlenih, stalne imovine i stavki zaliha.
 
-## Vaši podaci su sve vreme bili bezbedni
+## Vaši podaci nisu bili pogođeni
 
-Ništa nije izgubljeno niti pogrešno sačuvano. Transakcija je sačuvana tačno onako kako ste je uneli. Manager vodi tekuće zbirove da bi se salda prikazivala trenutno, a jedan od tih zbirova je za rane datume prevideo novi unos.
+Ništa nije izgubljeno niti pogrešno sačuvano. Transakcija je sačuvana tačno onako kako ste je uneli. Manager vodi tekuće zbirove da bi se salda prikazivala brzo, a jedan od tih zbirova je za rane datume prevideo novi unos.
 
 ## Šta je promenjeno
 

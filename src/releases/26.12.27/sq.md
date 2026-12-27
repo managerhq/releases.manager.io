@@ -1,7 +1,6 @@
 ---
-title: "Mos e humbni kurrë gjurmën e mallrave që lëvizën para faturës"
+title: "Mallrat që lëvizën para faturës marrin kolonat e veta"
 description: "Dy kolona të reja tregojnë çfarë keni dorëzuar, por ende nuk e keni faturuar, dhe çfarë keni pranuar, por ende nuk ju është faturuar. Porositë marrin një Status të vetëm e të qartë. Dhe përkthimet në 62 gjuhë u vunë në rregull."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 karrige (një artikull stoku)"
   "10 hours of consulting": "10 orë konsulencë"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Përfunduar"
   "Cancelled": "Anuluar"
   "Delivered": "Dorëzuar"
+sourceHash: "0f3c444257a7"
 ---
 Në jetën reale, mallrat shpesh lëvizin para dokumenteve. Sot i dorëzoni karrige një klienti dhe faturoni në fund të muajit. Një furnitor shkarkon një paletë dhe fatura e tij vjen një javë më vonë.
 
-Manager-i e ka regjistruar gjithmonë saktë këtë. Ajo që nuk e bënte mirë ishte ta *tregonte*. Ky version e rregullon.
+Manager-i e regjistronte tashmë saktë këtë. Ajo që nuk e bënte mirë ishte ta *tregonte*. Ky version e rregullon.
 
 ## Dy kolona të reja për mallrat pa faturë
 
@@ -71,7 +71,7 @@ Manager-i e ka regjistruar gjithmonë saktë këtë. Ajo që nuk e bënte mirë 
 
 Aktivizojini me `Edit columns`. Klikoni mbi cilëndo shifër për të parë cilët klientë, furnitorë dhe artikuj qëndrojnë pas saj, dhe klikoni përsëri për të hapur vetë dokumentet.
 
-**Pse është më mirë kështu:** pikërisht këto mallra harrohen. Stoku që ka dalë pa faturë është para që nuk i keni kërkuar. Stoku që ka ardhur pa faturë është një faturë që është rrugës. Tani secili ka një numër që e shihni me një shikim dhe një listë që mund ta kaloni radhazi.
+**Pse është më mirë kështu:** këto janë mallrat që harrohen lehtë. Stoku që ka dalë pa faturë është para që nuk i keni kërkuar. Stoku që ka ardhur pa faturë është një faturë që është rrugës. Tani secili ka një numër që e shihni me një shikim dhe një listë që mund ta kaloni radhazi.
 
 ## Ajo që ende keni borxh nuk fshihet më
 
@@ -119,7 +119,7 @@ Shiheni vetë ndryshimin:
 
 <div data-widget="order-status"></div>
 
-Një porosi për mallra merr statusin `Completed` sapo çdo artikull në të të jetë faturuar *ose* dorëzuar, cilado të ndodhë e para. Kjo mund të tingëllojë e parakohshme, por është e qëllimshme. Një porosi është një premtim. Sapo faturoni ose dorëzoni, premtimi është bërë diçka reale dhe Manager-i vazhdon ta ndjekë për ju te klienti: te `Qty to deliver` nëse keni faturuar së pari, te `Qty to invoice` nëse keni dorëzuar së pari. Asgjë nuk mbetet pa u ndjekur.
+Një porosi për mallra merr statusin `Completed` sapo çdo artikull në të të jetë faturuar *ose* dorëzuar, cilado të ndodhë e para. Kjo mund të tingëllojë e parakohshme, por është e qëllimshme. Një porosi është një premtim. Sapo faturoni ose dorëzoni, premtimi është bërë diçka reale dhe Manager-i vazhdon ta ndjekë për ju te klienti: te `Qty to deliver` nëse keni faturuar së pari, te `Qty to invoice` nëse keni dorëzuar së pari. Në të dyja rastet, ai mbetet i dukshëm.
 
 ::: action
 Nëse keni ruajtur një pyetje të avancuar që kërkon porosi me statusin e vjetër `Delivered`, hapeni dhe kontrolloni nëse ende tregon atë që prisni.
@@ -133,4 +133,4 @@ Manager-i përkthehet nga vullnetarë anembanë botës. Me kalimin e viteve ishi
 
 I kaluam të 62 gjuhët dhe i pastruam këto. Asnjë formulim nuk u ndryshua. Aty ku një etiketë kishte përfunduar në gjuhën e gabuar, ajo shfaqet në anglisht derisa ta plotësojë një përkthyes. Edhe etiketa e re `Qty awaiting invoice` është tani për tani në anglisht.
 
-Tani e tutje, një kontroll automatik nuk i lë më të meta të tilla të hyjnë në një version.
+Një kontroll automatik tani kërkon të meta të tilla sa herë që përgatitet një version i ri i Manager-it.

@@ -1,7 +1,6 @@
 ---
-title: "Sigurnije prijave i Manager koji ostaje brz pod opterećenjem"
-description: "Odjava i promjena lozinke sada vrijede na svakom uređaju na kojem ste prijavljeni. A kada neki drugi program zatrpa Manager zahtjevima, ljudi koji u njemu rade više ne moraju čekati."
-sourceHash: "61c35f61ac2b"
+title: "Sigurnije prijave, a zauzeti programi manje usporavaju Manager"
+description: "Odjava i promjena lozinke sada vrijede na svakom uređaju na kojem ste prijavljeni. A kada neki drugi program zatrpa Manager zahtjevima, ti zahtjevi sada čekaju na red, pa ljudi koji rade u Manageru manje čekaju."
 strings:
   "A copy of the laptop's login": "Kopija prijave s laptopa"
   "Before": "Prije"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Prijavljeni ste na tri uređaja"
 labels:
   "Logout": "Odjava"
+sourceHash: "3e71089c334a"
 ---
-Tri poboljšanja za firme koje Manager koriste na internetu: za cloud izdanje i za serversko izdanje. Dva čine vašu prijavu sigurnijom. Jedno se brine da Manager ostane brz za ljude dok su drugi programi zauzeti njime.
+Tri poboljšanja za firme koje Manager koriste na internetu: za cloud izdanje i za serversko izdanje. Dva čine vašu prijavu sigurnijom. Jedno se brine da ljudi manje čekaju dok su drugi programi zauzeti Managerom.
 
-## Promjena lozinke štiti svaki uređaj
+## Promjena lozinke odjavljuje vaše druge uređaje
 
 Lozinku obično mijenjamo zato što se brinemo da je zna još neko. Do sada promjena lozinke nije ništa značila za one koji su već bili prijavljeni. Jednostavno su ostajali prijavljeni.
 
@@ -56,14 +56,14 @@ Opcija `Logout` sada poništava vašu prijavu u samom Manageru, a ne samo u preg
 
 Prije je preglednik zaboravljao da ste prijavljeni, ali bi Manager i dalje prihvatio tu istu prijavu da ju je neko uspio kopirati. Za to su trebali trud i loša namjera, ali na zajedničkom ili posuđenom računaru upravo to želite isključiti. Sada je isključeno: kada se odjavite, ta prijava više ne vrijedi nigdje.
 
-## Manager ostaje brz i kada su drugi programi zauzeti
+## Zauzeti programi manje usporavaju Manager
 
 Mnoge firme povezuju Manager s drugim softverom: internet prodavnica koja izrađuje fakture, skripta koja preko noći uvozi bankovne transakcije. Ti programi mogu slati zahtjeve mnogo brže nego što čovjek klikće.
 
-Dvije stvari su promijenjene kako ljudi koji rade u Manageru to ne bi osjetili:
+Dvije stvari su promijenjene kako bi ljudi koji rade u Manageru to manje osjetili:
 
-- **Zahtjevi programa čekaju na red.** Kada program pošalje više nego što server može obraditi odjednom, višak zahtjeva čeka u kratkom redu. Program samo malo kasnije dobije svoje odgovore. Ljudi koji Manager koriste u pregledniku nikada ne čekaju u tom redu.
-- **Programi se brže prepoznaju.** Provjera lozinke je namjerno spora, kako bi pogađanje bilo beznadežno. Program je ranije kroz tu provjeru prolazio pri svakom pojedinom zahtjevu. Sada Manager pamti program koji je već pustio, pa se provjera radi jednom. Pogrešne lozinke se i dalje provjeravaju u potpunosti, svaki put.
+- **Zahtjevi programa čekaju na red.** Kada program pošalje više nego što server može obraditi odjednom, višak zahtjeva čeka u kratkom redu. Program samo malo kasnije dobije svoje odgovore. Ljudi koji Manager koriste u pregledniku ne čekaju u tom redu.
+- **Programi se brže prepoznaju.** Provjera lozinke je namjerno spora, kako bi usporila svakoga ko je pokušava pogoditi. Program je ranije kroz tu provjeru prolazio pri svakom pojedinom zahtjevu. Sada Manager pamti program koji je već pustio, pa se provjera radi jednom. Pogrešne lozinke se i dalje provjeravaju u potpunosti, svaki put.
 
 **Zašto je ovo važno:** noćni uvoz ili zauzeta integracija nikada ne bi smjeli biti razlog što vam ekran djeluje sporo.
 

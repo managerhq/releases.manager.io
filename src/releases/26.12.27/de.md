@@ -1,7 +1,6 @@
 ---
-title: "Behalten Sie Waren im Blick, die vor der Rechnung unterwegs waren"
+title: "Waren, die vor der Rechnung unterwegs waren, bekommen eigene Spalten"
 description: "Zwei neue Spalten zeigen, was Sie geliefert, aber noch nicht berechnet haben, und was Sie erhalten haben, wofür aber noch keine Rechnung gekommen ist. Aufträge bekommen einen klaren Status. Und die Übersetzungen in 62 Sprachen wurden aufgeräumt."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 Stühle (ein Lagerartikel)"
   "10 hours of consulting": "10 Stunden Beratung"
@@ -56,10 +55,11 @@ labels:
   "Completed": "vollständig"
   "Cancelled": "Storniert"
   "Delivered": "Geliefert"
+sourceHash: "0f3c444257a7"
 ---
 Im wirklichen Leben sind Waren oft schneller als der Papierkram. Sie übergeben einem Kunden heute Stühle und stellen die Rechnung am Monatsende. Ein Lieferant lädt eine Palette ab, und seine Rechnung folgt eine Woche später.
 
-Manager hat das schon immer richtig erfasst. Was es nicht gut konnte, war, es zu *zeigen*. Diese Version behebt das.
+Manager hat das bereits richtig erfasst. Was es nicht gut konnte, war, es zu *zeigen*. Diese Version behebt das.
 
 ## Zwei neue Spalten für Waren ohne Rechnung
 
@@ -70,7 +70,7 @@ Manager hat das schon immer richtig erfasst. Was es nicht gut konnte, war, es zu
 
 Schalten Sie sie über `Edit columns` ein. Klicken Sie auf eine Zahl, um zu sehen, welche Kunden, Lieferanten und Artikel dahinterstecken, und klicken Sie noch einmal, um die Belege selbst zu öffnen.
 
-**Warum das besser ist:** Genau diese Waren werden vergessen. Ware, die ohne Rechnung hinausging, ist Geld, das Sie noch nicht eingefordert haben. Ware, die ohne Rechnung ankam, ist eine Rechnung, die noch unterwegs ist. Jetzt gibt es für beides eine Zahl, die Sie auf einen Blick sehen, und eine Liste, die Sie abarbeiten können.
+**Warum das besser ist:** Das sind die Waren, die man leicht vergisst. Ware, die ohne Rechnung hinausging, ist Geld, das Sie noch nicht eingefordert haben. Ware, die ohne Rechnung ankam, ist eine Rechnung, die noch unterwegs ist. Jetzt gibt es für beides eine Zahl, die Sie auf einen Blick sehen, und eine Liste, die Sie abarbeiten können.
 
 ## Was Sie noch schulden, bleibt nicht mehr verborgen
 
@@ -118,7 +118,7 @@ Sehen Sie sich den Unterschied selbst an:
 
 <div data-widget="order-status"></div>
 
-Ein Auftrag über Waren steht auf `Completed`, sobald jeder Artikel darauf berechnet *oder* geliefert ist, je nachdem, was zuerst kommt. Das mag früh klingen, ist aber Absicht. Ein Auftrag ist ein Versprechen. Sobald Sie berechnen oder liefern, ist aus dem Versprechen etwas Handfestes geworden, und Manager verfolgt es für Sie beim Kunden weiter: in `Qty to deliver`, wenn Sie zuerst berechnet haben, in `Qty to invoice`, wenn Sie zuerst geliefert haben. Nichts geht unter.
+Ein Auftrag über Waren steht auf `Completed`, sobald jeder Artikel darauf berechnet *oder* geliefert ist, je nachdem, was zuerst kommt. Das mag früh klingen, ist aber Absicht. Ein Auftrag ist ein Versprechen. Sobald Sie berechnen oder liefern, ist aus dem Versprechen etwas Handfestes geworden, und Manager verfolgt es für Sie beim Kunden weiter: in `Qty to deliver`, wenn Sie zuerst berechnet haben, in `Qty to invoice`, wenn Sie zuerst geliefert haben. So oder so bleibt es im Blick.
 
 ::: action
 Wenn Sie eine erweiterte Abfrage gespeichert haben, die nach Aufträgen mit dem alten Status `Delivered` sucht, öffnen Sie sie und prüfen Sie, ob sie noch zeigt, was Sie erwarten.
@@ -132,4 +132,4 @@ Manager wird von Freiwilligen auf der ganzen Welt übersetzt. Über die Jahre ha
 
 Wir sind alle 62 Sprachen durchgegangen und haben das bereinigt. Kein Wortlaut wurde geändert. Wo eine Beschriftung in der falschen Sprache gelandet war, wird sie auf Englisch angezeigt, bis ein Übersetzer sie ergänzt. Auch die neue Beschriftung `Qty awaiting invoice` ist vorerst auf Englisch.
 
-Von nun an verhindert eine automatische Prüfung, dass solche Schönheitsfehler noch einmal in eine Version gelangen.
+Eine automatische Prüfung sucht jetzt nach solchen Schönheitsfehlern, wann immer eine neue Version von Manager zusammengestellt wird.

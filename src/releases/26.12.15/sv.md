@@ -1,7 +1,6 @@
 ---
-title: "Säkrare inloggning, och ett Manager som håller sig snabbt under belastning"
-description: "När du loggar ut eller byter lösenord gäller det nu alla enheter där du är inloggad. Och när ett annat program skickar en flod av förfrågningar till Manager behöver de som arbetar i det inte längre vänta."
-sourceHash: "61c35f61ac2b"
+title: "Säkrare inloggning, och upptagna program saktar ner Manager mindre"
+description: "När du loggar ut eller byter lösenord gäller det nu alla enheter där du är inloggad. Och när ett annat program skickar en flod av förfrågningar till Manager får de förfrågningarna nu vänta på sin tur, så att de som arbetar i Manager får vänta mindre."
 strings:
   "A copy of the laptop's login": "En kopia av den bärbara datorns inloggning"
   "Before": "Förut"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Du är inloggad på tre enheter"
 labels:
   "Logout": "Logga ut"
+sourceHash: "3e71089c334a"
 ---
-Tre förbättringar för företag som använder Manager online: molnversionen och serverversionen. Två gör din inloggning säkrare. En håller Manager snabbt för människor medan andra program är upptagna med det.
+Tre förbättringar för företag som använder Manager online: molnversionen och serverversionen. Två gör din inloggning säkrare. En gör att människor får vänta mindre medan andra program är upptagna med Manager.
 
-## Ett lösenordsbyte skyddar alla enheter
+## Ett lösenordsbyte loggar ut dina andra enheter
 
 Det vanligaste skälet att byta lösenord är oron för att någon annan kan det. Hittills gjorde ett byte ingenting åt den som redan var inloggad. Den personen förblev helt enkelt inloggad.
 
@@ -56,14 +56,14 @@ Det finns inget att ställa in. Räkna bara med att du får logga in igen på di
 
 Förut glömde webbläsaren att du var inloggad, men Manager hade fortfarande godtagit samma inloggning om någon hade lyckats kopiera den. Det krävde både möda och ont uppsåt, men på en delad eller lånad dator är det precis det man vill utesluta. Nu är det uteslutet: när du har loggat ut är den inloggningen avslutad överallt.
 
-## Manager håller sig snabbt när andra program är upptagna
+## Upptagna program saktar ner Manager mindre
 
 Många företag kopplar andra program till Manager: en webbutik som skapar fakturor, ett skript som importerar banktransaktioner över natten. Sådana program kan skicka förfrågningar mycket snabbare än en människa klickar.
 
-Två saker har ändrats så att de som arbetar i Manager inte märker av det:
+Två saker har ändrats så att de som arbetar i Manager märker av det mindre:
 
-- **Förfrågningar från program får vänta på sin tur.** När ett program skickar fler förfrågningar än servern klarar på en gång får de överskjutande vänta i en kort kö. Programmet får bara sina svar lite senare. Människor som använder Manager i en webbläsare står aldrig i den kön.
-- **Program känns igen snabbare.** Att kontrollera ett lösenord går långsamt med flit, för att göra det hopplöst att gissa. Ett program fick tidigare gå igenom den kontrollen vid varje enskild förfrågan. Nu kommer Manager ihåg ett program som det redan har släppt in, så kontrollen görs en gång. Felaktiga lösenord kontrolleras fortfarande fullt ut, varje gång.
+- **Förfrågningar från program får vänta på sin tur.** När ett program skickar fler förfrågningar än servern klarar på en gång får de överskjutande vänta i en kort kö. Programmet får bara sina svar lite senare. Människor som använder Manager i en webbläsare står inte i den kön.
+- **Program känns igen snabbare.** Att kontrollera ett lösenord går långsamt med flit, för att bromsa den som försöker gissa det. Ett program fick tidigare gå igenom den kontrollen vid varje enskild förfrågan. Nu kommer Manager ihåg ett program som det redan har släppt in, så kontrollen görs en gång. Felaktiga lösenord kontrolleras fortfarande fullt ut, varje gång.
 
 **Varför det spelar roll:** en nattlig import eller en flitig integration ska aldrig vara skälet till att din skärm känns långsam.
 

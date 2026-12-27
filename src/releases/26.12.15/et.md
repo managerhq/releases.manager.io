@@ -1,7 +1,6 @@
 ---
-title: "Turvalisem sisselogimine ja Manager, mis püsib kiire ka suure koormuse all"
-description: "Väljalogimine ja salasõna vahetamine jõuavad nüüd iga seadmeni, kuhu olete sisse logitud. Ja kui mõni teine programm saadab Managerile päringute tulva, ei pea Manageri kasutavad inimesed enam ootama."
-sourceHash: "61c35f61ac2b"
+title: "Turvalisem sisselogimine ja usinad programmid aeglustavad Manageri vähem"
+description: "Väljalogimine ja salasõna vahetamine jõuavad nüüd iga seadmeni, kuhu olete sisse logitud. Ja kui mõni teine programm saadab Managerile päringute tulva, ootavad need päringud nüüd oma järjekorda, nii et Manageri kasutavad inimesed peavad vähem ootama."
 strings:
   "A copy of the laptop's login": "Sülearvuti sisselogimise koopia"
   "Before": "Enne"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Olete sisse logitud kolmes seadmes"
 labels:
   "Logout": "Logi välja"
+sourceHash: "3e71089c334a"
 ---
-Kolm täiustust ettevõtetele, kes kasutavad Manageri võrgus: pilveversioonis ja serveriversioonis. Kaks neist teevad teie sisselogimise turvalisemaks. Kolmas hoiab Manageri inimeste jaoks kiirena ka siis, kui teised programmid sellega usinalt tööd teevad.
+Kolm täiustust ettevõtetele, kes kasutavad Manageri võrgus: pilveversioonis ja serveriversioonis. Kaks neist teevad teie sisselogimise turvalisemaks. Kolmas tähendab, et inimesed peavad vähem ootama, kui teised programmid Manageriga usinalt tööd teevad.
 
-## Salasõna vahetamine kaitseb iga seadet
+## Salasõna vahetamine logib teie teised seadmed välja
 
 Tavaliselt vahetatakse salasõna siis, kui on mure, et keegi teine teab seda. Seni ei mõjutanud vahetamine kuidagi neid, kes olid juba sisse logitud. Nad jäid lihtsalt sisse.
 
@@ -56,14 +56,14 @@ Nupp `Logout` tühistab nüüd teie sisselogimise Manageris endas, mitte ainult 
 
 Varem unustas brauser, et olite sisse logitud, kuid Manager oleks sama sisselogimise ikka vastu võtnud, kui kellelgi oleks õnnestunud see kopeerida. See nõudis vaeva ja halbu kavatsusi, aga jagatud või laenatud arvutis tahate just selle välistada. Nüüd on see välistatud: kui olete välja loginud, on see sisselogimine kõikjal lõppenud.
 
-## Manager püsib kiire ka siis, kui teised programmid on ametis
+## Usinad programmid aeglustavad Manageri vähem
 
 Paljud ettevõtted ühendavad Manageriga muud tarkvara: veebipoe, mis loob arveid, või skripti, mis impordib öösel pangatehinguid. Sellised programmid suudavad päringuid saata palju kiiremini, kui inimene klõpsab.
 
-Kaks asja muutus, et Manageris töötavad inimesed seda ei tunneks:
+Kaks asja muutus, et Manageris töötavad inimesed seda vähem tunneksid:
 
-- **Programmide päringud ootavad oma järjekorda.** Kui programm saadab rohkem päringuid, kui server korraga teenindada jõuab, ootavad ülejäänud lühikeses järjekorras. Programm saab oma vastused lihtsalt veidi hiljem. Inimesed, kes kasutavad Manageri brauseris, selles järjekorras kunagi ei oota.
-- **Programmid tuntakse kiiremini ära.** Salasõna kontrollimine on meelega aeglane, et äraarvamine oleks lootusetu. Varem läbis programm selle kontrolli iga üksiku päringuga. Nüüd jätab Manager meelde programmi, mille ta on juba sisse lasknud, nii et kontroll tehakse ühe korra. Valesid salasõnu kontrollitakse endiselt täies mahus, iga kord.
+- **Programmide päringud ootavad oma järjekorda.** Kui programm saadab rohkem päringuid, kui server korraga teenindada jõuab, ootavad ülejäänud lühikeses järjekorras. Programm saab oma vastused lihtsalt veidi hiljem. Inimesed, kes kasutavad Manageri brauseris, selles järjekorras ei oota.
+- **Programmid tuntakse kiiremini ära.** Salasõna kontrollimine on meelega aeglane, et aeglustada seda, kes proovib salasõna ära arvata. Varem läbis programm selle kontrolli iga üksiku päringuga. Nüüd jätab Manager meelde programmi, mille ta on juba sisse lasknud, nii et kontroll tehakse ühe korra. Valesid salasõnu kontrollitakse endiselt täies mahus, iga kord.
 
 **Miks see on oluline:** öine import või tiheda liiklusega liidestus ei tohiks kunagi olla põhjus, miks teie ekraan tundub aeglane.
 

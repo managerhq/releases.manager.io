@@ -1,7 +1,6 @@
 ---
 title: "Los registros con fecha anterior ahora aparecen en todas las fechas"
-description: "Si usted ingresaba una transacción con fecha anterior a todo lo que ya había en una cuenta, los saldos de las fechas intermedias podían no incluirla. Ahora son correctos en todas las fechas."
-sourceHash: "705c55d47e04"
+description: "Si usted ingresaba una transacción con fecha anterior a todo lo que ya había en una cuenta, los saldos de las fechas intermedias podían no incluirla. Ahora esos saldos la incluyen."
 strings:
   "1 March": "1 de marzo"
   "10 January": "10 de enero"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Mostrar el saldo al"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Esta fecha es anterior al 1 de marzo, que antes era el primer día de la cuenta. Manager actuaba como si nada pudiera haber ocurrido tan temprano y dejaba fuera el alquiler de enero."
   "Transaction": "Transacción"
+sourceHash: "278fc2e343c7"
 ---
 Una sola corrección en esta versión, para una situación poco frecuente en la que Manager mostraba un saldo al que le faltaba una transacción que usted había ingresado.
 
@@ -49,9 +49,9 @@ Solo si usted ingresaba algo con fecha *anterior* a la transacción más antigua
 
 No se limitaba a las cuentas bancarias. Lo mismo podía ocurrir con cualquier cuenta, y con los saldos de empleados, activos fijos y artículos de inventario.
 
-## Sus datos siempre estuvieron a salvo
+## Sus datos no se vieron afectados
 
-No se perdió nada ni se guardó nada mal. La transacción quedó guardada exactamente como usted la ingresó. Manager lleva totales acumulados para que los saldos aparezcan al instante, y uno de esos totales pasaba por alto el nuevo registro en las fechas tempranas.
+No se perdió nada ni se guardó nada mal. La transacción quedó guardada exactamente como usted la ingresó. Manager lleva totales acumulados para que los saldos aparezcan rápido, y uno de esos totales pasaba por alto el nuevo registro en las fechas tempranas.
 
 ## Qué cambió
 

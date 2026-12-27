@@ -1,6 +1,6 @@
 ---
 title: Back-dated entries now show up on every date
-description: If you entered a transaction dated earlier than anything already in an account, balances for the dates in between could miss it. They are now right on every date.
+description: If you entered a transaction dated earlier than anything already in an account, balances for the dates in between could miss it. Those balances now include it.
 areas: [Reports, Balances]
 ---
 One fix in this release, for a rare situation where Manager showed a balance that was missing a transaction you had entered.
@@ -28,9 +28,9 @@ Only if you entered something dated *before* the earliest transaction already in
 
 It was not limited to bank accounts. The same could happen with any account, and with the balances of employees, fixed assets and inventory items.
 
-## Your data was always safe
+## Your data was not affected
 
-Nothing was lost or stored wrongly. The transaction was saved exactly as you entered it. Manager keeps running totals so that balances appear instantly, and one of those totals overlooked the new entry for early dates.
+Nothing was lost or stored wrongly. The transaction was saved exactly as you entered it. Manager keeps running totals so that balances appear quickly, and one of those totals overlooked the new entry for early dates.
 
 ## What changed
 

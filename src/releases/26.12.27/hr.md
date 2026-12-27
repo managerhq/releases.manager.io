@@ -1,7 +1,6 @@
 ---
-title: "Roba koja je krenula prije računa više vam neće promaknuti"
+title: "Roba koja je krenula prije računa dobiva vlastite stupce"
 description: "Dva nova stupca pokazuju što ste isporučili, a još niste fakturirali, i što ste zaprimili, a još vam nije fakturirano. Narudžbe dobivaju jedan jasan Status. A prijevodi na 62 jezika su pospremljeni."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolica (artikl)"
   "10 hours of consulting": "10 sati savjetovanja"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Završeno"
   "Cancelled": "Otkazano"
   "Delivered": "Dostavljeno"
+sourceHash: "0f3c444257a7"
 ---
 U stvarnom životu roba često krene prije papira. Kupcu danas predate stolice, a račun izdate na kraju mjeseca. Dobavljač istovari paletu, a njegov račun stigne tjedan dana kasnije.
 
-Manager je to oduvijek ispravno bilježio. Ono što nije radio dobro bilo je to *prikazati*. Ovo izdanje to ispravlja.
+Manager je to već ispravno bilježio. Ono što nije radio dobro bilo je to *prikazati*. Ovo izdanje to ispravlja.
 
 ## Dva nova stupca za robu bez računa
 
@@ -70,7 +70,7 @@ Manager je to oduvijek ispravno bilježio. Ono što nije radio dobro bilo je to 
 
 Uključite ih naredbom `Edit columns`. Kliknite bilo koji broj da vidite koji kupci, dobavljači i artikli stoje iza njega, a kliknite ponovno da otvorite same dokumente.
 
-**Zašto je ovo bolje:** upravo se ta roba zaboravlja. Zaliha koja je otišla bez računa novac je koji još niste zatražili. Zaliha koja je stigla bez računa račun je koji je na putu. Sada za svaku imate broj koji možete vidjeti jednim pogledom i popis koji možete redom riješiti.
+**Zašto je ovo bolje:** to je roba koju je lako zaboraviti. Zaliha koja je otišla bez računa novac je koji još niste zatražili. Zaliha koja je stigla bez računa račun je koji je na putu. Sada za svaku imate broj koji možete vidjeti jednim pogledom i popis koji možete redom riješiti.
 
 ## Ono što još dugujete više nije skriveno
 
@@ -118,7 +118,7 @@ Uvjerite se sami u razliku:
 
 <div data-widget="order-status"></div>
 
-Narudžba za robu dobiva status `Completed` čim je svaka stavka na njoj fakturirana *ili* isporučena, što god bude prije. To može zvučati prerano, ali je namjerno. Narudžba je obećanje. Kada fakturirate ili isporučite, obećanje je postalo nešto stvarno i Manager ga nastavlja pratiti za vas kod kupca: u stupcu `Qty to deliver` ako ste prvo fakturirali, u stupcu `Qty to invoice` ako ste prvo isporučili. Ništa vam ne može promaknuti.
+Narudžba za robu dobiva status `Completed` čim je svaka stavka na njoj fakturirana *ili* isporučena, što god bude prije. To može zvučati prerano, ali je namjerno. Narudžba je obećanje. Kada fakturirate ili isporučite, obećanje je postalo nešto stvarno i Manager ga nastavlja pratiti za vas kod kupca: u stupcu `Qty to deliver` ako ste prvo fakturirali, u stupcu `Qty to invoice` ako ste prvo isporučili. U oba slučaja ostaje vam pred očima.
 
 ::: action
 Ako ste spremili napredni upit koji traži narudžbe sa starim statusom `Delivered`, otvorite ga i provjerite prikazuje li i dalje ono što očekujete.
@@ -132,4 +132,4 @@ Manager prevode volonteri širom svijeta. Tijekom godina nakupile su se sitne ne
 
 Prošli smo kroz sva 62 jezika i to počistili. Nijedan tekst nije promijenjen. Gdje je natpis završio u pogrešnom jeziku, prikazuje se na engleskom dok ga prevoditelj ne upiše. Novi natpis `Qty awaiting invoice` zasad je također na engleskom.
 
-Odsad automatska provjera sprječava da takve nepravilnosti ponovno uđu u neko izdanje.
+Automatska provjera sada traži takve nepravilnosti kad god se sastavlja nova verzija Managera.

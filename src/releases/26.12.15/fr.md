@@ -1,7 +1,6 @@
 ---
-title: "Des connexions plus sûres, et un Manager qui reste rapide même très sollicité"
-description: "Se déconnecter et changer de mot de passe agissent désormais sur tous les appareils où vous êtes connecté. Et lorsqu'un autre programme envoie à Manager une avalanche de requêtes, les personnes qui l'utilisent n'ont plus à attendre."
-sourceHash: "61c35f61ac2b"
+title: "Des connexions plus sûres, et des programmes très actifs qui ralentissent moins Manager"
+description: "Se déconnecter et changer de mot de passe agissent désormais sur tous les appareils où vous êtes connecté. Et lorsqu'un autre programme envoie à Manager une avalanche de requêtes, ces requêtes passent désormais chacune à leur tour, si bien que les personnes qui utilisent Manager sont moins retardées."
 strings:
   "A copy of the laptop's login": "Une copie de la connexion du portable"
   "Before": "Avant"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Vous êtes connecté sur trois appareils"
 labels:
   "Logout": "Déconnexion"
+sourceHash: "3e71089c334a"
 ---
-Trois améliorations pour les entreprises qui utilisent Manager en ligne : l'édition Cloud et l'édition serveur. Deux rendent votre connexion plus sûre. La troisième garde Manager rapide pour les personnes pendant que d'autres programmes le sollicitent.
+Trois améliorations pour les entreprises qui utilisent Manager en ligne : l'édition Cloud et l'édition serveur. Deux rendent votre connexion plus sûre. La troisième fait que les personnes sont moins retardées pendant que d'autres programmes sollicitent Manager.
 
-## Changer de mot de passe protège tous vos appareils
+## Changer de mot de passe déconnecte vos autres appareils
 
 En général, on change de mot de passe parce qu'on craint que quelqu'un d'autre le connaisse. Jusqu'ici, ce changement n'avait aucun effet sur une personne déjà connectée. Elle restait tout simplement connectée.
 
@@ -56,14 +56,14 @@ Rien à configurer. Attendez-vous simplement à devoir vous reconnecter sur vos 
 
 Auparavant, le navigateur oubliait que vous étiez connecté, mais Manager aurait encore accepté cette même connexion si quelqu'un avait réussi à la copier. Il fallait pour cela des efforts et de mauvaises intentions, mais sur un ordinateur partagé ou emprunté, c'est exactement ce que l'on veut exclure. C'est maintenant exclu : dès que vous vous déconnectez, cette connexion est terminée partout.
 
-## Manager reste rapide quand d'autres programmes sont à l'œuvre
+## Les programmes très actifs ralentissent moins Manager
 
 Beaucoup d'entreprises relient d'autres logiciels à Manager : une boutique en ligne qui crée des factures, un script qui importe les transactions bancaires pendant la nuit. Ces programmes peuvent envoyer des requêtes bien plus vite qu'une personne ne clique.
 
-Deux choses ont changé pour que les personnes qui travaillent dans Manager ne le ressentent pas :
+Deux choses ont changé pour que les personnes qui travaillent dans Manager le ressentent moins :
 
-- **Les requêtes des programmes passent chacune à leur tour.** Quand un programme en envoie plus que le serveur ne peut en traiter à la fois, les requêtes en trop patientent dans une courte file d'attente. Le programme reçoit simplement ses réponses un peu plus tard. Les personnes qui utilisent Manager dans un navigateur n'attendent jamais dans cette file.
-- **Les programmes sont reconnus plus vite.** La vérification d'un mot de passe est volontairement lente, pour ôter tout espoir à qui voudrait le deviner. Un programme subissait cette vérification à chaque requête. Désormais, Manager se souvient d'un programme qu'il a déjà laissé entrer, et la vérification n'est faite qu'une fois. Les mots de passe erronés sont toujours vérifiés entièrement, à chaque fois.
+- **Les requêtes des programmes passent chacune à leur tour.** Quand un programme en envoie plus que le serveur ne peut en traiter à la fois, les requêtes en trop patientent dans une courte file d'attente. Le programme reçoit simplement ses réponses un peu plus tard. Les personnes qui utilisent Manager dans un navigateur n'attendent pas dans cette file.
+- **Les programmes sont reconnus plus vite.** La vérification d'un mot de passe est volontairement lente, pour ralentir quiconque essaie de le deviner. Un programme subissait cette vérification à chaque requête. Désormais, Manager se souvient d'un programme qu'il a déjà laissé entrer, et la vérification n'est faite qu'une fois. Les mots de passe erronés sont toujours vérifiés entièrement, à chaque fois.
 
 **Pourquoi c'est important :** une importation nocturne ou une intégration très active ne devrait jamais être la raison pour laquelle votre écran vous paraît lent.
 

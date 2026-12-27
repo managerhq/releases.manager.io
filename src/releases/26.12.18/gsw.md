@@ -1,7 +1,6 @@
 ---
 title: "Rückdatierte Einträge erscheinen jetzt an jedem Datum"
-description: "Wenn Sie eine Transaktion erfasst haben, die früher datiert war als alles, was bereits auf einem Konto stand, konnte sie in den Saldi für die Tage dazwischen fehlen. Jetzt stimmen sie an jedem Datum."
-sourceHash: "705c55d47e04"
+description: "Wenn Sie eine Transaktion erfasst haben, die früher datiert war als alles, was bereits auf einem Konto stand, konnte sie in den Saldi für die Tage dazwischen fehlen. Jetzt ist sie in diesen Saldi enthalten."
 strings:
   "1 March": "1. März"
   "10 January": "10. Januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Saldo anzeigen per"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Dieses Datum liegt vor dem 1. März, der früher der erste Tag des Kontos war. Manager tat so, als hätte so früh nichts passieren können, und liess die Januar-Miete weg."
   "Transaction": "Transaktion"
+sourceHash: "278fc2e343c7"
 ---
 Eine Korrektur in dieser Version, für eine seltene Situation, in der Manager einen Saldo anzeigte, in dem eine von Ihnen erfasste Transaktion fehlte.
 
@@ -49,9 +49,9 @@ Nur wenn Sie etwas erfasst haben, das *vor* der frühesten Transaktion datiert w
 
 Es war nicht auf Bankkonten beschränkt. Dasselbe konnte bei jedem Konto passieren, ebenso bei den Saldi von Angestellten, Anlagegütern und Inventarartikeln.
 
-## Ihre Daten waren immer sicher
+## Ihre Daten waren nicht betroffen
 
-Nichts ging verloren oder wurde falsch gespeichert. Die Transaktion wurde genau so gespeichert, wie Sie sie erfasst haben. Manager führt laufende Totale mit, damit Saldi sofort erscheinen, und eines dieser Totale übersah den neuen Eintrag für frühe Daten.
+Nichts ging verloren oder wurde falsch gespeichert. Die Transaktion wurde genau so gespeichert, wie Sie sie erfasst haben. Manager führt laufende Totale mit, damit Saldi schnell erscheinen, und eines dieser Totale übersah den neuen Eintrag für frühe Daten.
 
 ## Was sich geändert hat
 

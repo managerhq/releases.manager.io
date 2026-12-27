@@ -1,7 +1,6 @@
 ---
-title: "Fakturadan oldin harakatlangan tovarlarni endi hech qachon ko'zdan qochirmaysiz"
+title: "Fakturadan oldin harakatlangan tovarlar o'z ustunlariga ega bo'ldi"
 description: "Ikkita yangi ustun siz yetkazib bergan, lekin hali faktura yozmagan narsalarni hamda siz qabul qilib olgan, lekin sizga hali faktura yozilmagan narsalarni ko'rsatadi. Buyurtmalar bitta aniq Holatga ega bo'ldi. 62 tildagi tarjimalar ham tartibga keltirildi."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 ta stul (inventar buyumi)"
   "10 hours of consulting": "10 soat maslahat xizmati"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Tugallangan"
   "Cancelled": "Bekor qilindi"
   "Delivered": "Yetkazildi"
+sourceHash: "0f3c444257a7"
 ---
 Hayotda tovarlar ko'pincha hujjatlardan oldin harakatlanadi. Bugun mijozga stullarni topshirasiz, fakturani esa oy oxirida yozasiz. Ta'minotchi bir taglik tovar tashlab ketadi, uning fakturasi esa bir haftadan keyin keladi.
 
-Manager buni har doim to'g'ri qayd etib kelgan. U yaxshi uddalamagan narsa buni *ko'rsatish* edi. Bu reliz shuni tuzatadi.
+Manager buni allaqachon to'g'ri qayd etib kelgan. U yaxshi uddalamagan narsa buni *ko'rsatish* edi. Bu reliz shuni tuzatadi.
 
 ## Fakturasiz tovarlar uchun ikkita yangi ustun
 
@@ -71,7 +71,7 @@ Manager buni har doim to'g'ri qayd etib kelgan. U yaxshi uddalamagan narsa buni 
 
 Ularni `Edit columns` orqali yoqing. Istalgan raqam ortida qaysi mijozlar, ta'minotchilar va buyumlar turganini ko'rish uchun uni bosing, hujjatlarning o'zini ochish uchun esa yana bir marta bosing.
 
-**Bu nimasi bilan yaxshiroq:** aynan shu tovarlar unutilib qoladi. Fakturasiz chiqib ketgan tovar siz hali so'ramagan puldir. Fakturasiz kelgan tovar esa yo'lda kelayotgan to'lov hisobidir. Endi ularning har birida bir qarashda ko'rinadigan raqam va birma-bir ishlab chiqish mumkin bo'lgan ro'yxat bor.
+**Bu nimasi bilan yaxshiroq:** bular unutib qo'yish oson bo'lgan tovarlardir. Fakturasiz chiqib ketgan tovar siz hali so'ramagan puldir. Fakturasiz kelgan tovar esa yo'lda kelayotgan to'lov hisobidir. Endi ularning har birida bir qarashda ko'rinadigan raqam va birma-bir ishlab chiqish mumkin bo'lgan ro'yxat bor.
 
 ## Hali qarzdor bo'lgan narsangiz endi yashirin emas
 
@@ -119,7 +119,7 @@ Farqni o'zingiz ko'ring:
 
 <div data-widget="order-status"></div>
 
-Tovarlar buyurtmasi undagi har bir buyumga faktura yozilishi *yoki* u yetkazib berilishi bilan, qaysi biri oldin bo'lsa, `Completed` bo'ladi. Bu ertaroqdek tuyulishi mumkin, lekin ataylab shunday qilingan. Buyurtma bu va'da. Faktura yozganingiz yoki yetkazib berganingizdan keyin va'da haqiqiy narsaga aylanadi va Manager uni siz uchun mijoz ostida kuzatishda davom etadi: avval faktura yozgan bo'lsangiz `Qty to deliver` ustunida, avval yetkazib bergan bo'lsangiz `Qty to invoice` ustunida. Hech narsa e'tibordan chetda qolmaydi.
+Tovarlar buyurtmasi undagi har bir buyumga faktura yozilishi *yoki* u yetkazib berilishi bilan, qaysi biri oldin bo'lsa, `Completed` bo'ladi. Bu ertaroqdek tuyulishi mumkin, lekin ataylab shunday qilingan. Buyurtma bu va'da. Faktura yozganingiz yoki yetkazib berganingizdan keyin va'da haqiqiy narsaga aylanadi va Manager uni siz uchun mijoz ostida kuzatishda davom etadi: avval faktura yozgan bo'lsangiz `Qty to deliver` ustunida, avval yetkazib bergan bo'lsangiz `Qty to invoice` ustunida. Ikkala holda ham u ko'z oldingizda qoladi.
 
 ::: action
 Agar eski `Delivered` holatidagi buyurtmalarni qidiradigan kengaytirilgan so'rovni saqlab qo'ygan bo'lsangiz, uni oching va u hali ham siz kutgan narsani ko'rsatayotganini tekshiring.
@@ -133,4 +133,4 @@ Manager'ni butun dunyodagi ko'ngillilar tarjima qiladi. Yillar davomida mayda nu
 
 Biz barcha 62 tilni ko'rib chiqdik va bularni tozaladik. Hech qanday ibora o'zgartirilmadi. Yorliq boshqa tilga tushib qolgan joylarda, tarjimon uni to'ldirmaguncha, u ingliz tilida ko'rsatiladi. Yangi `Qty awaiting invoice` yorlig'i ham hozircha ingliz tilida.
 
-Bundan buyon avtomatik tekshiruv bunday nuqsonlarning yana relizga tushib qolishiga yo'l qo'ymaydi.
+Endi Manager'ning yangi versiyasi har safar tayyorlanganda avtomatik tekshiruv bunday nuqsonlarni qidiradi.

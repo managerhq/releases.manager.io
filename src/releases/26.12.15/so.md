@@ -1,7 +1,6 @@
 ---
-title: "Galitaan ka ammaan badan, iyo Manager degdeg ahaanaya xitaa marka culays saaran yahay"
-description: "Ka bixidda iyo beddelidda erey sireedkaaga hadda waxay gaaraan qalab kasta oo aad ku gashan tahay. Marka barnaamij kale uu Manager ku daadiyo codsiyo badan, dadka isticmaalaya mar dambe ma sugayaan."
-sourceHash: "61c35f61ac2b"
+title: "Galitaan ka ammaan badan, barnaamijyada mashquulka ahina Manager si ka yar ayay u gaabiyaan"
+description: "Ka bixidda iyo beddelidda erey sireedkaaga hadda waxay gaaraan qalab kasta oo aad ku gashan tahay. Marka barnaamij kale uu Manager ku daadiyo codsiyo badan, codsiyadaasi hadda way is dhaafsadaan, sidaas darteed dadka Manager isticmaalaya si ka yar ayaa loo daahiyaa."
 strings:
   "A copy of the laptop's login": "Nuqul ka mid ah galitaanka laabtobka"
   "Before": "Markii hore"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Waxaad ku gashan tahay saddex qalab"
 labels:
   "Logout": "Ka Bax"
+sourceHash: "3e71089c334a"
 ---
-Saddex horumar oo loogu talagalay ganacsiyada Manager ka isticmaala internetka: daabacaadda cloud-ka iyo daabacaadda server-ka. Laba ka mid ah waxay galitaankaaga ka dhigayaan mid ka ammaan badan. Midka saddexaad wuxuu Manager dadka uga dhigayaa mid degdeg ah inta barnaamijyo kale ay ku mashquulsan yihiin.
+Saddex horumar oo loogu talagalay ganacsiyada Manager ka isticmaala internetka: daabacaadda cloud-ka iyo daabacaadda server-ka. Laba ka mid ah waxay galitaankaaga ka dhigayaan mid ka ammaan badan. Midka saddexaad wuxuu ka dhigan yahay in dadka si ka yar loo daahiyo inta barnaamijyo kale ay Manager ku mashquulsan yihiin.
 
-## Beddelidda erey sireedka waxay ilaalisaa qalab kasta
+## Beddelidda erey sireedka waxay kaa saaraysaa qalabkaaga kale
 
 Sababta ugu badan ee erey sireed loo beddelo waa walwalka ah in qof kale uu yaqaan. Ilaa hadda, beddeliddiisu waxba kama qaban jirin qofkii horey u galay. Si fudud ayuu gudaha ugu sii jiri jiray.
 
@@ -56,14 +56,14 @@ Wax la dejinayo ma jiraan. Kaliya filo inaad mar kale gasho qalabkaaga kale ka d
 
 Markii hore, biraawsarku wuu illoobi jiray inaad gashan tahay, laakiin Manager wuu sii aqbali lahaa isla galitaankaas haddii qof uu ku guulaysan lahaa inuu nuqul ka sameeyo. Taasi waxay u baahnayd dadaal iyo ujeeddo xun, laakiin kombiyuutar la wadaago ama la amaahday waa waxa saxda ah ee aad doonayso inaad meesha ka saarto. Hadda meesha waa laga saaray: markaad ka baxdo, galitaankaasi meel kasta wuu ka dhammaaday.
 
-## Manager wuu degdeg ahaanayaa marka barnaamijyo kale ay mashquul yihiin
+## Barnaamijyada mashquulka ahi Manager si ka yar ayay u gaabiyaan
 
 Ganacsiyo badan ayaa Manager ku xira softiweer kale: dukaan internet oo qaansheegyo sameeya, ama iskiribti habeenkii soo dejisa dhaqdhaqaaqyada bangiga. Barnaamijyadani waxay codsiyo u diri karaan si aad uga dhakhso badan sida qofku wax u riixo.
 
-Laba shay ayaa la beddelay si aanay dadka Manager ku shaqaynaya u dareemin:
+Laba shay ayaa la beddelay si ay dadka Manager ku shaqaynaya si ka yar u dareemaan:
 
-- **Codsiyada barnaamijyadu way is dhaafsadaan.** Marka barnaamij uu diro wax ka badan inta server-ku hal mar qaadi karo, codsiyada dheeraadka ah waxay ku sugayaan saf gaaban. Barnaamijku jawaabihiisa wuxuu helayaa wax yar ka dib. Dadka Manager ka isticmaalaya biraawsar weligood safkaas kuma sugaan.
-- **Barnaamijyada si dhakhso badan ayaa loo aqoonsadaa.** Hubinta erey sireedka si ula kac ah ayaa loo gaabiyey, si malayntu u noqoto wax aan rajo lahayn. Barnaamijku wuxuu hubintaas mari jiray codsi kasta. Hadda Manager wuu xusuustaa barnaamij uu horey u soo galiyey, sidaas darteed hubinta hal mar ayaa la sameeyaa. Erey sireedyada khaldan weli si buuxda ayaa loo hubiyaa, mar kasta.
+- **Codsiyada barnaamijyadu way is dhaafsadaan.** Marka barnaamij uu diro wax ka badan inta server-ku hal mar qaadi karo, codsiyada dheeraadka ah waxay ku sugayaan saf gaaban. Barnaamijku jawaabihiisa wuxuu helayaa wax yar ka dib. Dadka Manager ka isticmaalaya biraawsar safkaas kuma sugaan.
+- **Barnaamijyada si dhakhso badan ayaa loo aqoonsadaa.** Hubinta erey sireedka si ula kac ah ayaa loo gaabiyey, si loo gaabiyo qof kasta oo isku dayaya inuu malaysto. Barnaamijku wuxuu hubintaas mari jiray codsi kasta. Hadda Manager wuu xusuustaa barnaamij uu horey u soo galiyey, sidaas darteed hubinta hal mar ayaa la sameeyaa. Erey sireedyada khaldan weli si buuxda ayaa loo hubiyaa, mar kasta.
 
 **Sababta ay tani muhiim u tahay:** soo dejin habeenkii socota ama isku-xir mashquul ah waa inaanay weligood noqon sababta shaashaddaadu u gaabinayso.
 

@@ -1,7 +1,6 @@
 ---
-title: "Faturadan önce yola çıkan malların izini asla kaybetmeyin"
+title: "Faturadan önce yola çıkan mallar kendi sütunlarına kavuşuyor"
 description: "İki yeni sütun, teslim ettiğiniz ama henüz faturalamadığınız ve teslim aldığınız ama henüz size faturalanmamış olan malları gösteriyor. Siparişler tek ve net bir Durum kazanıyor. 62 dildeki çeviriler de elden geçirildi."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sandalye (bir envanter ürünü)"
   "10 hours of consulting": "10 saat danışmanlık"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Tamamlandı"
   "Cancelled": "İptal Edildi"
   "Delivered": "Teslim edildi"
+sourceHash: "0f3c444257a7"
 ---
 Gerçek hayatta mallar çoğu zaman evraktan önce hareket eder. Sandalyeleri bugün müşteriye verir, faturayı ay sonunda kesersiniz. Bir satıcı bir palet bırakır, faturası bir hafta sonra gelir.
 
-Manager bunu her zaman doğru kaydetti. İyi yapamadığı şey bunu *göstermekti*. Bu sürüm bunu düzeltiyor.
+Manager bunu zaten doğru kaydediyordu. İyi yapamadığı şey bunu *göstermekti*. Bu sürüm bunu düzeltiyor.
 
 ## Faturası olmayan mallar için iki yeni sütun
 
@@ -71,7 +71,7 @@ Manager bunu her zaman doğru kaydetti. İyi yapamadığı şey bunu *göstermek
 
 Bu sütunları `Edit columns` ile açın. Arkasında hangi müşterilerin, satıcıların ve ürünlerin olduğunu görmek için herhangi bir rakama tıklayın, belgelerin kendisini açmak için bir kez daha tıklayın.
 
-**Bu neden daha iyi:** unutulan mallar tam da bunlardır. Faturasız çıkan stok, henüz istemediğiniz paradır. Faturasız gelen stok, yolda olan bir borçtur. Artık her birinin bir bakışta görebileceğiniz bir sayısı ve tek tek üzerinden geçebileceğiniz bir listesi var.
+**Bu neden daha iyi:** unutulması kolay olan mallar bunlardır. Faturasız çıkan stok, henüz istemediğiniz paradır. Faturasız gelen stok, yolda olan bir borçtur. Artık her birinin bir bakışta görebileceğiniz bir sayısı ve tek tek üzerinden geçebileceğiniz bir listesi var.
 
 ## Hâlâ borçlu olduğunuz şey artık gizlenmiyor
 
@@ -119,7 +119,7 @@ Farkı kendi gözünüzle görün:
 
 <div data-widget="order-status"></div>
 
-Bir mal siparişi, içindeki her ürün faturalandığı *veya* teslim edildiği anda, hangisi önce olursa, `Completed` olur. Bu erken gibi gelebilir, ama bilerek böyle. Sipariş bir sözdür. Fatura kestiğiniz veya teslim ettiğiniz anda söz gerçek bir şeye dönüşür ve Manager onu sizin için müşterinin altında izlemeye devam eder: önce fatura kestiyseniz `Qty to deliver` sütununda, önce teslim ettiyseniz `Qty to invoice` sütununda. Hiçbir şey arada kaynamaz.
+Bir mal siparişi, içindeki her ürün faturalandığı *veya* teslim edildiği anda, hangisi önce olursa, `Completed` olur. Bu erken gibi gelebilir, ama bilerek böyle. Sipariş bir sözdür. Fatura kestiğiniz veya teslim ettiğiniz anda söz gerçek bir şeye dönüşür ve Manager onu sizin için müşterinin altında izlemeye devam eder: önce fatura kestiyseniz `Qty to deliver` sütununda, önce teslim ettiyseniz `Qty to invoice` sütununda. Her iki durumda da göz önünde kalır.
 
 ::: action
 Eski `Delivered` durumundaki siparişleri arayan bir gelişmiş sorgu kaydettiyseniz, onu açın ve hâlâ beklediğiniz sonucu gösterdiğini kontrol edin.
@@ -133,4 +133,4 @@ Manager, dünyanın dört bir yanındaki gönüllüler tarafından çevriliyor. 
 
 62 dilin hepsini gözden geçirdik ve bunları temizledik. Hiçbir ifade değiştirilmedi. Bir etiket yanlış dile düşmüşse, bir çevirmen onu doldurana kadar İngilizce gösteriliyor. Yeni `Qty awaiting invoice` etiketi de şimdilik İngilizce.
 
-Bundan sonra otomatik bir kontrol, bu tür kusurların yeniden bir sürüme girmesini engelliyor.
+Artık otomatik bir kontrol, Manager'ın her yeni sürümü hazırlanırken bu tür kusurları arıyor.

@@ -1,12 +1,12 @@
 ---
-title: "Foydalanuvchi ruxsatlari endi mustahkam"
-description: "Bir nechta foydalanuvchisi bor bizneslar uchun xavfsizlik yangilanishi. Har bir foydalanuvchiga qo'ygan cheklovlaringiz endi, so'rov Manager'ga qanday yo'l bilan yetib kelmasin, har safar qayta tekshiriladi."
-sourceHash: "93a2a8faa6e4"
+title: "Foydalanuvchi ruxsatlari endi ko'proq joyda qo'llanadi"
+description: "Bir nechta foydalanuvchisi bor bizneslar uchun xavfsizlik yangilanishi. Bir necha joyda Manager foydalanuvchiga unga ruxsat etilmagan narsani taklif qilmaslikka tayanar edi. Endi u so'rov yetib kelganda siz qo'ygan cheklovlarni qayta tekshiradi."
 labels:
   "Delete": "O'chirish"
   "Users": "Foydalanuvchilar"
+sourceHash: "097f54acedef"
 ---
-Agar Manager'dan xodimlaringiz yoki buxgalteringiz bilan birga foydalansangiz, har bir kishi nimani ko'rishi va nima qilishi mumkinligini o'zingiz hal qilasiz. Bu reliz o'sha cheklovlar faqat odamlar odatda ishlatadigan ekranlarda emas, balki har qanday vaziyatda amal qilishini ta'minlaydi.
+Agar Manager'dan xodimlaringiz yoki buxgalteringiz bilan birga foydalansangiz, har bir kishi nimani ko'rishi va nima qilishi mumkinligini o'zingiz hal qilasiz. Bu reliz o'sha cheklovlar odamlar odatda ishlatadigan ekranlarda amal qilgan, lekin Manager'ga to'g'ridan-to'g'ri yuborilgan so'rovga nisbatan amal qilmagan bir nechta bo'shliqni yopadi.
 
 Yangilaganingizdan keyin hech narsa boshqacha ko'rinmaydi va hech kim o'ziga berilgan ruxsatni yo'qotmaydi.
 
@@ -20,14 +20,14 @@ Foydalanuvchiga biror ishni qilish mumkin bo'lmasa, Manager uni taklif qilmaydi:
 
 Lekin qat'iyatli va texnikadan biroz xabari bor odam tugmalardan foydalanishga majbur emas. U Manager'ga uning o'zi hech qachon taklif qilmagan so'rovni yuborishi mumkin edi. Bir necha joyda Manager tugma yo'qligiga tayanib, foydalanuvchiga ruxsat bor-yo'qligini qayta so'ramas edi.
 
-Endi u har doim so'raydi. Buni chiptani faqat kassada emas, eshik oldida ham tekshirishga o'xshatish mumkin.
+O'sha joylarda u endi so'raydi. Buni chiptani faqat kassada emas, eshik oldida ham tekshirishga o'xshatish mumkin.
 
-## Endi har safar nima tekshiriladi
+## Endi nima tekshiriladi
 
 - **O'chirish.** Faqat siz o'chirishga ruxsat bergan foydalanuvchilar o'chira oladi. Bu alohida yozuvlarga, bir nechtasini birdaniga o'chirishga va ilovalarni olib tashlashga taalluqli.
 - **Yaratish.** Mavjud yozuvlarni tahrirlashi mumkin, lekin yangisini yarata olmaydigan foydalanuvchi aylanma yo'l bilan yozuv yarata olmaydi.
 - **Har kim o'z doirasida.** Bir turdagi yozuvga berilgan ruxsatdan boshqa turdagisini o'zgartirish uchun foydalanib bo'lmaydi. Faqat savdo hisob fakturalarini tahrirlashi mumkin bo'lgan foydalanuvchi faktura ekrani orqali mijozlarga, sozlamalarga yoki boshqa biror narsaga yeta olmaydi.
-- **Ko'rish.** Foydalanuvchi ko'rishi mumkin bo'lmagan ekranlar har qanday shaklda rad etiladi, jumladan Manager alohida yuklaydigan sahifa qismlari ham.
+- **Ko'rish.** Foydalanuvchi ko'rishi mumkin bo'lmagan ekran endi uning faqat bir qismi so'ralganda ham rad etiladi, masalan Manager alohida yuklaydigan sahifa qismlari.
 - **To'g'ri biznes.** Foydalanuvchi faqat siz unga biriktirgan bizneslarda ishlay oladi.
 
 Xuddi shu qoidalar boshqa dasturlar ishlatadigan kirish tokenlariga ham tegishli.

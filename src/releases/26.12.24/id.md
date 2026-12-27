@@ -1,12 +1,12 @@
 ---
-title: "Izin akses pengguna kini tanpa celah"
-description: "Pembaruan keamanan untuk bisnis dengan lebih dari satu pengguna. Batasan yang Anda tetapkan untuk setiap pengguna kini diperiksa ulang setiap kali, lewat jalan apa pun sebuah permintaan sampai ke Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Izin akses pengguna kini diberlakukan di lebih banyak tempat"
+description: "Pembaruan keamanan untuk bisnis dengan lebih dari satu pengguna. Di beberapa tempat, Manager mengandalkan cara tidak menawarkan kepada pengguna apa yang tidak boleh dilakukannya. Kini Manager memeriksa lagi batasan yang Anda tetapkan saat permintaan tiba."
 labels:
   "Delete": "Hapus"
   "Users": "Pengguna"
+sourceHash: "097f54acedef"
 ---
-Jika Anda memakai Manager bersama karyawan atau akuntan, Andalah yang menentukan apa yang boleh dilihat dan dilakukan setiap orang. Rilis ini memastikan batasan itu berlaku dalam setiap situasi, bukan hanya di layar yang biasa dipakai orang.
+Jika Anda memakai Manager bersama karyawan atau akuntan, Andalah yang menentukan apa yang boleh dilihat dan dilakukan setiap orang. Rilis ini menutup beberapa celah, yaitu tempat batasan itu berlaku di layar yang biasa dipakai orang, tetapi tidak terhadap permintaan yang dikirim langsung ke Manager.
 
 Tidak ada yang tampak berbeda setelah Anda memperbarui, dan tidak seorang pun kehilangan akses yang sudah diberikan kepadanya.
 
@@ -20,14 +20,14 @@ Ketika seorang pengguna tidak diizinkan melakukan sesuatu, Manager tidak menawar
 
 Namun, orang yang gigih dan punya sedikit kemampuan teknis tidak harus memakai tombol. Ia bisa mengirim permintaan yang tidak pernah ditawarkan Manager kepadanya. Di beberapa tempat, Manager mengandalkan ketiadaan tombol itu dan tidak bertanya lagi apakah pengguna tersebut memang diizinkan.
 
-Kini Manager selalu bertanya. Ibaratnya, tiket diperiksa bukan hanya di loket, tetapi juga di pintu masuk.
+Di tempat-tempat itu, Manager kini bertanya. Ibaratnya, tiket diperiksa bukan hanya di loket, tetapi juga di pintu masuk.
 
-## Apa yang kini diperiksa setiap kali
+## Apa yang kini diperiksa
 
 - **Menghapus.** Hanya pengguna yang Anda izinkan menghapus yang dapat menghapus. Ini mencakup satu catatan, penghapusan beberapa catatan sekaligus, dan penghapusan lampiran.
 - **Membuat.** Pengguna yang boleh menyunting catatan yang sudah ada, tetapi tidak boleh membuat yang baru, tidak dapat membuat catatan lewat pintu belakang.
 - **Tetap di wilayahnya sendiri.** Izin untuk satu jenis catatan tidak dapat dipakai untuk mengubah jenis catatan lain. Pengguna yang hanya boleh menyunting faktur penjualan tidak dapat menjangkau pelanggan, pengaturan, atau apa pun lainnya lewat layar faktur.
-- **Melihat.** Layar yang tidak boleh dilihat seorang pengguna ditolak dalam segala bentuknya, termasuk bagian halaman yang dimuat Manager secara terpisah.
+- **Melihat.** Layar yang tidak boleh dilihat seorang pengguna kini juga ditolak ketika hanya sebagiannya yang diminta, misalnya bagian halaman yang dimuat Manager secara terpisah.
 - **Bisnis yang tepat.** Seorang pengguna hanya dapat bekerja di bisnis yang Anda tetapkan untuknya.
 
 Aturan yang sama berlaku untuk token akses yang dipakai program lain.

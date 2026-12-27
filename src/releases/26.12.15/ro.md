@@ -1,7 +1,6 @@
 ---
-title: "Autentificări mai sigure și un Manager care rămâne rapid și când e solicitat"
-description: "Deconectarea și schimbarea parolei ajung acum la fiecare dispozitiv pe care sunteți conectat. Iar când un alt program trimite către Manager un val de cereri, oamenii care îl folosesc nu mai au de așteptat."
-sourceHash: "61c35f61ac2b"
+title: "Autentificări mai sigure, iar programele ocupate încetinesc mai puțin Manager"
+description: "Deconectarea și schimbarea parolei ajung acum la fiecare dispozitiv pe care sunteți conectat. Iar când un alt program trimite către Manager un val de cereri, acele cereri își așteaptă acum rândul, astfel încât oamenii care folosesc Manager sunt ținuți mai puțin pe loc."
 strings:
   "A copy of the laptop's login": "O copie a autentificării de pe laptop"
   "Before": "Înainte"
@@ -23,10 +22,11 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Calculatorul de la birou, pe care ați făcut schimbarea, rămâne conectat. Laptopul și telefonul trebuie să se conecteze din nou cu parola nouă. Înainte, mergeau pur și simplu mai departe."
   "What do you do?": "Ce faceți?"
   "You are logged in on three devices": "Sunteți conectat pe trei dispozitive"
+sourceHash: "3e71089c334a"
 ---
-Trei îmbunătățiri pentru afacerile care folosesc Manager online: ediția cloud și ediția server. Două vă fac autentificarea mai sigură. Una păstrează Manager rapid pentru oameni în timp ce alte programe lucrează intens cu el.
+Trei îmbunătățiri pentru afacerile care folosesc Manager online: ediția cloud și ediția server. Două vă fac autentificarea mai sigură. Una face ca oamenii să fie ținuți mai puțin pe loc în timp ce alte programe lucrează intens cu Manager.
 
-## Schimbarea parolei protejează fiecare dispozitiv
+## Schimbarea parolei vă deconectează de pe celelalte dispozitive
 
 Motivul obișnuit pentru care schimbați o parolă este teama că o mai știe cineva. Până acum, schimbarea ei nu făcea nimic în privința celor care erau deja conectați. Rămâneau pur și simplu conectați.
 
@@ -54,14 +54,14 @@ Nu aveți nimic de configurat. Doar așteptați-vă să vă conectați din nou p
 
 Înainte, browserul uita că sunteți conectat, dar Manager ar fi acceptat în continuare aceeași autentificare dacă cineva ar fi reușit să o copieze. Pentru asta era nevoie de efort și de rea-intenție, dar pe un calculator comun sau împrumutat este exact lucrul pe care vreți să îl excludeți. Acum este exclus: odată ce v-ați deconectat, acea autentificare este încheiată peste tot.
 
-## Manager rămâne rapid când alte programe sunt ocupate
+## Programele ocupate încetinesc mai puțin Manager
 
 Multe afaceri conectează alte programe la Manager: un magazin online care creează facturi, un script care importă peste noapte tranzacțiile bancare. Aceste programe pot trimite cereri mult mai repede decât dă clic un om.
 
-S-au schimbat două lucruri, pentru ca oamenii care lucrează în Manager să nu simtă asta:
+S-au schimbat două lucruri, pentru ca oamenii care lucrează în Manager să simtă asta mai puțin:
 
-- **Cererile venite de la programe își așteaptă rândul.** Când un program trimite mai mult decât poate duce serverul deodată, cererile în plus așteaptă într-o coadă scurtă. Programul își primește pur și simplu răspunsurile puțin mai târziu. Oamenii care folosesc Manager în browser nu așteaptă niciodată în acea coadă.
-- **Programele sunt recunoscute mai repede.** Verificarea unei parole este lentă în mod intenționat, ca ghicitul să nu aibă nicio șansă. Până acum, un program trecea prin această verificare la fiecare cerere în parte. Acum Manager ține minte un program pe care l-a lăsat deja să intre, așa că verificarea se face o singură dată. Parolele greșite sunt în continuare verificate complet, de fiecare dată.
+- **Cererile venite de la programe își așteaptă rândul.** Când un program trimite mai mult decât poate duce serverul deodată, cererile în plus așteaptă într-o coadă scurtă. Programul își primește pur și simplu răspunsurile puțin mai târziu. Oamenii care folosesc Manager în browser nu așteaptă în acea coadă.
+- **Programele sunt recunoscute mai repede.** Verificarea unei parole este lentă în mod intenționat, pentru a-l încetini pe oricine încearcă să o ghicească. Până acum, un program trecea prin această verificare la fiecare cerere în parte. Acum Manager ține minte un program pe care l-a lăsat deja să intre, așa că verificarea se face o singură dată. Parolele greșite sunt în continuare verificate complet, de fiecare dată.
 
 **De ce contează:** un import de peste noapte sau o integrare aglomerată nu ar trebui să fie niciodată motivul pentru care ecranul dumneavoastră pare lent.
 

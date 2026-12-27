@@ -1,7 +1,6 @@
 ---
-title: "Daha güvenli oturumlar ve yoğunlukta bile hızlı kalan bir Manager"
-description: "Çıkış yapmak ve parolanızı değiştirmek artık oturum açtığınız tüm cihazlarda geçerli oluyor. Başka bir program Manager'a istek yağdırdığında da, onu kullanan kişiler artık beklemek zorunda kalmıyor."
-sourceHash: "61c35f61ac2b"
+title: "Daha güvenli oturumlar, meşgul programlar da Manager'ı daha az yavaşlatıyor"
+description: "Çıkış yapmak ve parolanızı değiştirmek artık oturum açtığınız tüm cihazlarda geçerli oluyor. Başka bir program Manager'a istek yağdırdığında da bu istekler artık sıraya giriyor, böylece Manager'ı kullanan kişiler daha az bekliyor."
 strings:
   "A copy of the laptop's login": "Dizüstü bilgisayardaki oturumun bir kopyası"
   "Before": "Önceden"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Üç cihazda oturumunuz açık"
 labels:
   "Logout": "Çıkış"
+sourceHash: "3e71089c334a"
 ---
-Manager'ı çevrimiçi kullanan şirketler için üç iyileştirme: bulut sürümü ve sunucu sürümü. İkisi oturumunuzu daha güvenli hale getiriyor. Biri de, başka programlar Manager'la meşgulken onu insanlar için hızlı tutuyor.
+Manager'ı çevrimiçi kullanan şirketler için üç iyileştirme: bulut sürümü ve sunucu sürümü. İkisi oturumunuzu daha güvenli hale getiriyor. Biri de, başka programlar Manager'la meşgulken insanların daha az beklemesini sağlıyor.
 
-## Parolanızı değiştirmek her cihazı korur
+## Parolanızı değiştirmek diğer cihazlarınızdaki oturumları kapatır
 
 Parola değiştirmenin en yaygın nedeni, onu başka birinin bildiğinden endişe etmektir. Şimdiye kadar parolayı değiştirmek, zaten oturum açmış olan birine hiçbir şey yapmıyordu. O kişi içeride kalmaya devam ediyordu.
 
@@ -56,14 +56,14 @@ Ayarlamanız gereken bir şey yok. Yalnızca, parolanızı değiştirdikten sonr
 
 Önceden tarayıcı oturum açtığınızı unutuyordu, ama biri o oturumu kopyalamayı başarmış olsaydı Manager aynı oturumu yine kabul ederdi. Bunun için emek ve kötü niyet gerekiyordu, ama paylaşılan veya ödünç alınan bir bilgisayarda tam da ihtimal dışı bırakmak isteyeceğiniz şey budur. Artık ihtimal dışı: çıkış yaptığınız anda o oturum her yerde sona erer.
 
-## Başka programlar meşgulken Manager hızlı kalır
+## Meşgul programlar Manager'ı daha az yavaşlatır
 
 Pek çok şirket Manager'a başka yazılımlar bağlar: fatura oluşturan bir internet mağazası, gece boyunca banka işlemlerini içe aktaran bir betik. Bu programlar, bir insanın tıklayabileceğinden çok daha hızlı istek gönderebilir.
 
-Manager'da çalışan kişiler bunu hissetmesin diye iki şey değişti:
+Manager'da çalışan kişiler bunu daha az hissetsin diye iki şey değişti:
 
-- **Programlardan gelen istekler sıraya girer.** Bir program sunucunun aynı anda kaldırabileceğinden fazlasını gönderdiğinde, fazla istekler kısa bir kuyrukta bekler. Program yanıtlarını yalnızca biraz daha geç alır. Manager'ı tarayıcıda kullanan kişiler o kuyrukta hiç beklemez.
-- **Programlar daha hızlı tanınır.** Parola kontrolü, tahmin etmeyi umutsuz kılmak için bilerek yavaştır. Eskiden bir program her bir istekte bu kontrolden geçerdi. Artık Manager daha önce içeri aldığı programı hatırlıyor, böylece kontrol bir kez yapılıyor. Yanlış parolalar yine her seferinde eksiksiz kontrol edilir.
+- **Programlardan gelen istekler sıraya girer.** Bir program sunucunun aynı anda kaldırabileceğinden fazlasını gönderdiğinde, fazla istekler kısa bir kuyrukta bekler. Program yanıtlarını yalnızca biraz daha geç alır. Manager'ı tarayıcıda kullanan kişiler o kuyrukta beklemez.
+- **Programlar daha hızlı tanınır.** Parola kontrolü, parolayı tahmin etmeye çalışanları yavaşlatmak için bilerek yavaştır. Eskiden bir program her bir istekte bu kontrolden geçerdi. Artık Manager daha önce içeri aldığı programı hatırlıyor, böylece kontrol bir kez yapılıyor. Yanlış parolalar yine her seferinde eksiksiz kontrol edilir.
 
 **Bu neden önemli:** gece yapılan bir içe aktarma veya yoğun çalışan bir entegrasyon, ekranınızın yavaşlamasının nedeni asla olmamalı.
 

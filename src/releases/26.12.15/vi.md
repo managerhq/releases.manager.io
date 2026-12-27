@@ -1,7 +1,6 @@
 ---
-title: "Đăng nhập an toàn hơn, và Manager vẫn nhanh khi phải làm việc nhiều"
-description: "Đăng xuất và đổi mật khẩu giờ đây có hiệu lực trên mọi thiết bị bạn đang đăng nhập. Và khi một chương trình khác gửi dồn dập yêu cầu đến Manager, những người đang dùng không còn phải chờ nữa."
-sourceHash: "61c35f61ac2b"
+title: "Đăng nhập an toàn hơn, và các chương trình bận rộn ít làm chậm Manager hơn"
+description: "Đăng xuất và đổi mật khẩu giờ đây có hiệu lực trên mọi thiết bị bạn đang đăng nhập. Và khi một chương trình khác gửi dồn dập yêu cầu đến Manager, các yêu cầu đó giờ phải chờ đến lượt, nên những người đang dùng Manager ít bị chậm trễ hơn."
 strings:
   "A copy of the laptop's login": "Một bản sao phiên đăng nhập của laptop"
   "Before": "Trước đây"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Bạn đang đăng nhập trên ba thiết bị"
 labels:
   "Logout": "Thoát ra"
+sourceHash: "3e71089c334a"
 ---
-Ba cải tiến dành cho các doanh nghiệp dùng Manager trực tuyến: phiên bản đám mây và phiên bản máy chủ. Hai cải tiến giúp việc đăng nhập của bạn an toàn hơn. Một cải tiến giữ cho Manager luôn nhanh với con người trong lúc các chương trình khác đang bận rộn với nó.
+Ba cải tiến dành cho các doanh nghiệp dùng Manager trực tuyến: phiên bản đám mây và phiên bản máy chủ. Hai cải tiến giúp việc đăng nhập của bạn an toàn hơn. Một cải tiến giúp con người ít bị chậm trễ hơn trong lúc các chương trình khác đang bận rộn với Manager.
 
-## Đổi mật khẩu là bảo vệ mọi thiết bị
+## Đổi mật khẩu sẽ đăng xuất các thiết bị khác của bạn
 
 Lý do thường gặp nhất để đổi mật khẩu là lo rằng có người khác biết nó. Cho đến nay, việc đổi mật khẩu không ảnh hưởng gì đến những ai đã đăng nhập sẵn. Họ cứ thế ở lại.
 
@@ -56,14 +56,14 @@ Không cần thiết lập gì cả. Bạn chỉ cần biết rằng sau khi đ�
 
 Trước đây, trình duyệt quên rằng bạn đã đăng nhập, nhưng Manager vẫn sẽ chấp nhận chính phiên đăng nhập đó nếu có ai sao chép được nó. Việc ấy đòi hỏi công sức và ý đồ xấu, nhưng trên một máy tính dùng chung hay đi mượn thì đó chính là điều bạn muốn loại trừ. Giờ thì nó đã được loại trừ: một khi bạn đăng xuất, phiên đăng nhập đó chấm dứt ở mọi nơi.
 
-## Manager vẫn nhanh khi các chương trình khác bận rộn
+## Các chương trình bận rộn ít làm chậm Manager hơn
 
 Nhiều doanh nghiệp kết nối phần mềm khác với Manager: một cửa hàng trực tuyến tạo hóa đơn, một đoạn mã nhập các giao dịch ngân hàng vào ban đêm. Những chương trình này có thể gửi yêu cầu nhanh hơn nhiều so với tốc độ bấm chuột của con người.
 
-Có hai điều đã thay đổi để những người đang làm việc trong Manager không cảm thấy điều đó:
+Có hai điều đã thay đổi để những người đang làm việc trong Manager ít cảm thấy điều đó hơn:
 
-- **Yêu cầu từ các chương trình phải lần lượt chờ đến lượt.** Khi một chương trình gửi nhiều hơn mức máy chủ xử lý được cùng lúc, các yêu cầu dư ra sẽ chờ trong một hàng đợi ngắn. Chương trình chỉ nhận được câu trả lời muộn hơn một chút. Những người dùng Manager trong trình duyệt không bao giờ phải chờ trong hàng đợi đó.
-- **Các chương trình được nhận ra nhanh hơn.** Việc kiểm tra mật khẩu được cố ý làm cho chậm, để chuyện đoán mò trở nên vô vọng. Trước đây, một chương trình phải qua bước kiểm tra đó ở từng yêu cầu một. Giờ Manager ghi nhớ chương trình mà nó đã cho vào, nên việc kiểm tra chỉ làm một lần. Mật khẩu sai vẫn được kiểm tra đầy đủ, lần nào cũng vậy.
+- **Yêu cầu từ các chương trình phải lần lượt chờ đến lượt.** Khi một chương trình gửi nhiều hơn mức máy chủ xử lý được cùng lúc, các yêu cầu dư ra sẽ chờ trong một hàng đợi ngắn. Chương trình chỉ nhận được câu trả lời muộn hơn một chút. Những người dùng Manager trong trình duyệt không phải chờ trong hàng đợi đó.
+- **Các chương trình được nhận ra nhanh hơn.** Việc kiểm tra mật khẩu được cố ý làm cho chậm, để làm chậm bất kỳ ai đang cố đoán mật khẩu. Trước đây, một chương trình phải qua bước kiểm tra đó ở từng yêu cầu một. Giờ Manager ghi nhớ chương trình mà nó đã cho vào, nên việc kiểm tra chỉ làm một lần. Mật khẩu sai vẫn được kiểm tra đầy đủ, lần nào cũng vậy.
 
 **Vì sao điều này quan trọng:** một lần nhập dữ liệu ban đêm hay một tích hợp bận rộn không bao giờ nên là lý do khiến màn hình của bạn chậm đi.
 

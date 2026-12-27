@@ -1,7 +1,6 @@
 ---
 title: "Zpětně datované záznamy se teď projeví ke každému datu"
-description: "Pokud jste zadali transakci s dřívějším datem, než mělo cokoli, co už na účtu bylo, mohla v zůstatcích k datům mezi tím chybět. Teď jsou zůstatky správně ke každému datu."
-sourceHash: "705c55d47e04"
+description: "Pokud jste zadali transakci s dřívějším datem, než mělo cokoli, co už na účtu bylo, mohla v zůstatcích k datům mezi tím chybět. Teď ji tyto zůstatky zahrnují."
 strings:
   "1 March": "1. března"
   "10 January": "10. ledna"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Zobrazit zůstatek ke dni"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Toto datum je před 1. březnem, který býval prvním dnem účtu. Manager se choval, jako by se tak brzy nemohlo nic stát, a lednový nájem vynechal."
   "Transaction": "Transakce"
+sourceHash: "278fc2e343c7"
 ---
 V tomto vydání je jedna oprava. Týká se vzácné situace, kdy Manager ukázal zůstatek, ve kterém chyběla transakce, kterou jste zadali.
 
@@ -49,9 +49,9 @@ Jen pokud jste zadali něco s datem *před* nejstarší transakcí, která už n
 
 Netýkalo se to jen bankovních účtů. Totéž se mohlo stát u kteréhokoli účtu a také u zůstatků zaměstnanců, dlouhodobého majetku a skladových položek.
 
-## Vaše data byla po celou dobu v bezpečí
+## Vašich dat se to nedotklo
 
-Nic se neztratilo ani neuložilo špatně. Transakce byla uložena přesně tak, jak jste ji zadali. Manager si vede průběžné součty, aby se zůstatky zobrazovaly okamžitě, a jeden z těchto součtů nový záznam u raných dat přehlédl.
+Nic se neztratilo ani neuložilo špatně. Transakce byla uložena přesně tak, jak jste ji zadali. Manager si vede průběžné součty, aby se zůstatky zobrazovaly rychle, a jeden z těchto součtů nový záznam u raných dat přehlédl.
 
 ## Co se změnilo
 

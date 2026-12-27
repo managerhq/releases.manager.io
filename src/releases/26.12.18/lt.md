@@ -1,7 +1,6 @@
 ---
 title: "Atgaline data įvesti įrašai dabar matomi kiekvieną datą"
-description: "Jei įvesdavote transakciją, kurios data ankstesnė už viską, kas jau buvo sąskaitoje, tarpinių datų balansuose jos galėjo trūkti. Dabar balansai teisingi kiekvieną datą."
-sourceHash: "705c55d47e04"
+description: "Jei įvesdavote transakciją, kurios data ankstesnė už viską, kas jau buvo sąskaitoje, tarpinių datų balansuose jos galėjo trūkti. Dabar ji į tuos balansus įtraukiama."
 strings:
   "1 March": "Kovo 1 d."
   "10 January": "Sausio 10 d."
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Rodyti balansą šiai datai"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ši data yra ankstesnė už kovo 1 d., kuri anksčiau buvo pirmoji sąskaitos diena. Manager elgėsi taip, lyg taip anksti nieko negalėjo įvykti, ir sausio nuomos neįskaitė."
   "Transaction": "Transakcija"
+sourceHash: "278fc2e343c7"
 ---
 Šioje versijoje yra vienas pataisymas, skirtas retai situacijai, kai Manager rodydavo balansą, kuriame trūko jūsų įvestos transakcijos.
 
@@ -49,9 +49,9 @@ Tik tuo atveju, jei įvedėte ką nors, kieno data yra *ankstesnė* už anksčia
 
 Tai nebuvo susiję vien su banko sąskaitomis. Tas pats galėjo nutikti bet kurioje sąskaitoje, taip pat darbuotojų, ilgalaikio turto ir inventoriaus elementų balansuose.
 
-## Jūsų duomenys visada buvo saugūs
+## Jūsų duomenys nebuvo paveikti
 
-Niekas nedingo ir nebuvo išsaugota neteisingai. Transakcija buvo išsaugota lygiai tokia, kokią ją įvedėte. Kad balansai atsirastų akimirksniu, Manager nuolat saugo tarpines sumas, ir viena iš tų sumų ankstyvoms datoms neįskaitė naujo įrašo.
+Niekas nedingo ir nebuvo išsaugota neteisingai. Transakcija buvo išsaugota lygiai tokia, kokią ją įvedėte. Kad balansai atsirastų greitai, Manager nuolat saugo tarpines sumas, ir viena iš tų sumų ankstyvoms datoms neįskaitė naujo įrašo.
 
 ## Kas pasikeitė
 

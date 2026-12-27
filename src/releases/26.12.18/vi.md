@@ -1,7 +1,6 @@
 ---
 title: "Bút toán ghi lùi ngày giờ đây hiện đủ ở mọi ngày"
-description: "Nếu bạn nhập một giao dịch có ngày sớm hơn mọi thứ đã có trong một tài khoản, số dư của những ngày nằm ở giữa có thể bỏ sót nó. Giờ đây số dư đúng ở mọi ngày."
-sourceHash: "705c55d47e04"
+description: "Nếu bạn nhập một giao dịch có ngày sớm hơn mọi thứ đã có trong một tài khoản, số dư của những ngày nằm ở giữa có thể bỏ sót nó. Giờ đây các số dư đó đã tính cả nó."
 strings:
   "1 March": "1 tháng 3"
   "10 January": "10 tháng 1"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Hiển thị số dư tại ngày"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ngày này trước ngày 1 tháng 3, vốn từng là ngày đầu tiên của tài khoản. Manager đã xử sự như thể không gì có thể xảy ra sớm đến thế và bỏ sót tiền thuê nhà tháng 1."
   "Transaction": "Giao dịch"
+sourceHash: "278fc2e343c7"
 ---
 Bản phát hành này có một bản sửa lỗi, cho một tình huống hiếm gặp khi Manager hiển thị số dư thiếu mất một giao dịch bạn đã nhập.
 
@@ -49,9 +49,9 @@ Chỉ khi bạn nhập thứ gì đó có ngày *trước* giao dịch sớm nh�
 
 Nó không chỉ giới hạn ở tài khoản ngân hàng. Điều tương tự có thể xảy ra với bất kỳ tài khoản nào, và với số dư của nhân viên, tài sản cố định và các mục hàng tồn kho.
 
-## Dữ liệu của bạn luôn an toàn
+## Dữ liệu của bạn không bị ảnh hưởng
 
-Không có gì bị mất hay bị lưu sai. Giao dịch được lưu đúng y như bạn đã nhập. Manager giữ sẵn các số tổng cộng dồn để số dư hiện ra tức thì, và một trong các số tổng đó đã bỏ sót bút toán mới ở những ngày sớm.
+Không có gì bị mất hay bị lưu sai. Giao dịch được lưu đúng y như bạn đã nhập. Manager giữ sẵn các số tổng cộng dồn để số dư hiện ra nhanh chóng, và một trong các số tổng đó đã bỏ sót bút toán mới ở những ngày sớm.
 
 ## Điều gì đã thay đổi
 

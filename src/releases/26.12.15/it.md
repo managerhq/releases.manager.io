@@ -1,7 +1,6 @@
 ---
-title: "Accessi più sicuri, e un Manager che resta veloce anche sotto carico"
-description: "Uscire e cambiare la password ora valgono su tutti i dispositivi da cui hai effettuato l'accesso. E quando un altro programma inonda Manager di richieste, chi lo sta usando non deve più aspettare."
-sourceHash: "61c35f61ac2b"
+title: "Accessi più sicuri, e i programmi molto attivi rallentano meno Manager"
+description: "Uscire e cambiare la password ora valgono su tutti i dispositivi da cui hai effettuato l'accesso. E quando un altro programma inonda Manager di richieste, quelle richieste ora aspettano il proprio turno, così chi sta usando Manager viene rallentato meno."
 strings:
   "A copy of the laptop's login": "Una copia dell'accesso del portatile"
   "Before": "Prima"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Hai effettuato l'accesso su tre dispositivi"
 labels:
   "Logout": "Esci"
+sourceHash: "3e71089c334a"
 ---
-Tre miglioramenti per le aziende che usano Manager online: l'edizione cloud e l'edizione server. Due rendono più sicuro il tuo accesso. Il terzo mantiene Manager veloce per le persone mentre altri programmi lo tengono impegnato.
+Tre miglioramenti per le aziende che usano Manager online: l'edizione cloud e l'edizione server. Due rendono più sicuro il tuo accesso. Il terzo fa sì che le persone vengano rallentate meno mentre altri programmi tengono impegnato Manager.
 
-## Cambiare la password protegge tutti i dispositivi
+## Cambiare la password ti disconnette dagli altri dispositivi
 
 Di solito si cambia una password perché si teme che qualcun altro la conosca. Finora, cambiarla non aveva alcun effetto su chi aveva già effettuato l'accesso. Restava semplicemente dentro.
 
@@ -56,14 +56,14 @@ Non c'è nulla da configurare. Aspettati solo di dover accedere di nuovo sugli a
 
 Prima, il browser dimenticava che avevi effettuato l'accesso, ma Manager avrebbe comunque accettato quello stesso accesso se qualcuno fosse riuscito a copiarlo. Ci volevano impegno e cattive intenzioni, ma su un computer condiviso o preso in prestito è proprio ciò che vuoi escludere. Ora è escluso: una volta che esci, quell'accesso è chiuso ovunque.
 
-## Manager resta veloce quando altri programmi sono al lavoro
+## I programmi molto attivi rallentano meno Manager
 
 Molte aziende collegano altri software a Manager: un negozio online che crea fatture, uno script che importa le transazioni bancarie durante la notte. Questi programmi possono inviare richieste molto più in fretta di quanto una persona riesca a fare clic.
 
-Sono cambiate due cose, perché chi lavora in Manager non se ne accorga:
+Sono cambiate due cose, perché chi lavora in Manager se ne accorga meno:
 
-- **Le richieste dei programmi aspettano il proprio turno.** Quando un programma ne invia più di quante il server possa gestire in una volta, quelle in eccesso attendono in una breve coda. Il programma riceve semplicemente le risposte un po' più tardi. Chi usa Manager in un browser non aspetta mai in quella coda.
-- **I programmi vengono riconosciuti più in fretta.** Verificare una password è lento di proposito, per togliere ogni speranza a chi prova a indovinarla. Prima un programma passava per quella verifica a ogni singola richiesta. Ora Manager si ricorda di un programma che ha già fatto entrare, quindi la verifica si fa una volta sola. Le password sbagliate vengono comunque verificate per intero, ogni volta.
+- **Le richieste dei programmi aspettano il proprio turno.** Quando un programma ne invia più di quante il server possa gestire in una volta, quelle in eccesso attendono in una breve coda. Il programma riceve semplicemente le risposte un po' più tardi. Chi usa Manager in un browser non aspetta in quella coda.
+- **I programmi vengono riconosciuti più in fretta.** Verificare una password è lento di proposito, per rallentare chi prova a indovinarla. Prima un programma passava per quella verifica a ogni singola richiesta. Ora Manager si ricorda di un programma che ha già fatto entrare, quindi la verifica si fa una volta sola. Le password sbagliate vengono comunque verificate per intero, ogni volta.
 
 **Perché è importante:** un'importazione notturna o un'integrazione molto attiva non dovrebbero mai essere il motivo per cui il tuo schermo sembra lento.
 

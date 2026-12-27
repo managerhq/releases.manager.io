@@ -1,7 +1,6 @@
 ---
-title: "Inicios de sesión máis seguros, e un Manager que segue áxil con moita carga"
-description: "Pechar a sesión e cambiar o contrasinal chegan agora a todos os dispositivos nos que ten a sesión iniciada. E cando outro programa lle envía a Manager unha enxurrada de peticións, as persoas que o usan xa non teñen que agardar."
-sourceHash: "61c35f61ac2b"
+title: "Inicios de sesión máis seguros, e os programas moi activos frean menos a Manager"
+description: "Pechar a sesión e cambiar o contrasinal chegan agora a todos os dispositivos nos que ten a sesión iniciada. E cando outro programa lle envía a Manager unha enxurrada de peticións, esas peticións agardan agora a súa quenda, así que as persoas que usan Manager sofren menos demoras."
 strings:
   "A copy of the laptop's login": "Unha copia da sesión do portátil"
   "Before": "Antes"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Ten a sesión iniciada en tres dispositivos"
 labels:
   "Logout": "Saír"
+sourceHash: "3e71089c334a"
 ---
-Tres melloras para as empresas que usan Manager en liña: a edición Cloud e a edición Server. Dúas fan máis seguro o seu inicio de sesión. A outra mantén Manager áxil para as persoas mentres outros programas o teñen ocupado.
+Tres melloras para as empresas que usan Manager en liña: a edición Cloud e a edición Server. Dúas fan máis seguro o seu inicio de sesión. A outra fai que as persoas sufran menos demoras mentres outros programas teñen ocupado a Manager.
 
-## Cambiar o contrasinal protexe todos os dispositivos
+## Cambiar o contrasinal pecha a sesión nos seus outros dispositivos
 
 O motivo habitual para cambiar un contrasinal é o temor de que alguén máis o coñeza. Ata agora, cambialo non tiña efecto ningún sobre quen xa tiña a sesión iniciada. Simplemente seguía dentro.
 
@@ -56,14 +56,14 @@ Non hai nada que configurar. Só teña presente que terá que volver iniciar ses
 
 Antes, o navegador esquecía que vostede tiña a sesión iniciada, pero Manager aínda tería aceptado esa mesma sesión se alguén conseguise copiala. Iso requiría esforzo e mala intención, pero nun ordenador compartido ou prestado é xusto o que un quere descartar. Agora queda descartado: en canto pecha a sesión, esa sesión remata en todas partes.
 
-## Manager segue áxil cando outros programas están ocupados
+## Os programas moi activos frean menos a Manager
 
 Moitas empresas conectan outro software a Manager: unha tenda web que crea facturas, un script que importa as transaccións bancarias durante a noite. Estes programas poden enviar peticións moito máis rápido do que unha persoa fai clic.
 
-Cambiaron dúas cousas para que a xente que traballa en Manager non o note:
+Cambiaron dúas cousas para que a xente que traballa en Manager o note menos:
 
-- **As peticións dos programas agardan a súa quenda.** Cando un programa envía máis das que o servidor pode atender á vez, as peticións que sobran agardan nunha cola curta. O programa simplemente recibe as respostas un pouco máis tarde. As persoas que usan Manager nun navegador nunca agardan nesa cola.
-- **Os programas recoñécense máis rápido.** Comprobar un contrasinal é lento adrede, para que tentar adiviñalo non leve a ningures. Antes, un programa pasaba por esa comprobación en cada petición. Agora Manager lembra un programa ao que xa deixou entrar, así que a comprobación faise unha soa vez. Os contrasinais incorrectos séguense comprobando por completo, todas as veces.
+- **As peticións dos programas agardan a súa quenda.** Cando un programa envía máis das que o servidor pode atender á vez, as peticións que sobran agardan nunha cola curta. O programa simplemente recibe as respostas un pouco máis tarde. As persoas que usan Manager nun navegador non agardan nesa cola.
+- **Os programas recoñécense máis rápido.** Comprobar un contrasinal é lento adrede, para frear a quen tente adiviñalo. Antes, un programa pasaba por esa comprobación en cada petición. Agora Manager lembra un programa ao que xa deixou entrar, así que a comprobación faise unha soa vez. Os contrasinais incorrectos séguense comprobando por completo, todas as veces.
 
 **Por que importa:** unha importación nocturna ou unha integración moi activa nunca debería ser o motivo de que a súa pantalla vaia lenta.
 

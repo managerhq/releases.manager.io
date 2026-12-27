@@ -1,12 +1,12 @@
 ---
-title: "Quyền của người sử dụng giờ đây kín kẽ"
-description: "Một bản cập nhật bảo mật cho các doanh nghiệp có nhiều hơn một người sử dụng. Những giới hạn bạn đặt cho từng người giờ đây được kiểm tra lại mỗi lần, bất kể yêu cầu đến Manager bằng cách nào."
-sourceHash: "93a2a8faa6e4"
+title: "Quyền của người sử dụng giờ đây được thực thi ở nhiều nơi hơn"
+description: "Một bản cập nhật bảo mật cho các doanh nghiệp có nhiều hơn một người sử dụng. Ở một số chỗ, Manager từng dựa vào việc không đưa ra cho người sử dụng những gì họ không được làm. Giờ đây nó kiểm tra lại những giới hạn bạn đã đặt khi yêu cầu đến nơi."
 labels:
   "Delete": "Xóa"
   "Users": "Người sử dụng"
+sourceHash: "097f54acedef"
 ---
-Nếu bạn dùng chung Manager với nhân viên hoặc kế toán, bạn là người quyết định mỗi người được xem gì và làm gì. Bản phát hành này bảo đảm những giới hạn đó đứng vững trong mọi tình huống, chứ không chỉ trên các màn hình mà mọi người thường dùng.
+Nếu bạn dùng chung Manager với nhân viên hoặc kế toán, bạn là người quyết định mỗi người được xem gì và làm gì. Bản phát hành này bịt một số kẽ hở, nơi những giới hạn đó đứng vững trên các màn hình mà mọi người thường dùng, nhưng không đứng vững trước một yêu cầu gửi thẳng đến Manager.
 
 Sau khi cập nhật, không có gì trông khác đi, và không ai mất quyền truy cập đã được cấp.
 
@@ -20,14 +20,14 @@ Khi một người sử dụng không được phép làm điều gì đó, Mana
 
 Nhưng một người quyết tâm và có chút hiểu biết kỹ thuật thì không nhất thiết phải dùng các nút bấm. Họ có thể gửi đến Manager một yêu cầu mà nó chưa từng đưa ra cho họ. Ở một số chỗ, Manager đã dựa vào việc nút bấm không có mặt mà không hỏi lại xem người sử dụng có được phép hay không.
 
-Giờ thì nó luôn hỏi. Hãy hình dung như việc soát vé cả ở cửa vào lẫn ở quầy bán vé.
+Ở những chỗ đó, giờ thì nó hỏi. Hãy hình dung như việc soát vé cả ở cửa vào lẫn ở quầy bán vé.
 
-## Những gì giờ đây được kiểm tra mỗi lần
+## Những gì giờ đây được kiểm tra
 
 - **Xóa.** Chỉ những người sử dụng được bạn cho phép xóa mới xóa được. Điều này bao gồm từng bản ghi riêng lẻ, việc xóa nhiều bản ghi cùng lúc, và việc gỡ bỏ tệp đính kèm.
 - **Tạo mới.** Một người sử dụng được sửa các bản ghi đã có nhưng không được tạo bản ghi mới thì không thể tạo bản ghi bằng cửa sau.
 - **Ai ở phần việc nấy.** Quyền đối với một loại bản ghi không thể dùng để thay đổi một loại khác. Một người sử dụng chỉ được sửa hóa đơn bán hàng thì không thể chạm tới khách hàng, cài đặt hay bất cứ thứ gì khác thông qua màn hình hóa đơn.
-- **Xem.** Những màn hình mà người sử dụng không được xem sẽ bị từ chối dưới mọi hình thức, kể cả những phần của trang mà Manager tải riêng.
+- **Xem.** Một màn hình mà người sử dụng không được xem giờ đây cũng bị từ chối khi chỉ một phần của nó được yêu cầu, chẳng hạn những phần của trang mà Manager tải riêng.
 - **Đúng doanh nghiệp.** Một người sử dụng chỉ làm việc được trong những doanh nghiệp bạn đã giao cho họ.
 
 Các quy tắc tương tự cũng áp dụng cho token truy cập mà các chương trình khác sử dụng.

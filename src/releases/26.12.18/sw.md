@@ -1,7 +1,6 @@
 ---
 title: "Miamala yenye tarehe ya nyuma sasa inaonekana katika kila tarehe"
-description: "Kama uliingiza muamala wenye tarehe ya mapema kuliko chochote kilichokuwa tayari kwenye akaunti, masalio ya tarehe za katikati yangeweza kuukosa. Sasa ni sahihi katika kila tarehe."
-sourceHash: "705c55d47e04"
+description: "Kama uliingiza muamala wenye tarehe ya mapema kuliko chochote kilichokuwa tayari kwenye akaunti, masalio ya tarehe za katikati yangeweza kuukosa. Sasa masalio hayo yanaujumuisha."
 strings:
   "1 March": "1 Machi"
   "10 January": "10 Januari"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Onyesha salio kufikia tarehe"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Tarehe hii ni kabla ya 1 Machi, iliyokuwa siku ya kwanza ya akaunti. Manager ilifanya kana kwamba hakuna kingeweza kutokea mapema hivyo, ikaiacha nje kodi ya pango ya Januari."
   "Transaction": "Muamala"
+sourceHash: "278fc2e343c7"
 ---
 Kuna rekebisho moja katika toleo hili, kwa hali adimu ambapo Manager ilionyesha salio lililokosa muamala uliokuwa umeuingiza.
 
@@ -49,9 +49,9 @@ Ni pale tu ulipoingiza kitu chenye tarehe ya *kabla* ya muamala wa mapema zaidi 
 
 Halikuhusu akaunti za benki pekee. Lingeweza kutokea kwa akaunti yoyote, na kwa masalio ya waajiriwa, rasilimali za kudumu na bidhaa.
 
-## Data yako ilikuwa salama wakati wote
+## Data yako haikuathirika
 
-Hakuna kilichopotea wala kuhifadhiwa vibaya. Muamala ulihifadhiwa sawasawa na ulivyouingiza. Manager hutunza jumla zinazoendelea ili masalio yaonekane papo hapo, na mojawapo ya jumla hizo iliuruka muamala mpya kwa tarehe za mapema.
+Hakuna kilichopotea wala kuhifadhiwa vibaya. Muamala ulihifadhiwa sawasawa na ulivyouingiza. Manager hutunza jumla zinazoendelea ili masalio yaonekane haraka, na mojawapo ya jumla hizo iliuruka muamala mpya kwa tarehe za mapema.
 
 ## Kilichobadilika
 

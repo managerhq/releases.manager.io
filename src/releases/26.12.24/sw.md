@@ -1,12 +1,12 @@
 ---
-title: "Ruhusa za watumiaji sasa hazina mwanya"
-description: "Sasisho la usalama kwa biashara zenye mtumiaji zaidi ya mmoja. Mipaka unayomwekea kila mtumiaji sasa inakaguliwa mara mbili kila wakati, kwa njia yoyote ile ombi linapoifikia Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Ruhusa za watumiaji sasa zinatekelezwa katika sehemu nyingi zaidi"
+description: "Sasisho la usalama kwa biashara zenye mtumiaji zaidi ya mmoja. Katika sehemu kadhaa, Manager ilitegemea kutompa mtumiaji chaguo la kufanya asiloruhusiwa. Sasa inakagua tena mipaka uliyoweka ombi linapofika."
 labels:
   "Delete": "Futa"
   "Users": "Watumiaji"
+sourceHash: "097f54acedef"
 ---
-Ikiwa unatumia Manager pamoja na wafanyakazi au mhasibu, wewe ndiye unayeamua kila mtu aone nini na afanye nini. Toleo hili linahakikisha mipaka hiyo inashikiliwa katika kila hali, si kwenye skrini ambazo watu hutumia kwa kawaida tu.
+Ikiwa unatumia Manager pamoja na wafanyakazi au mhasibu, wewe ndiye unayeamua kila mtu aone nini na afanye nini. Toleo hili linaziba mianya kadhaa ambapo mipaka hiyo ilishikiliwa kwenye skrini ambazo watu hutumia kwa kawaida, lakini si dhidi ya ombi lililotumwa moja kwa moja kwa Manager.
 
 Hakuna kinachoonekana tofauti baada ya kusasisha, na hakuna anayepoteza ruhusa aliyopewa.
 
@@ -20,14 +20,14 @@ Mtumiaji asiporuhusiwa kufanya jambo, Manager haimpi nafasi hiyo: kichupo hakipo
 
 Lakini mtu aliyedhamiria na mwenye ujuzi kiasi wa kiufundi halazimiki kutumia vitufe. Angeweza kuitumia Manager ombi ambalo haikuwahi kumpa. Katika sehemu kadhaa, Manager ilitegemea kutokuwepo kwa kitufe na haikuuliza tena kama mtumiaji ameruhusiwa.
 
-Sasa inauliza kila mara. Ni kama kukagua tiketi mlangoni pia, si pale dirishani ilipouzwa tu.
+Katika sehemu hizo, sasa inauliza. Ni kama kukagua tiketi mlangoni pia, si pale dirishani ilipouzwa tu.
 
-## Kinachokaguliwa sasa kila mara
+## Kinachokaguliwa sasa
 
 - **Kufuta.** Ni watumiaji uliowaruhusu kufuta tu ndio wanaoweza kufuta. Hii inahusu rekodi moja moja, kufuta kadhaa kwa pamoja, na kuondoa viambatanisho.
 - **Kuunda.** Mtumiaji anayeruhusiwa kuhariri rekodi zilizopo, lakini si kuunda mpya, hawezi kuunda rekodi kwa mlango wa nyuma.
 - **Kila mtu kwenye eneo lake.** Ruhusa ya aina moja ya rekodi haiwezi kutumiwa kubadilisha aina nyingine. Mtumiaji anayeruhusiwa kuhariri ankara za mauzo pekee hawezi kuwafikia wateja, mipangilio au kitu kingine chochote kupitia skrini ya ankara.
-- **Kutazama.** Skrini ambazo mtumiaji haruhusiwi kuzitazama zinakataliwa katika kila namna, zikiwemo sehemu za ukurasa ambazo Manager huzipakia kando.
+- **Kutazama.** Skrini ambayo mtumiaji haruhusiwi kuitazama sasa inakataliwa pia pale sehemu yake tu inapoombwa, kama vile sehemu za ukurasa ambazo Manager huzipakia kando.
 - **Biashara sahihi.** Mtumiaji anaweza kufanya kazi katika biashara ulizompangia pekee.
 
 Kanuni hizohizo zinatumika kwa ishara za upatikanaji zinazotumiwa na programu nyingine.

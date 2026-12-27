@@ -1,7 +1,6 @@
 ---
 title: "Spätne datované záznamy sa teraz zobrazia ku každému dátumu"
-description: "Ak ste zadali transakciu so skorším dátumom, než malo čokoľvek doteraz zaznamenané na účte, zostatky k dátumom medzi tým ju mohli vynechať. Teraz sú správne ku každému dátumu."
-sourceHash: "705c55d47e04"
+description: "Ak ste zadali transakciu so skorším dátumom, než malo čokoľvek doteraz zaznamenané na účte, zostatky k dátumom medzi tým ju mohli vynechať. Tieto zostatky ju teraz zahŕňajú."
 strings:
   "1 March": "1. marca"
   "10 January": "10. januára"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Zobraziť zostatok k dátumu"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Tento dátum je pred 1. marcom, ktorý bol pôvodne prvým dňom účtu. Manager sa správal, akoby sa tak skoro nemohlo nič stať, a januárové nájomné vynechal."
   "Transaction": "Transakcia"
+sourceHash: "278fc2e343c7"
 ---
 Toto vydanie prináša jednu opravu. Týka sa zriedkavej situácie, keď Manager ukázal zostatok, v ktorom chýbala transakcia, ktorú ste zadali.
 
@@ -49,9 +49,9 @@ Iba vás, ak ste zadali niečo s dátumom *pred* najstaršou transakciou, ktorá
 
 Netýkalo sa to len bankových účtov. To isté sa mohlo stať pri ktoromkoľvek účte a tiež pri zostatkoch zamestnancov, dlhodobého majetku a skladových položiek.
 
-## Vaše údaje boli po celý čas v bezpečí
+## Vašich údajov sa to nedotklo
 
-Nič sa nestratilo ani neuložilo nesprávne. Transakcia sa uložila presne tak, ako ste ju zadali. Manager si vedie priebežné súčty, aby sa zostatky zobrazili okamžite, a jeden z týchto súčtov pri skorých dátumoch nový záznam prehliadol.
+Nič sa nestratilo ani neuložilo nesprávne. Transakcia sa uložila presne tak, ako ste ju zadali. Manager si vedie priebežné súčty, aby sa zostatky zobrazili rýchlo, a jeden z týchto súčtov pri skorých dátumoch nový záznam prehliadol.
 
 ## Čo sa zmenilo
 

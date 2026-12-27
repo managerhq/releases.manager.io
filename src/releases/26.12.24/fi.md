@@ -1,12 +1,12 @@
 ---
-title: "Käyttöoikeudet ovat nyt vedenpitävät"
-description: "Tietoturvapäivitys yrityksille, joilla on useampi kuin yksi käyttäjä. Kullekin käyttäjälle asettamasi rajat tarkistetaan nyt joka kerta kahteen kertaan, tulipa pyyntö Managerille mitä reittiä tahansa."
-sourceHash: "93a2a8faa6e4"
+title: "Käyttöoikeuksia valvotaan nyt useammassa kohdassa"
+description: "Tietoturvapäivitys yrityksille, joilla on useampi kuin yksi käyttäjä. Useassa kohdassa Manager luotti siihen, ettei se tarjoa käyttäjälle sitä, mitä tämä ei saa tehdä. Nyt se tarkistaa asettamasi rajat uudelleen, kun pyyntö saapuu."
 labels:
   "Delete": "Poista"
   "Users": "Käyttäjät"
+sourceHash: "097f54acedef"
 ---
-Jos jaat Managerin henkilökunnan tai kirjanpitäjän kanssa, sinä päätät, mitä kukin saa nähdä ja tehdä. Tämä julkaisu varmistaa, että nuo rajat pitävät joka tilanteessa, eivät vain niissä näkymissä, joita ihmiset tavallisesti käyttävät.
+Jos jaat Managerin henkilökunnan tai kirjanpitäjän kanssa, sinä päätät, mitä kukin saa nähdä ja tehdä. Tämä julkaisu sulkee useita aukkoja, joissa nuo rajat pitivät niissä näkymissä, joita ihmiset tavallisesti käyttävät, mutta eivät suoraan Managerille lähetettyä pyyntöä vastaan.
 
 Mikään ei näytä erilaiselta päivityksen jälkeen, eikä kukaan menetä pääsyä, joka hänelle on annettu.
 
@@ -20,14 +20,14 @@ Kun käyttäjä ei saa tehdä jotakin, Manager ei tarjoa sitä: välilehti puutt
 
 Määrätietoisen ja teknisesti taitavan ihmisen ei kuitenkaan tarvitse käyttää painikkeita. Hän saattoi lähettää Managerille pyynnön, jota hänelle ei koskaan tarjottu. Useassa kohdassa Manager luotti puuttuvaan painikkeeseen eikä kysynyt uudelleen, oliko käyttäjällä lupa.
 
-Nyt se kysyy aina. Ajattele sitä niin, että lippu tarkistetaan sekä lippuluukulla että ovella.
+Noissa kohdissa se kysyy nyt. Ajattele sitä niin, että lippu tarkistetaan sekä lippuluukulla että ovella.
 
-## Mikä nyt tarkistetaan joka kerta
+## Mikä nyt tarkistetaan
 
 - **Poistaminen.** Vain käyttäjät, joille olet antanut luvan poistaa, voivat poistaa. Tämä kattaa yksittäiset tietueet, usean tietueen poistamisen kerralla ja liitteiden poistamisen.
 - **Luominen.** Käyttäjä, joka saa muokata olemassa olevia tietueita mutta ei luoda uusia, ei voi luoda tietuetta takaoven kautta.
 - **Omalla tontilla pysyminen.** Yhdenlaisiin tietueisiin annettua oikeutta ei voi käyttää toisenlaisten muuttamiseen. Käyttäjä, joka saa muokata vain laskuja, ei pääse laskunäkymän kautta asiakkaisiin, asetuksiin eikä mihinkään muuhunkaan.
-- **Katselu.** Näkymät, joita käyttäjä ei saa katsella, evätään joka muodossa, myös ne sivun osat, jotka Manager lataa erikseen.
+- **Katselu.** Näkymä, jota käyttäjä ei saa katsella, evätään nyt myös silloin, kun siitä pyydetään vain osa, kuten ne sivun osat, jotka Manager lataa erikseen.
 - **Oikea yritys.** Käyttäjä voi työskennellä vain niissä yrityksissä, jotka olet hänelle määrittänyt.
 
 Samat säännöt koskevat pääsyavaimia, joita muut ohjelmat käyttävät.

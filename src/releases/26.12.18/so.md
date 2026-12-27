@@ -1,7 +1,6 @@
 ---
 title: "Diiwaangelinta taariikh hore leh hadda waxay ka muuqataa taariikh kasta"
-description: "Haddii aad gelisay dhaqdhaqaaq taariikhdiisu ka horreyso wax kasta oo horey xisaabta ugu jiray, haraaga taariikhaha u dhexeeya wuu seegi karay. Hadda taariikh kasta waa sax."
-sourceHash: "705c55d47e04"
+description: "Haddii aad gelisay dhaqdhaqaaq taariikhdiisu ka horreyso wax kasta oo horey xisaabta ugu jiray, haraaga taariikhaha u dhexeeya wuu seegi karay. Haraagyadaasi hadda way ku daraan."
 strings:
   "1 March": "1 Maarso"
   "10 January": "10 Jannaayo"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Muuji haraaga taariikhda"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Taariikhdani waxay ka horreysaa 1 Maarso, oo ahaan jirtay maalinta ugu horreysa ee xisaabta. Manager wuxuu u dhaqmay sidii in aanay waxba dhici karin goor intaas ka horreysa, wuxuuna ka tegay kiradii Jannaayo."
   "Transaction": "Heshiis"
+sourceHash: "278fc2e343c7"
 ---
 Nuqulkan waxaa ku jira hal sixid, oo ku saabsan xaalad naadir ah oo Manager uu ku tusay haraag ay ka maqan tahay dhaqdhaqaaq aad gelisay.
 
@@ -49,9 +49,9 @@ Kaliya haddii aad gelisay wax taariikhdiisu ka *horreyso* dhaqdhaqaaqa ugu horre
 
 Kuma koobnayn xisaabaha bangiga. Isla sidaas ayay ku dhici kartay xisaab kasta, iyo haraaga shaqaalaha, hantida ma-guurtada ah iyo shayada kaydka.
 
-## Xogtaadu mar kasta way badbaadsanayd
+## Xogtaadu ma saamoobin
 
-Waxba ma lumin, si khaldanna looma kaydin. Dhaqdhaqaaqa waxaa loo kaydiyey sidii aad u gelisay oo kale. Manager wuxuu hayaa wadarro socda si haraagyadu isla markiiba u soo baxaan, mid ka mid ah wadarradaasna wuxuu taariikhaha hore ku dhaafay diiwaangelintii cusbayd.
+Waxba ma lumin, si khaldanna looma kaydin. Dhaqdhaqaaqa waxaa loo kaydiyey sidii aad u gelisay oo kale. Manager wuxuu hayaa wadarro socda si haraagyadu si dhakhso ah u soo baxaan, mid ka mid ah wadarradaasna wuxuu taariikhaha hore ku dhaafay diiwaangelintii cusbayd.
 
 ## Waxa is beddelay
 

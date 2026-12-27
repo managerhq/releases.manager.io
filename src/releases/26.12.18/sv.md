@@ -1,7 +1,6 @@
 ---
 title: "Bakåtdaterade poster syns nu på alla datum"
-description: "Om du lade in en transaktion med ett tidigare datum än allt som redan fanns på ett konto kunde saldon för datumen däremellan missa den. Nu stämmer de på alla datum."
-sourceHash: "705c55d47e04"
+description: "Om du lade in en transaktion med ett tidigare datum än allt som redan fanns på ett konto kunde saldon för datumen däremellan missa den. Nu räknas den med i de saldona."
 strings:
   "1 March": "1 mars"
   "10 January": "10 januari"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Visa saldot per"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Det här datumet ligger före 1 mars, som tidigare var kontots första dag. Manager betedde sig som om ingenting kunde ha hänt så tidigt och utelämnade januarihyran."
   "Transaction": "Transaktion"
+sourceHash: "278fc2e343c7"
 ---
 En rättelse i den här versionen, för en ovanlig situation där Manager visade ett saldo som saknade en transaktion du hade lagt in.
 
@@ -49,9 +49,9 @@ Bara du som lade in något daterat *före* den tidigaste transaktionen som redan
 
 Det gällde inte bara bankkonton. Samma sak kunde hända med vilket konto som helst, och med saldon för medarbetare, anläggningstillgångar och lagerartiklar.
 
-## Dina uppgifter var hela tiden trygga
+## Dina uppgifter påverkades inte
 
-Ingenting gick förlorat eller sparades fel. Transaktionen sparades precis som du lade in den. Manager håller löpande summor så att saldon visas direkt, och en av de summorna missade den nya posten för tidiga datum.
+Ingenting gick förlorat eller sparades fel. Transaktionen sparades precis som du lade in den. Manager håller löpande summor så att saldon visas snabbt, och en av de summorna missade den nya posten för tidiga datum.
 
 ## Vad som har ändrats
 

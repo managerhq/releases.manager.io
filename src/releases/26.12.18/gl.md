@@ -1,7 +1,6 @@
 ---
 title: "Os asentos con data anterior aparecen agora en todas as datas"
-description: "Se introducía unha transacción con data anterior a todo o que xa había nunha conta, os saldos das datas intermedias podían non incluíla. Agora son correctos en todas as datas."
-sourceHash: "705c55d47e04"
+description: "Se introducía unha transacción con data anterior a todo o que xa había nunha conta, os saldos das datas intermedias podían non incluíla. Agora eses saldos inclúena."
 strings:
   "1 March": "1 de marzo"
   "10 January": "10 de xaneiro"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Mostrar o saldo a día"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Esta data é anterior ao 1 de marzo, que antes era o primeiro día da conta. Manager actuaba coma se nada puidese ter pasado tan cedo e deixaba fóra o aluguer de xaneiro."
   "Transaction": "Transacción"
+sourceHash: "278fc2e343c7"
 ---
 Unha soa corrección nesta versión, para unha situación pouco frecuente na que Manager mostraba un saldo ao que lle faltaba unha transacción que vostede introducira.
 
@@ -49,9 +49,9 @@ Só se introduciu algo con data *anterior* á transacción máis antiga que xa h
 
 Non se limitaba ás contas bancarias. O mesmo podía pasar con calquera conta, e cos saldos de empregados, activos fixos e artigos de inventario.
 
-## Os seus datos estiveron sempre a salvo
+## Os seus datos non se viron afectados
 
-Non se perdeu nada nin se gardou nada mal. A transacción gardouse exactamente como vostede a introduciu. Manager mantén totais acumulados para que os saldos aparezan ao instante, e un deses totais pasaba por alto o novo asento nas datas temperás.
+Non se perdeu nada nin se gardou nada mal. A transacción gardouse exactamente como vostede a introduciu. Manager mantén totais acumulados para que os saldos aparezan rápido, e un deses totais pasaba por alto o novo asento nas datas temperás.
 
 ## O que cambiou
 

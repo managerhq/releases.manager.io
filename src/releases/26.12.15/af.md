@@ -1,7 +1,6 @@
 ---
-title: "Veiliger aanmeldings, en 'n Manager wat vinnig bly onder druk"
-description: "Wanneer jy uitteken of jou wagwoord verander, geld dit nou vir elke toestel waarop jy ingeteken is. En wanneer 'n ander program Manager met versoeke oorstroom, hoef die mense wat dit gebruik nie meer te wag nie."
-sourceHash: "61c35f61ac2b"
+title: "Veiliger aanmeldings, en besige programme vertraag Manager minder"
+description: "Wanneer jy uitteken of jou wagwoord verander, geld dit nou vir elke toestel waarop jy ingeteken is. En wanneer 'n ander program Manager met versoeke oorstroom, wag daardie versoeke nou hul beurt af, sodat die mense wat Manager gebruik minder opgehou word."
 strings:
   "A copy of the laptop's login": "'n Kopie van die skootrekenaar se aanmelding"
   "Before": "Voorheen"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Jy is op drie toestelle ingeteken"
 labels:
   "Logout": "Teken uit"
+sourceHash: "3e71089c334a"
 ---
-Drie verbeterings vir besighede wat Manager aanlyn gebruik: die wolk-uitgawe en die bediener-uitgawe. Twee maak jou aanmelding veiliger. Een hou Manager vinnig vir mense terwyl ander programme druk daarmee besig is.
+Drie verbeterings vir besighede wat Manager aanlyn gebruik: die wolk-uitgawe en die bediener-uitgawe. Twee maak jou aanmelding veiliger. Een sorg dat mense minder opgehou word terwyl ander programme druk met Manager besig is.
 
-## As jy jou wagwoord verander, is elke toestel beskerm
+## As jy jou wagwoord verander, word jou ander toestelle uitgeteken
 
 Die gewone rede om 'n wagwoord te verander, is die vrees dat iemand anders dit ken. Tot nou toe het so 'n verandering niks gedoen aan iemand wat reeds ingeteken was nie. Hulle het eenvoudig ingeteken gebly.
 
@@ -56,14 +56,14 @@ Daar is niks om op te stel nie. Verwag net dat jy weer op jou ander toestelle mo
 
 Voorheen het die blaaier vergeet dat jy ingeteken was, maar Manager sou daardie selfde aanmelding steeds aanvaar het as iemand dit reggekry het om dit te kopieer. Dit het moeite en kwade bedoelings gevra, maar op 'n gedeelde of geleende rekenaar is dit presies wat jy wil uitsluit. Nou is dit uitgesluit: sodra jy uitteken, is daardie aanmelding oral verby.
 
-## Manager bly vinnig wanneer ander programme besig is
+## Besige programme vertraag Manager minder
 
 Baie besighede koppel ander sagteware aan Manager: 'n webwinkel wat fakture skep, 'n skrip wat oornag banktransaksies invoer. Sulke programme kan versoeke baie vinniger stuur as wat 'n mens kan klik.
 
-Twee dinge het verander sodat mense wat in Manager werk dit nie voel nie:
+Twee dinge het verander sodat mense wat in Manager werk dit minder voel:
 
-- **Versoeke van programme wag hul beurt af.** Wanneer 'n program meer stuur as wat die bediener op een slag kan hanteer, wag die ekstra versoeke in 'n kort tou. Die program kry bloot sy antwoorde 'n bietjie later. Mense wat Manager in 'n blaaier gebruik, wag nooit in daardie tou nie.
-- **Programme word vinniger herken.** Om 'n wagwoord na te gaan is doelbewus stadig, sodat raaiwerk hopeloos is. Voorheen moes 'n program met elke enkele versoek deur daardie kontrole gaan. Nou onthou Manager 'n program wat reeds ingelaat is, sodat die kontrole net een keer gedoen word. Verkeerde wagwoorde word steeds elke keer volledig nagegaan.
+- **Versoeke van programme wag hul beurt af.** Wanneer 'n program meer stuur as wat die bediener op een slag kan hanteer, wag die ekstra versoeke in 'n kort tou. Die program kry bloot sy antwoorde 'n bietjie later. Mense wat Manager in 'n blaaier gebruik, wag nie in daardie tou nie.
+- **Programme word vinniger herken.** Om 'n wagwoord na te gaan is doelbewus stadig, om enigiemand wat dit probeer raai, te vertraag. Voorheen moes 'n program met elke enkele versoek deur daardie kontrole gaan. Nou onthou Manager 'n program wat reeds ingelaat is, sodat die kontrole net een keer gedoen word. Verkeerde wagwoorde word steeds elke keer volledig nagegaan.
 
 **Hoekom dit saak maak:** 'n oornag-invoer of 'n besige integrasie behoort nooit die rede te wees dat jou skerm stadig voel nie.
 

@@ -1,7 +1,6 @@
 ---
-title: "Enne arvet liikunud kaup ei kao enam silmist"
+title: "Enne arvet liikunud kaup saab oma veerud"
 description: "Kaks uut veergu näitavad, mida olete tarninud, kuid mille eest pole veel arvet esitanud, ja mida olete kätte saanud, kuid mille eest pole teile veel arvet esitatud. Tellimused saavad ühe selge staatuse. Ja 62 keele tõlked said korrastatud."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 tooli (laoartikkel)"
   "10 hours of consulting": "10 tundi nõustamist"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Lõpetatud"
   "Cancelled": "Tühistatud"
   "Delivered": "Kohale toimetatud"
+sourceHash: "0f3c444257a7"
 ---
 Päriselus liigub kaup sageli enne pabereid. Annate toolid kliendile üle täna ja esitate arve kuu lõpus. Tarnija toob kaubaaluse kohale ja tema arve tuleb nädal hiljem.
 
-Manager on seda alati õigesti kirja pannud. Hästi ei tulnud tal aga välja selle *näitamine*. See väljalase teeb selle korda.
+Manager pani selle juba varem õigesti kirja. Hästi ei tulnud tal aga välja selle *näitamine*. See väljalase teeb selle korda.
 
 ## Kaks uut veergu arveta kauba jaoks
 
@@ -71,7 +71,7 @@ Manager on seda alati õigesti kirja pannud. Hästi ei tulnud tal aga välja sel
 
 Lülitage need sisse nupuga `Edit columns`. Klõpsake mis tahes arvul, et näha, millised kliendid, tarnijad ja artiklid selle taga on, ja klõpsake uuesti, et avada dokumendid ise.
 
-**Miks see on parem:** just see kaup kipubki ununema. Arveta lahkunud kaup on raha, mida te pole veel küsinud. Arveta saabunud kaup on arve, mis on teel. Nüüd on kummalgi arv, millele saab pilgu heita, ja nimekiri, mille saab läbi käia.
+**Miks see on parem:** see on kaup, mida on lihtne unustada. Arveta lahkunud kaup on raha, mida te pole veel küsinud. Arveta saabunud kaup on arve, mis on teel. Nüüd on kummalgi arv, millele saab pilgu heita, ja nimekiri, mille saab läbi käia.
 
 ## See, mida te veel võlgnete, ei jää enam varju
 
@@ -119,7 +119,7 @@ Vaadake erinevust ise:
 
 <div data-widget="order-status"></div>
 
-Kaubatellimuse staatus on `Completed` kohe, kui iga selle artikli eest on arve esitatud *või* artikkel tarnitud, olenevalt sellest, kumb juhtub enne. See võib tunduda vara, aga nii ongi mõeldud. Tellimus on lubadus. Kui esitate arve või tarnite, on lubadusest saanud midagi päris, ja Manager jälgib seda teie eest edasi kliendi juures: veerus `Qty to deliver`, kui esitasite enne arve, ja veerus `Qty to invoice`, kui tarnisite enne. Miski ei jää kahe silma vahele.
+Kaubatellimuse staatus on `Completed` kohe, kui iga selle artikli eest on arve esitatud *või* artikkel tarnitud, olenevalt sellest, kumb juhtub enne. See võib tunduda vara, aga nii ongi mõeldud. Tellimus on lubadus. Kui esitate arve või tarnite, on lubadusest saanud midagi päris, ja Manager jälgib seda teie eest edasi kliendi juures: veerus `Qty to deliver`, kui esitasite enne arve, ja veerus `Qty to invoice`, kui tarnisite enne. Kummalgi juhul jääb see nähtavale.
 
 ::: action
 Kui olete salvestanud detailse päringu, mis otsib tellimusi vana staatusega `Delivered`, avage see ja kontrollige, kas see näitab endiselt seda, mida ootate.
@@ -133,4 +133,4 @@ Manageri tõlgivad vabatahtlikud üle kogu maailma. Aastate jooksul oli kogunenu
 
 Käisime kõik 62 keelt läbi ja tegime need korda. Ühtegi sõnastust ei muudetud. Kui mõni silt oli sattunud valesse keelde, näidatakse seda inglise keeles, kuni tõlkija selle ära täidab. Ka uus silt `Qty awaiting invoice` on esialgu inglise keeles.
 
-Edaspidi hoiab automaatne kontroll ära, et sellised iluvead uuesti mõnda väljalaskesse satuksid.
+Nüüd otsib automaatne kontroll selliseid iluvigu iga kord, kui Manageri uut versiooni kokku pannakse.

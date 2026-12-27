@@ -1,12 +1,12 @@
 ---
-title: "A felhasználói jogosultságok mostantól hézagmentesek"
-description: "Biztonsági frissítés a több felhasználóval dolgozó cégeknek. Az egyes felhasználóknak beállított korlátokat a Manager mostantól minden alkalommal kétszer is ellenőrzi, bármilyen úton érkezik is hozzá a kérés."
-sourceHash: "93a2a8faa6e4"
+title: "A felhasználói jogosultságok mostantól több helyen érvényesülnek"
+description: "Biztonsági frissítés a több felhasználóval dolgozó cégeknek. A Manager több helyen arra hagyatkozott, hogy nem kínálja fel a felhasználónak azt, amit nem tehet meg. Mostantól a kérés beérkezésekor újra ellenőrzi az Ön által beállított korlátokat."
 labels:
   "Delete": "Törlés"
   "Users": "Felhasználók"
+sourceHash: "097f54acedef"
 ---
-Ha a Managert a munkatársaival vagy a könyvelőjével közösen használja, Ön dönti el, hogy ki mit láthat és mit tehet. Ez a kiadás gondoskodik róla, hogy ezek a korlátok minden helyzetben érvényesek legyenek, ne csak azokon a képernyőkön, amelyeket az emberek általában használnak.
+Ha a Managert a munkatársaival vagy a könyvelőjével közösen használja, Ön dönti el, hogy ki mit láthat és mit tehet. Ez a kiadás több olyan rést zár be, ahol ezek a korlátok érvényesek voltak azokon a képernyőkön, amelyeket az emberek általában használnak, de a Managernek közvetlenül küldött kéréssel szemben nem.
 
 A frissítés után semmi sem néz ki másképp, és senki sem veszíti el a hozzáférést, amelyet megkapott.
 
@@ -20,14 +20,14 @@ Ha egy felhasználó valamit nem tehet meg, a Manager fel sem kínálja neki: hi
 
 Egy elszánt és műszakilag valamennyire jártas embernek azonban nem muszáj a gombokat használnia. Küldhetett a Managernek olyan kérést is, amelyet az soha nem kínált fel neki. A Manager több helyen a hiányzó gombra hagyatkozott, és nem kérdezett rá újra, hogy a felhasználónak van-e rá engedélye.
 
-Most már mindig rákérdez. Olyan ez, mint amikor a jegyet nemcsak a pénztárnál, hanem a bejáratnál is ellenőrzik.
+Ezeken a helyeken most már rákérdez. Olyan ez, mint amikor a jegyet nemcsak a pénztárnál, hanem a bejáratnál is ellenőrzik.
 
-## Amit a Manager mostantól minden alkalommal ellenőriz
+## Amit a Manager mostantól ellenőriz
 
 - **Törlés.** Csak azok a felhasználók törölhetnek, akiknek Ön ezt engedélyezte. Ez vonatkozik az egyes tételekre, a több tétel egyszerre történő törlésére és a mellékletek eltávolítására is.
 - **Létrehozás.** Az a felhasználó, aki meglévő tételeket szerkeszthet, de újakat nem hozhat létre, kiskapun keresztül sem tud tételt létrehozni.
 - **Mindenki a saját területén marad.** Az egyik tételfajtára szóló jogosultság nem használható egy másik fajta módosítására. Az a felhasználó, aki csak értékesítési számlákat szerkeszthet, a számla képernyőjén keresztül nem érheti el az ügyfeleket, a beállításokat vagy bármi mást.
-- **Megtekintés.** Azokat a képernyőket, amelyeket egy felhasználó nem tekinthet meg, a Manager minden formában megtagadja, beleértve az oldal azon részeit is, amelyeket külön tölt be.
+- **Megtekintés.** Azt a képernyőt, amelyet egy felhasználó nem tekinthet meg, a Manager mostantól akkor is megtagadja, ha csak egy részét kérik le, például az oldal azon részeit, amelyeket külön tölt be.
 - **A megfelelő cég.** A felhasználó csak azokban a cégekben dolgozhat, amelyeket Ön hozzárendelt.
 
 Ugyanezek a szabályok érvényesek a más programok által használt hozzáférési tokenekre is.

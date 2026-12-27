@@ -93,6 +93,9 @@ The reader is a business owner or bookkeeper, not a programmer. They should fini
 change and feeling that Manager is getting better and is looked after:
 
 - Lead with the benefit. The headline says what the reader gains, not what was edited.
+- Claim no more than the change delivers. Say what Manager now does, not what will never go wrong again: no
+  "watertight", "never", "always" or "in every situation" unless the code makes it literally true. A measured
+  sentence that is true reassures more than a grand one that is not.
 - No jargon: no HTTP status codes, hashes, cookies, caches, endpoints or names from the code. Describe the
   effect in everyday words, with an everyday comparison where it helps.
 - A fix is good news. Say plainly what went wrong, who could have run into it, and whether their data was

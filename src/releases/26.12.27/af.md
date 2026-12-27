@@ -1,7 +1,6 @@
 ---
-title: "Moet nooit weer tred verloor met goedere wat voor die faktuur beweeg het nie"
+title: "Goedere wat voor die faktuur beweeg het, kry hul eie kolomme"
 description: "Twee nuwe kolomme wys wat jy afgelewer maar nog nie gefaktureer het nie, en wat jy ontvang het maar waarvoor jy nog nie gefaktureer is nie. Bestellings kry een duidelike Status. En die vertalings in 62 tale is netjies gemaak."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoele ('n voorraaditem)"
   "10 hours of consulting": "10 uur se konsultasie"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Voltooide"
   "Cancelled": "Gekanselleer"
   "Delivered": "Afgelewer"
+sourceHash: "0f3c444257a7"
 ---
 In die regte lewe beweeg goedere dikwels voordat die papierwerk dit doen. Jy gee vandag stoele aan 'n kliënt en faktureer aan die einde van die maand. 'n Verskaffer laai 'n palet af en hul faktuur volg 'n week later.
 
-Manager het dit nog altyd korrek aangeteken. Wat dit nie goed gedoen het nie, was om dit te *wys*. Hierdie vrystelling maak dit reg.
+Manager het dit reeds korrek aangeteken. Wat dit nie goed gedoen het nie, was om dit te *wys*. Hierdie vrystelling maak dit reg.
 
 ## Twee nuwe kolomme vir goedere sonder 'n faktuur
 
@@ -70,7 +70,7 @@ Manager het dit nog altyd korrek aangeteken. Wat dit nie goed gedoen het nie, wa
 
 Skakel hulle aan met `Edit columns`. Klik op enige syfer om te sien watter kliënte, verskaffers en items daaragter sit, en klik weer om die dokumente self oop te maak.
 
-**Hoekom dit beter is:** dit is juis die goedere wat vergeet word. Voorraad wat sonder 'n faktuur vertrek het, is geld waarvoor jy nog nie gevra het nie. Voorraad wat sonder 'n faktuur aangekom het, is 'n rekening wat op pad is. Nou het elkeen 'n syfer wat jy met een oogopslag kan sien, en 'n lys wat jy kan deurwerk.
+**Hoekom dit beter is:** dit is die goedere wat maklik vergeet word. Voorraad wat sonder 'n faktuur vertrek het, is geld waarvoor jy nog nie gevra het nie. Voorraad wat sonder 'n faktuur aangekom het, is 'n rekening wat op pad is. Nou het elkeen 'n syfer wat jy met een oogopslag kan sien, en 'n lys wat jy kan deurwerk.
 
 ## Wat jy nog skuld, word nie meer weggesteek nie
 
@@ -118,7 +118,7 @@ Sien self die verskil:
 
 <div data-widget="order-status"></div>
 
-'n Bestelling vir goedere is `Completed` sodra elke item daarop gefaktureer *of* afgelewer is, wat ook al eerste gebeur. Dit klink dalk vroeg, maar dit is doelbewus. 'n Bestelling is 'n belofte. Sodra jy faktureer of aflewer, het die belofte iets werkliks geword, en Manager hou dit vir jou verder dop onder die kliënt: in `Qty to deliver` as jy eerste gefaktureer het, in `Qty to invoice` as jy eerste afgelewer het. Niks glip deur die krake nie.
+'n Bestelling vir goedere is `Completed` sodra elke item daarop gefaktureer *of* afgelewer is, wat ook al eerste gebeur. Dit klink dalk vroeg, maar dit is doelbewus. 'n Bestelling is 'n belofte. Sodra jy faktureer of aflewer, het die belofte iets werkliks geword, en Manager hou dit vir jou verder dop onder die kliënt: in `Qty to deliver` as jy eerste gefaktureer het, in `Qty to invoice` as jy eerste afgelewer het. In albei gevalle bly dit in sig.
 
 ::: action
 As jy 'n gevorderde navraag gestoor het wat bestellings met die ou status `Delivered` soek, maak dit oop en kyk of dit nog wys wat jy verwag.
@@ -132,4 +132,4 @@ Manager word deur vrywilligers regoor die wêreld vertaal. Oor die jare het klei
 
 Ons het deur al 62 tale gegaan en hulle skoongemaak. Geen bewoording is verander nie. Waar 'n etiket in die verkeerde taal beland het, word dit in Engels gewys totdat 'n vertaler dit invul. Die nuwe etiket `Qty awaiting invoice` is vir eers ook in Engels.
 
-Van nou af keer 'n outomatiese kontrole dat sulke vlekkies weer in 'n vrystelling beland.
+'n Outomatiese kontrole soek nou na sulke vlekkies elke keer wanneer 'n nuwe weergawe van Manager saamgestel word.

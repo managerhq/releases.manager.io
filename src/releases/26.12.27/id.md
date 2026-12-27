@@ -1,7 +1,6 @@
 ---
-title: "Jangan lagi kehilangan jejak barang yang bergerak sebelum fakturnya"
+title: "Barang yang bergerak sebelum fakturnya mendapat kolom sendiri"
 description: "Dua kolom baru menunjukkan apa yang sudah Anda kirim tetapi belum difakturkan, dan apa yang sudah Anda terima tetapi fakturnya belum datang. Pesanan mendapat satu Status yang jelas. Dan terjemahan dalam 62 bahasa telah dirapikan."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kursi (persediaan barang)"
   "10 hours of consulting": "10 jam konsultasi"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Selesai"
   "Cancelled": "Dibatalkan"
   "Delivered": "Terkirim"
+sourceHash: "0f3c444257a7"
 ---
 Dalam kenyataan, barang sering bergerak lebih dulu daripada dokumennya. Hari ini Anda menyerahkan kursi kepada pelanggan, dan baru membuat fakturnya di akhir bulan. Pemasok menurunkan satu palet barang, dan fakturnya menyusul seminggu kemudian.
 
-Manager selalu mencatat hal ini dengan benar. Yang kurang baik adalah cara *menampilkannya*. Rilis ini memperbaikinya.
+Manager sudah mencatat hal ini dengan benar. Yang kurang baik adalah cara *menampilkannya*. Rilis ini memperbaikinya.
 
 ## Dua kolom baru untuk barang tanpa faktur
 
@@ -70,7 +70,7 @@ Manager selalu mencatat hal ini dengan benar. Yang kurang baik adalah cara *mena
 
 Aktifkan keduanya lewat `Edit columns`. Klik angka mana pun untuk melihat pelanggan, pemasok, dan barang mana yang ada di baliknya, lalu klik sekali lagi untuk membuka dokumennya.
 
-**Mengapa ini lebih baik:** justru barang-barang inilah yang sering terlupa. Stok yang keluar tanpa faktur adalah uang yang belum Anda tagih. Stok yang datang tanpa faktur adalah tagihan yang sedang dalam perjalanan. Kini masing-masing punya angka yang bisa Anda lihat sekilas, dan daftar yang bisa Anda selesaikan satu per satu.
+**Mengapa ini lebih baik:** inilah barang-barang yang mudah terlupa. Stok yang keluar tanpa faktur adalah uang yang belum Anda tagih. Stok yang datang tanpa faktur adalah tagihan yang sedang dalam perjalanan. Kini masing-masing punya angka yang bisa Anda lihat sekilas, dan daftar yang bisa Anda selesaikan satu per satu.
 
 ## Yang masih harus Anda kirim tidak lagi tersembunyi
 
@@ -118,7 +118,7 @@ Lihat sendiri perbedaannya:
 
 <div data-widget="order-status"></div>
 
-Pesanan untuk barang berstatus `Completed` begitu setiap barang di dalamnya difakturkan *atau* dikirim, mana pun yang lebih dulu. Itu mungkin terdengar terlalu cepat, tetapi memang disengaja. Pesanan adalah janji. Begitu Anda memfakturkan atau mengirim, janji itu sudah menjadi sesuatu yang nyata, dan Manager terus mengikutinya untuk Anda di bawah pelanggan tersebut: di `Qty to deliver` jika Anda memfakturkan lebih dulu, di `Qty to invoice` jika Anda mengirim lebih dulu. Tidak ada yang luput.
+Pesanan untuk barang berstatus `Completed` begitu setiap barang di dalamnya difakturkan *atau* dikirim, mana pun yang lebih dulu. Itu mungkin terdengar terlalu cepat, tetapi memang disengaja. Pesanan adalah janji. Begitu Anda memfakturkan atau mengirim, janji itu sudah menjadi sesuatu yang nyata, dan Manager terus mengikutinya untuk Anda di bawah pelanggan tersebut: di `Qty to deliver` jika Anda memfakturkan lebih dulu, di `Qty to invoice` jika Anda mengirim lebih dulu. Mana pun yang lebih dulu, janji itu tetap terlihat.
 
 ::: action
 Jika Anda menyimpan pencarian lanjutan yang mencari pesanan dengan status lama `Delivered`, bukalah dan periksa apakah hasilnya masih sesuai dengan yang Anda harapkan.
@@ -132,4 +132,4 @@ Manager diterjemahkan oleh para sukarelawan di seluruh dunia. Selama bertahun-ta
 
 Kami menelusuri ke-62 bahasa itu dan membersihkan semuanya. Tidak ada kata-kata yang diubah. Label yang ternyata masuk ke bahasa yang salah ditampilkan dalam bahasa Inggris sampai seorang penerjemah mengisinya. Label baru `Qty awaiting invoice` untuk sementara juga masih dalam bahasa Inggris.
 
-Mulai sekarang, pemeriksaan otomatis mencegah cacat semacam ini masuk lagi ke dalam sebuah rilis.
+Kini pemeriksaan otomatis mencari cacat semacam ini setiap kali versi baru Manager disusun.

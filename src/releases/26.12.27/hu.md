@@ -1,7 +1,6 @@
 ---
-title: "Többé nem veszíti szem elől azt az árut, amely a számla előtt indult útnak"
+title: "A számla előtt útnak indult áruk saját oszlopot kapnak"
 description: "Két új oszlop mutatja, mit szállított már ki, de még nem számlázott ki, és mit vett már át, amiről még nem kapott számlát. A rendelések egyetlen, világos Állapotot kapnak. A 62 nyelvű fordításokat pedig rendbe tettük."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 szék (készletcikk)"
   "10 hours of consulting": "10 óra tanácsadás"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Befejezett"
   "Cancelled": "Törölve"
   "Delivered": "Szállítva"
+sourceHash: "0f3c444257a7"
 ---
 A való életben az áru gyakran előbb mozdul, mint a papírmunka. Ma átadja a székeket az ügyfélnek, és a hónap végén számláz. A beszállító lerak egy raklapot, a számlája pedig egy héttel később érkezik.
 
-A Manager ezt mindig is helyesen rögzítette. Amit nem csinált jól, az a *megmutatása* volt. Ez a kiadás ezt hozza rendbe.
+A Manager ezt eddig is helyesen rögzítette. Amit nem csinált jól, az a *megmutatása* volt. Ez a kiadás ezt hozza rendbe.
 
 ## Két új oszlop a számla nélküli árukhoz
 
@@ -71,7 +71,7 @@ A Manager ezt mindig is helyesen rögzítette. Amit nem csinált jól, az a *meg
 
 Az `Edit columns` gombbal kapcsolhatja be őket. Kattintson bármelyik számra, hogy lássa, mely ügyfelek, beszállítók és cikkek állnak mögötte, majd kattintson újra, hogy megnyissa magukat a bizonylatokat.
 
-**Miért jobb ez:** pontosan ezekről az árukról szokás megfeledkezni. A számla nélkül távozott készlet olyan pénz, amelyet még nem kért el. A számla nélkül érkezett készlet olyan számla, amely már úton van. Mostantól mindkettőhöz tartozik egy szám, amelyre elég rápillantani, és egy lista, amelyen végig lehet menni.
+**Miért jobb ez:** ezekről az árukról könnyű megfeledkezni. A számla nélkül távozott készlet olyan pénz, amelyet még nem kért el. A számla nélkül érkezett készlet olyan számla, amely már úton van. Mostantól mindkettőhöz tartozik egy szám, amelyre elég rápillantani, és egy lista, amelyen végig lehet menni.
 
 ## Amivel még tartozik, az többé nincs elrejtve
 
@@ -119,7 +119,7 @@ Nézze meg a különbséget saját maga:
 
 <div data-widget="order-status"></div>
 
-Az árukra szóló rendelés állapota `Completed` lesz, amint minden tétele ki van számlázva *vagy* ki van szállítva, amelyik előbb megtörténik. Ez korainak hangozhat, de szándékos. A rendelés ígéret. Amint számláz vagy szállít, az ígéretből valóság lett, és a Manager az ügyfélnél követi tovább Ön helyett: a `Qty to deliver` oszlopban, ha előbb számlázott, és a `Qty to invoice` oszlopban, ha előbb szállított. Semmi sem sikkad el.
+Az árukra szóló rendelés állapota `Completed` lesz, amint minden tétele ki van számlázva *vagy* ki van szállítva, amelyik előbb megtörténik. Ez korainak hangozhat, de szándékos. A rendelés ígéret. Amint számláz vagy szállít, az ígéretből valóság lett, és a Manager az ügyfélnél követi tovább Ön helyett: a `Qty to deliver` oszlopban, ha előbb számlázott, és a `Qty to invoice` oszlopban, ha előbb szállított. Így is, úgy is szem előtt marad.
 
 ::: action
 Ha elmentett olyan speciális lekérdezést, amely a régi `Delivered` állapotú rendeléseket keresi, nyissa meg, és ellenőrizze, hogy még mindig azt mutatja-e, amire számít.
@@ -133,4 +133,4 @@ A Managert önkéntesek fordítják a világ minden táján. Az évek során apr
 
 Végigmentünk mind a 62 nyelven, és kitakarítottuk ezeket. A szövegezésen nem változtattunk. Ahol egy felirat rossz nyelvbe került, ott angolul jelenik meg, amíg egy fordító ki nem tölti. Az új `Qty awaiting invoice` felirat egyelőre szintén angolul látható.
 
-Mostantól egy automatikus ellenőrzés akadályozza meg, hogy ilyen szépséghibák újra bekerüljenek egy kiadásba.
+Egy automatikus ellenőrzés mostantól keresi az ilyen szépséghibákat, valahányszor elkészül a Manager egy új verziója.

@@ -1,7 +1,6 @@
 ---
 title: "Tilbakedaterte føringer vises nå på alle datoer"
-description: "Hvis du førte en transaksjon med en dato som lå før alt annet på en konto, kunne saldoen for datoene imellom mangle den. Nå er saldoen riktig på alle datoer."
-sourceHash: "705c55d47e04"
+description: "Hvis du førte en transaksjon med en dato som lå før alt annet på en konto, kunne saldoen for datoene imellom mangle den. Nå er den med i disse saldoene."
 strings:
   "1 March": "1. mars"
   "10 January": "10. januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Vis saldoen per"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Denne datoen er før 1. mars, som tidligere var kontoens første dag. Manager oppførte seg som om ingenting kunne ha skjedd så tidlig, og utelot husleien for januar."
   "Transaction": "Transaksjon"
+sourceHash: "278fc2e343c7"
 ---
 Denne versjonen inneholder én rettelse, for en sjelden situasjon der Manager viste en saldo som manglet en transaksjon du hadde ført.
 
@@ -49,9 +49,9 @@ Bare du som førte noe med en dato *før* den tidligste transaksjonen som allere
 
 Det gjaldt ikke bare bankkontoer. Det samme kunne skje med en hvilken som helst konto, og med saldoene til ansatte, anleggsmidler og lagervarer.
 
-## Dataene dine var trygge hele tiden
+## Dataene dine ble ikke berørt
 
-Ingenting gikk tapt eller ble lagret feil. Transaksjonen ble lagret nøyaktig slik du førte den. Manager holder løpende summer for at saldoer skal vises med det samme, og én av disse summene overså den nye føringen for tidlige datoer.
+Ingenting gikk tapt eller ble lagret feil. Transaksjonen ble lagret nøyaktig slik du førte den. Manager holder løpende summer for at saldoer skal vises raskt, og én av disse summene overså den nye føringen for tidlige datoer.
 
 ## Hva som er endret
 

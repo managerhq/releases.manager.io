@@ -1,7 +1,6 @@
 ---
 title: "Boekingen met een vroegere datum tellen nu op elke datum mee"
-description: "Als je een transactie invoerde met een datum vóór alles wat al op een rekening stond, kon die ontbreken in het saldo op de datums daartussen. Het saldo klopt nu op elke datum."
-sourceHash: "705c55d47e04"
+description: "Als je een transactie invoerde met een datum vóór alles wat al op een rekening stond, kon die ontbreken in het saldo op de datums daartussen. Nu telt ze in die saldi mee."
 strings:
   "1 March": "1 maart"
   "10 January": "10 januari"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Toon het saldo per"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Deze datum ligt vóór 1 maart, wat vroeger de eerste dag van de rekening was. Manager deed alsof er zo vroeg niets gebeurd kon zijn en liet de huur van januari weg."
   "Transaction": "Transactie"
+sourceHash: "278fc2e343c7"
 ---
 Eén oplossing in deze versie, voor een zeldzame situatie waarin Manager een saldo liet zien waarin een transactie ontbrak die je wel had ingevoerd.
 
@@ -49,9 +49,9 @@ Alleen wie iets invoerde met een datum *vóór* de vroegste transactie die al op
 
 Het bleef niet beperkt tot bankrekeningen. Hetzelfde kon gebeuren bij elke rekening, en bij de saldi van werknemers, vaste activa en voorraadartikelen.
 
-## Je gegevens waren altijd veilig
+## Je gegevens zijn niet aangetast
 
-Er is niets verloren gegaan of verkeerd opgeslagen. De transactie is precies zo bewaard als je haar had ingevoerd. Manager houdt lopende totalen bij zodat saldi direct verschijnen, en een van die totalen zag de nieuwe boeking over het hoofd voor vroege datums.
+Er is niets verloren gegaan of verkeerd opgeslagen. De transactie is precies zo bewaard als je haar had ingevoerd. Manager houdt lopende totalen bij zodat saldi snel verschijnen, en een van die totalen zag de nieuwe boeking over het hoofd voor vroege datums.
 
 ## Wat er is veranderd
 

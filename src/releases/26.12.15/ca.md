@@ -1,7 +1,6 @@
 ---
-title: "Inicis de sessió més segurs i un Manager que es manté àgil sota càrrega"
-description: "Tancar la sessió i canviar la contrasenya ara arriben a tots els dispositius on teniu la sessió iniciada. I quan un altre programa envia a Manager una allau de peticions, les persones que hi treballen ja no s'han d'esperar."
-sourceHash: "61c35f61ac2b"
+title: "Inicis de sessió més segurs, i els programes atrafegats alenteixen menys Manager"
+description: "Tancar la sessió i canviar la contrasenya ara arriben a tots els dispositius on teniu la sessió iniciada. I quan un altre programa envia a Manager una allau de peticions, ara aquestes peticions fan torn, de manera que les persones que fan servir Manager s'han d'esperar menys."
 strings:
   "A copy of the laptop's login": "Una còpia de la sessió del portàtil"
   "Before": "Abans"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Teniu la sessió iniciada en tres dispositius"
 labels:
   "Logout": "Tancar la sessió"
+sourceHash: "3e71089c334a"
 ---
-Tres millores per a les empreses que fan servir Manager en línia: l'edició al núvol i l'edició de servidor. Dues fan més segur el vostre inici de sessió. L'altra manté Manager àgil per a les persones mentre altres programes hi treballen de valent.
+Tres millores per a les empreses que fan servir Manager en línia: l'edició al núvol i l'edició de servidor. Dues fan més segur el vostre inici de sessió. L'altra fa que les persones s'hagin d'esperar menys mentre altres programes treballen de valent amb Manager.
 
-## Canviar la contrasenya protegeix tots els dispositius
+## Canviar la contrasenya tanca la sessió als altres dispositius
 
 El motiu habitual per canviar una contrasenya és la sospita que algú altre la coneix. Fins ara, canviar-la no feia res amb qui ja tenia la sessió iniciada. Simplement, continuava dins.
 
@@ -56,14 +56,14 @@ L'opció `Logout` ara cancel·la la vostra sessió al mateix Manager, i no nomé
 
 Abans, el navegador oblidava que teníeu la sessió iniciada, però Manager encara hauria acceptat aquella mateixa sessió si algú hagués aconseguit copiar-la. Calia esforç i mala intenció, però en un ordinador compartit o prestat és justament el que voleu descartar. Ara queda descartat: un cop tanqueu la sessió, aquella sessió s'ha acabat a tot arreu.
 
-## Manager es manté àgil quan altres programes treballen de valent
+## Els programes atrafegats alenteixen menys Manager
 
 Moltes empreses connecten altres programes a Manager: una botiga en línia que crea factures, un script que importa transaccions bancàries durant la nit. Aquests programes poden enviar peticions molt més de pressa del que una persona fa clic.
 
-Han canviat dues coses perquè les persones que treballen a Manager no ho notin:
+Han canviat dues coses perquè les persones que treballen a Manager ho notin menys:
 
-- **Les peticions dels programes fan torn.** Quan un programa n'envia més de les que el servidor pot atendre alhora, les peticions sobrants s'esperen en una cua curta. El programa simplement rep les respostes una mica més tard. Les persones que fan servir Manager en un navegador no s'esperen mai en aquesta cua.
-- **Els programes es reconeixen més de pressa.** Comprovar una contrasenya és lent expressament, perquè endevinar-la sigui inútil. Abans, un programa passava per aquesta comprovació a cada petició. Ara Manager recorda un programa que ja ha deixat entrar, de manera que la comprovació es fa una sola vegada. Les contrasenyes incorrectes es continuen comprovant del tot, cada vegada.
+- **Les peticions dels programes fan torn.** Quan un programa n'envia més de les que el servidor pot atendre alhora, les peticions sobrants s'esperen en una cua curta. El programa simplement rep les respostes una mica més tard. Les persones que fan servir Manager en un navegador no s'esperen en aquesta cua.
+- **Els programes es reconeixen més de pressa.** Comprovar una contrasenya és lent expressament, per frenar qui intenti endevinar-la. Abans, un programa passava per aquesta comprovació a cada petició. Ara Manager recorda un programa que ja ha deixat entrar, de manera que la comprovació es fa una sola vegada. Les contrasenyes incorrectes es continuen comprovant del tot, cada vegada.
 
 **Per què és important:** una importació nocturna o una integració molt activa no hauria de ser mai el motiu pel qual la pantalla us va lenta.
 

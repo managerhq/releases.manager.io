@@ -1,7 +1,6 @@
 ---
-title: "Bezpieczniejsze logowanie i Manager, który pozostaje szybki pod obciążeniem"
-description: "Wylogowanie i zmiana hasła obejmują teraz każde urządzenie, na którym trwa Twoja sesja. A gdy inny program zasypuje Managera żądaniami, osoby, które z niego korzystają, nie muszą już czekać."
-sourceHash: "61c35f61ac2b"
+title: "Bezpieczniejsze logowanie, a zapracowane programy mniej spowalniają Managera"
+description: "Wylogowanie i zmiana hasła obejmują teraz każde urządzenie, na którym trwa Twoja sesja. A gdy inny program zasypuje Managera żądaniami, te żądania czekają teraz na swoją kolej, dzięki czemu mniej spowalniają pracę osób korzystających z Managera."
 strings:
   "A copy of the laptop's login": "Kopia logowania z laptopa"
   "Before": "Wcześniej"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Trwa Twoja sesja na trzech urządzeniach"
 labels:
   "Logout": "Wyloguj"
+sourceHash: "3e71089c334a"
 ---
-Trzy usprawnienia dla firm, które korzystają z Managera online, czyli z wersji w chmurze i wersji serwerowej. Dwa z nich zwiększają bezpieczeństwo logowania. Trzecie sprawia, że Manager działa szybko dla ludzi także wtedy, gdy intensywnie korzystają z niego inne programy.
+Trzy usprawnienia dla firm, które korzystają z Managera online, czyli z wersji w chmurze i wersji serwerowej. Dwa z nich zwiększają bezpieczeństwo logowania. Trzecie sprawia, że praca ludzi jest mniej spowalniana, gdy z Managera intensywnie korzystają inne programy.
 
-## Zmiana hasła chroni każde urządzenie
+## Zmiana hasła wylogowuje pozostałe urządzenia
 
 Hasło zmienia się zwykle wtedy, gdy pojawia się obawa, że zna je ktoś jeszcze. Do tej pory zmiana hasła nic nie robiła z osobami, które były już zalogowane. Po prostu pozostawały zalogowane.
 
@@ -56,14 +56,14 @@ Przycisk `Logout` unieważnia teraz Twoje logowanie w samym Managerze, a nie tyl
 
 Wcześniej przeglądarka zapominała, że trwa Twoja sesja, ale Manager nadal przyjąłby to samo logowanie, gdyby komuś udało się je skopiować. Wymagało to wysiłku i złych zamiarów, ale na współdzielonym lub pożyczonym komputerze właśnie taką możliwość chcesz wykluczyć. Teraz jest wykluczona: po wylogowaniu to logowanie przestaje działać wszędzie.
 
-## Manager pozostaje szybki, gdy inne programy mają dużo pracy
+## Zapracowane programy mniej spowalniają Managera
 
 Wiele firm łączy z Managerem inne oprogramowanie: sklep internetowy, który wystawia faktury, albo skrypt, który nocą importuje transakcje bankowe. Takie programy potrafią wysyłać żądania znacznie szybciej, niż klika człowiek.
 
-Zmieniły się dwie rzeczy, dzięki którym osoby pracujące w Managerze tego nie odczuwają:
+Zmieniły się dwie rzeczy, dzięki którym osoby pracujące w Managerze odczuwają to w mniejszym stopniu:
 
-- **Żądania od programów czekają na swoją kolej.** Gdy program wysyła więcej żądań, niż serwer jest w stanie obsłużyć naraz, nadmiarowe żądania czekają w krótkiej kolejce. Program po prostu dostaje odpowiedzi odrobinę później. Osoby korzystające z Managera w przeglądarce nigdy w tej kolejce nie czekają.
-- **Programy są szybciej rozpoznawane.** Sprawdzanie hasła jest celowo powolne, żeby zgadywanie nie miało sensu. Dotąd program przechodził tę kontrolę przy każdym pojedynczym żądaniu. Teraz Manager pamięta program, który już wpuścił, więc kontrola odbywa się raz. Błędne hasła są nadal sprawdzane w całości, za każdym razem.
+- **Żądania od programów czekają na swoją kolej.** Gdy program wysyła więcej żądań, niż serwer jest w stanie obsłużyć naraz, nadmiarowe żądania czekają w krótkiej kolejce. Program po prostu dostaje odpowiedzi odrobinę później. Osoby korzystające z Managera w przeglądarce w tej kolejce nie czekają.
+- **Programy są szybciej rozpoznawane.** Sprawdzanie hasła jest celowo powolne, żeby spowolnić każdego, kto próbuje je odgadnąć. Dotąd program przechodził tę kontrolę przy każdym pojedynczym żądaniu. Teraz Manager pamięta program, który już wpuścił, więc kontrola odbywa się raz. Błędne hasła są nadal sprawdzane w całości, za każdym razem.
 
 **Dlaczego to ważne:** nocny import ani intensywnie pracująca integracja nigdy nie powinny być powodem, dla którego ekran reaguje wolno.
 

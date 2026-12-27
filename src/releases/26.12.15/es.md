@@ -1,7 +1,6 @@
 ---
-title: "Inicios de sesión más seguros y un Manager que sigue ágil bajo carga"
-description: "Cerrar sesión y cambiar la contraseña ahora llegan a todos los dispositivos en los que tiene la sesión iniciada. Y cuando otro programa le envía a Manager una avalancha de solicitudes, las personas que lo usan ya no tienen que esperar."
-sourceHash: "61c35f61ac2b"
+title: "Inicios de sesión más seguros, y los programas muy activos frenan menos a Manager"
+description: "Cerrar sesión y cambiar la contraseña ahora llegan a todos los dispositivos en los que tiene la sesión iniciada. Y cuando otro programa le envía a Manager una avalancha de solicitudes, esas solicitudes ahora esperan su turno, así que las personas que usan Manager sufren menos demoras."
 strings:
   "A copy of the laptop's login": "Una copia del inicio de sesión de la laptop"
   "Before": "Antes"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Tiene la sesión iniciada en tres dispositivos"
 labels:
   "Logout": "Cerrar sesión"
+sourceHash: "3e71089c334a"
 ---
-Tres mejoras para los negocios que usan Manager en línea: la edición en la nube y la edición para servidor. Dos hacen más seguro su inicio de sesión. La otra mantiene a Manager ágil para las personas mientras otros programas lo tienen ocupado.
+Tres mejoras para los negocios que usan Manager en línea: la edición en la nube y la edición para servidor. Dos hacen más seguro su inicio de sesión. La otra hace que las personas sufran menos demoras mientras otros programas tienen ocupado a Manager.
 
-## Cambiar la contraseña protege todos los dispositivos
+## Cambiar la contraseña cierra la sesión en sus otros dispositivos
 
 El motivo habitual para cambiar una contraseña es la sospecha de que alguien más la conoce. Hasta ahora, cambiarla no hacía nada con quien ya tenía la sesión iniciada. Simplemente seguía dentro.
 
@@ -56,14 +56,14 @@ No hay nada que configurar. Solo tenga en cuenta que deberá volver a iniciar se
 
 Antes, el navegador olvidaba que usted había iniciado sesión, pero Manager habría seguido aceptando ese mismo inicio de sesión si alguien hubiera logrado copiarlo. Eso requería esfuerzo y mala intención, pero en una computadora compartida o prestada es justo lo que uno quiere descartar. Ahora queda descartado: en cuanto cierra sesión, ese inicio de sesión deja de valer en todas partes.
 
-## Manager sigue ágil cuando otros programas están ocupados
+## Los programas muy activos frenan menos a Manager
 
 Muchos negocios conectan otros programas a Manager: una tienda en línea que crea facturas, un script que importa transacciones bancarias durante la noche. Estos programas pueden enviar solicitudes mucho más rápido de lo que una persona hace clic.
 
-Cambiaron dos cosas para que quienes trabajan en Manager no lo noten:
+Cambiaron dos cosas para que quienes trabajan en Manager lo noten menos:
 
-- **Las solicitudes de los programas esperan su turno.** Cuando un programa envía más de lo que el servidor puede atender a la vez, las solicitudes sobrantes esperan en una fila corta. El programa simplemente recibe sus respuestas un poco más tarde. Las personas que usan Manager en un navegador nunca esperan en esa fila.
-- **Los programas se reconocen más rápido.** Comprobar una contraseña es lento a propósito, para que adivinarla sea inútil. Antes, un programa pasaba por esa comprobación en cada solicitud. Ahora Manager recuerda a un programa al que ya dejó entrar, así que la comprobación se hace una sola vez. Las contraseñas incorrectas se siguen comprobando por completo, todas las veces.
+- **Las solicitudes de los programas esperan su turno.** Cuando un programa envía más de lo que el servidor puede atender a la vez, las solicitudes sobrantes esperan en una fila corta. El programa simplemente recibe sus respuestas un poco más tarde. Las personas que usan Manager en un navegador no esperan en esa fila.
+- **Los programas se reconocen más rápido.** Comprobar una contraseña es lento a propósito, para frenar a quien intente adivinarla. Antes, un programa pasaba por esa comprobación en cada solicitud. Ahora Manager recuerda a un programa al que ya dejó entrar, así que la comprobación se hace una sola vez. Las contraseñas incorrectas se siguen comprobando por completo, todas las veces.
 
 **Por qué importa:** una importación nocturna o una integración muy activa nunca deberían ser la razón de que su pantalla se sienta lenta.
 

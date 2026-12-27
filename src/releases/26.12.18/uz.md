@@ -1,7 +1,6 @@
 ---
 title: "O'tgan sana bilan kiritilgan yozuvlar endi har bir sanada ko'rinadi"
-description: "Agar hisobda allaqachon bor bo'lgan hamma narsadan oldingi sana bilan operatsiya kiritgan bo'lsangiz, oradagi sanalar uchun balanslar uni hisobga olmay qolishi mumkin edi. Endi ular har bir sanada to'g'ri."
-sourceHash: "705c55d47e04"
+description: "Agar hisobda allaqachon bor bo'lgan hamma narsadan oldingi sana bilan operatsiya kiritgan bo'lsangiz, oradagi sanalar uchun balanslar uni hisobga olmay qolishi mumkin edi. Endi o'sha balanslar uni hisobga oladi."
 strings:
   "1 March": "1-mart"
   "10 January": "10-yanvar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Balansni shu sanaga ko'rsatish"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Bu sana ilgari hisobning birinchi kuni bo'lgan 1-martdan oldin. Manager shunchalik erta hech narsa bo'lishi mumkin emasdek ish tutib, yanvardagi ijarani hisobga olmagan."
   "Transaction": "Operatsiya"
+sourceHash: "278fc2e343c7"
 ---
 Bu relizda bitta tuzatish bor. U Manager siz kiritgan operatsiyasiz balansni ko'rsatgan kamdan-kam uchraydigan holatga tegishli.
 
@@ -49,9 +49,9 @@ Faqat o'sha hisobda allaqachon bor bo'lgan eng erta operatsiyadan *oldingi* sana
 
 Bu faqat bank hisob raqamlari bilan cheklanmagan edi. Xuddi shu narsa istalgan hisob bilan, shuningdek ishchilar, asosiy vositalar va inventar buyumlarining balanslari bilan ham yuz berishi mumkin edi.
 
-## Ma'lumotlaringiz doim xavfsiz edi
+## Ma'lumotlaringizga ta'sir qilmagan
 
-Hech narsa yo'qolmagan va noto'g'ri saqlanmagan. Operatsiya aynan siz kiritgandek saqlangan. Balanslar bir zumda ko'rinishi uchun Manager jamlanib boruvchi yig'indilarni yuritadi va shu yig'indilardan biri yangi yozuvni erta sanalar uchun e'tibordan chetda qoldirgan.
+Hech narsa yo'qolmagan va noto'g'ri saqlanmagan. Operatsiya aynan siz kiritgandek saqlangan. Balanslar tez ko'rinishi uchun Manager jamlanib boruvchi yig'indilarni yuritadi va shu yig'indilardan biri yangi yozuvni erta sanalar uchun e'tibordan chetda qoldirgan.
 
 ## Nima o'zgardi
 

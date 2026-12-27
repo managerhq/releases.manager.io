@@ -1,7 +1,6 @@
 ---
-title: "Saugesnis prisijungimas ir Manager, kuri išlieka sparti net esant apkrovai"
-description: "Atsijungimas ir slaptažodžio keitimas dabar pasiekia visus įrenginius, kuriuose esate prisijungę. O kai kita programa užverčia Manager užklausomis, ja besinaudojantiems žmonėms nebereikia laukti."
-sourceHash: "61c35f61ac2b"
+title: "Saugesnis prisijungimas, o daug dirbančios programos mažiau lėtina Manager"
+description: "Atsijungimas ir slaptažodžio keitimas dabar pasiekia visus įrenginius, kuriuose esate prisijungę. O kai kita programa užverčia Manager užklausomis, tos užklausos dabar laukia savo eilės, todėl Manager besinaudojantys žmonės trukdomi mažiau."
 strings:
   "A copy of the laptop's login": "Nešiojamojo kompiuterio prisijungimo kopija"
   "Before": "Anksčiau"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Esate prisijungę trijuose įrenginiuose"
 labels:
   "Logout": "Atsijungti"
+sourceHash: "3e71089c334a"
 ---
-Trys patobulinimai įmonėms, kurios Manager naudoja internetu, tai yra debesijos ir serverio leidimams. Du iš jų daro jūsų prisijungimą saugesnį. Trečias pasirūpina, kad Manager išliktų sparti žmonėms, kol su ja intensyviai dirba kitos programos.
+Trys patobulinimai įmonėms, kurios Manager naudoja internetu, tai yra debesijos ir serverio leidimams. Du iš jų daro jūsų prisijungimą saugesnį. Dėl trečio žmonės trukdomi mažiau, kol su Manager intensyviai dirba kitos programos.
 
-## Pakeitus slaptažodį apsaugomi visi įrenginiai
+## Pakeitus slaptažodį atjungiami kiti jūsų įrenginiai
 
 Dažniausia priežastis keisti slaptažodį yra nerimas, kad jį žino dar kažkas. Iki šiol slaptažodžio pakeitimas niekaip nepaveikdavo tų, kurie jau buvo prisijungę. Jie tiesiog likdavo prisijungę.
 
@@ -56,14 +56,14 @@ Paspaudus `Logout`, jūsų prisijungimas dabar atšaukiamas pačioje Manager pro
 
 Anksčiau naršyklė pamiršdavo, kad buvote prisijungę, tačiau Manager vis dar būtų priėmusi tą patį prisijungimą, jei kam nors būtų pavykę jį nusikopijuoti. Tam reikėjo pastangų ir blogų kėslų, bet bendrame ar pasiskolintame kompiuteryje būtent to ir norisi išvengti. Dabar tai nebeįmanoma: kai atsijungiate, tas prisijungimas nustoja galioti visur.
 
-## Manager išlieka sparti, kai kitos programos daug dirba
+## Daug dirbančios programos mažiau lėtina Manager
 
 Daugelis įmonių prie Manager prijungia kitą programinę įrangą: internetinę parduotuvę, kuri kuria sąskaitas faktūras, arba scenarijų, kuris naktį importuoja banko transakcijas. Tokios programos gali siųsti užklausas daug greičiau, nei žmogus spaudo pelę.
 
-Kad Manager dirbantys žmonės to nepajustų, pasikeitė du dalykai:
+Kad Manager dirbantys žmonės tai jaustų mažiau, pasikeitė du dalykai:
 
-- **Programų užklausos laukia savo eilės.** Kai programa atsiunčia daugiau, nei serveris pajėgia apdoroti vienu metu, perteklinės užklausos palaukia trumpoje eilėje. Programa tiesiog gauna atsakymus šiek tiek vėliau. Žmonės, kurie Manager naudoja naršyklėje, toje eilėje niekada nelaukia.
-- **Programos atpažįstamos greičiau.** Slaptažodžio tikrinimas tyčia yra lėtas, kad jį spėlioti būtų beviltiška. Anksčiau programai šį patikrinimą tekdavo praeiti su kiekviena užklausa. Dabar Manager prisimena programą, kurią jau įleido, todėl patikrinimas atliekamas vieną kartą. Neteisingi slaptažodžiai ir toliau kiekvieną kartą tikrinami iki galo.
+- **Programų užklausos laukia savo eilės.** Kai programa atsiunčia daugiau, nei serveris pajėgia apdoroti vienu metu, perteklinės užklausos palaukia trumpoje eilėje. Programa tiesiog gauna atsakymus šiek tiek vėliau. Žmonės, kurie Manager naudoja naršyklėje, toje eilėje nelaukia.
+- **Programos atpažįstamos greičiau.** Slaptažodžio tikrinimas tyčia yra lėtas, kad sulėtintų kiekvieną, kas bando jį atspėti. Anksčiau programai šį patikrinimą tekdavo praeiti su kiekviena užklausa. Dabar Manager prisimena programą, kurią jau įleido, todėl patikrinimas atliekamas vieną kartą. Neteisingi slaptažodžiai ir toliau kiekvieną kartą tikrinami iki galo.
 
 **Kodėl tai svarbu:** naktinis importas ar daug dirbanti integracija niekada neturėtų būti priežastis, dėl kurios jūsų ekranas atrodo lėtas.
 

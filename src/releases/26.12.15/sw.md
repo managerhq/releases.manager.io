@@ -1,7 +1,6 @@
 ---
-title: "Kuingia salama zaidi, na Manager inayobaki na kasi hata kazi zikiwa nyingi"
-description: "Kuondoka na kubadilisha nywila sasa kunafika kwenye kila kifaa ulichoingia nacho. Na programu nyingine inapoitumia Manager maombi mengi kwa mfululizo, watu wanaoitumia hawalazimiki tena kusubiri."
-sourceHash: "61c35f61ac2b"
+title: "Kuingia salama zaidi, na programu zenye shughuli nyingi zinapunguza kasi ya Manager kwa kiasi kidogo kuliko awali"
+description: "Kuondoka na kubadilisha nywila sasa kunafika kwenye kila kifaa ulichoingia nacho. Na programu nyingine inapoitumia Manager maombi mengi kwa mfululizo, maombi hayo sasa yanapeana zamu, kwa hiyo watu wanaotumia Manager wanacheleweshwa kidogo kuliko awali."
 strings:
   "A copy of the laptop's login": "Nakala ya kuingia kwa kompyuta mpakato"
   "Before": "Awali"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Umeingia kwenye vifaa vitatu"
 labels:
   "Logout": "Ondoka"
+sourceHash: "3e71089c334a"
 ---
-Maboresho matatu kwa biashara zinazotumia Manager mtandaoni: toleo la wingu na toleo la seva. Mawili yanafanya kuingia kwako kuwe salama zaidi. Moja linaifanya Manager ibaki na kasi kwa watu wakati programu nyingine zinaitumia kwa wingi.
+Maboresho matatu kwa biashara zinazotumia Manager mtandaoni: toleo la wingu na toleo la seva. Mawili yanafanya kuingia kwako kuwe salama zaidi. Moja linafanya watu wacheleweshwe kidogo kuliko awali wakati programu nyingine zinaitumia Manager kwa wingi.
 
-## Kubadilisha nywila kunalinda kila kifaa
+## Kubadilisha nywila kunaviondoa vifaa vyako vingine
 
 Sababu ya kawaida ya kubadilisha nywila ni wasiwasi kwamba mtu mwingine anaijua. Hadi sasa, kuibadilisha hakukumgusa yeyote aliyekuwa ameshaingia. Alibaki ndani tu.
 
@@ -56,14 +56,14 @@ Hakuna cha kuweka. Tarajia tu kuingia tena kwenye vifaa vyako vingine baada ya k
 
 Hapo awali, kivinjari kilisahau kwamba ulikuwa umeingia, lakini Manager ingeendelea kukubali kuingia kulekule kama mtu angefanikiwa kukunakili. Hilo lilihitaji juhudi na nia mbaya, lakini kwenye kompyuta ya pamoja au ya kuazima ndilo hasa unalotaka kulizuia. Sasa limezuiwa: ukishaondoka, kuingia huko kumekwisha kila mahali.
 
-## Manager inabaki na kasi programu nyingine zikiwa na shughuli nyingi
+## Programu zenye shughuli nyingi zinapunguza kasi ya Manager kwa kiasi kidogo kuliko awali
 
 Biashara nyingi huunganisha programu nyingine na Manager: duka la mtandaoni linalotengeneza ankara, au skripti inayoingiza miamala ya benki usiku. Programu hizi zinaweza kutuma maombi kwa kasi kubwa kuliko mtu anavyobofya.
 
-Mambo mawili yamebadilika ili watu wanaofanya kazi ndani ya Manager wasilihisi hilo:
+Mambo mawili yamebadilika ili watu wanaofanya kazi ndani ya Manager walihisi hilo kidogo kuliko awali:
 
-- **Maombi ya programu yanapeana zamu.** Programu inapotuma maombi mengi kuliko seva inavyoweza kuyashughulikia kwa wakati mmoja, yale ya ziada husubiri kwenye foleni fupi. Programu inapata majibu yake baadaye kidogo tu. Watu wanaotumia Manager kwenye kivinjari hawasubiri kamwe kwenye foleni hiyo.
-- **Programu zinatambuliwa haraka zaidi.** Kukagua nywila ni polepole kwa makusudi, ili kubahatisha kusiwe na maana. Programu ilikuwa ikipitia ukaguzi huo kwa kila ombi moja. Sasa Manager inaikumbuka programu ambayo imeshairuhusu kuingia, kwa hiyo ukaguzi unafanyika mara moja. Nywila zisizo sahihi bado zinakaguliwa kikamilifu, kila mara.
+- **Maombi ya programu yanapeana zamu.** Programu inapotuma maombi mengi kuliko seva inavyoweza kuyashughulikia kwa wakati mmoja, yale ya ziada husubiri kwenye foleni fupi. Programu inapata majibu yake baadaye kidogo tu. Watu wanaotumia Manager kwenye kivinjari hawasubiri kwenye foleni hiyo.
+- **Programu zinatambuliwa haraka zaidi.** Kukagua nywila ni polepole kwa makusudi, ili kumchelewesha yeyote anayejaribu kuibahatisha. Programu ilikuwa ikipitia ukaguzi huo kwa kila ombi moja. Sasa Manager inaikumbuka programu ambayo imeshairuhusu kuingia, kwa hiyo ukaguzi unafanyika mara moja. Nywila zisizo sahihi bado zinakaguliwa kikamilifu, kila mara.
 
 **Kwa nini hili ni muhimu:** uingizaji wa data wa usiku au muunganisho wenye shughuli nyingi usiwe kamwe sababu ya skrini yako kuwa nzito.
 

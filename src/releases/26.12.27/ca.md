@@ -1,7 +1,6 @@
 ---
-title: "No perdeu mai de vista la mercaderia que s'ha mogut abans que la factura"
+title: "La mercaderia que s'ha mogut abans que la factura té columnes pròpies"
 description: "Dues columnes noves mostren què heu lliurat i encara no heu facturat, i què heu rebut i encara no us han facturat. Les ordres tenen un únic estat, ben clar. I les traduccions a 62 idiomes s'han polit."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 cadires (un article d'inventari)"
   "10 hours of consulting": "10 hores de consultoria"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Completat"
   "Cancelled": "Cancel·lat"
   "Delivered": "Lliurat"
+sourceHash: "0f3c444257a7"
 ---
 A la vida real, la mercaderia sovint es mou abans que els papers. Avui lliureu unes cadires a un client i factureu a final de mes. Un proveïdor us deixa un palet i la seva factura arriba una setmana més tard.
 
-Manager sempre ho ha registrat correctament. El que no feia prou bé era *mostrar-ho*. Aquesta versió ho arregla.
+Manager ja ho registrava correctament. El que no feia prou bé era *mostrar-ho*. Aquesta versió ho arregla.
 
 ## Dues columnes noves per a la mercaderia sense factura
 
@@ -71,7 +71,7 @@ Manager sempre ho ha registrat correctament. El que no feia prou bé era *mostra
 
 Activeu-les amb `Edit columns`. Feu clic a qualsevol xifra per veure quins clients, proveïdors i articles hi ha al darrere, i torneu a fer clic per obrir els documents mateixos.
 
-**Per què és millor:** aquesta és justament la mercaderia que s'oblida. L'estoc que ha sortit sense factura són diners que no heu reclamat. L'estoc que ha arribat sense factura és una factura que ve de camí. Ara cadascun té una xifra que podeu veure d'un cop d'ull i una llista que podeu anar resolent.
+**Per què és millor:** aquesta és la mercaderia que és fàcil d'oblidar. L'estoc que ha sortit sense factura són diners que no heu reclamat. L'estoc que ha arribat sense factura és una factura que ve de camí. Ara cadascun té una xifra que podeu veure d'un cop d'ull i una llista que podeu anar resolent.
 
 ## El que encara deveu ja no queda amagat
 
@@ -119,7 +119,7 @@ Comproveu la diferència vosaltres mateixos:
 
 <div data-widget="order-status"></div>
 
-Una ordre de mercaderia passa a `Completed` tan bon punt cada article que conté s'ha facturat *o* lliurat, el que passi primer. Pot semblar aviat, però és intencionat. Una ordre és una promesa. Un cop factureu o lliureu, la promesa s'ha convertit en una cosa real, i Manager la continua seguint per vosaltres a la fitxa del client: a `Qty to deliver` si heu facturat primer, a `Qty to invoice` si heu lliurat primer. No s'escapa res.
+Una ordre de mercaderia passa a `Completed` tan bon punt cada article que conté s'ha facturat *o* lliurat, el que passi primer. Pot semblar aviat, però és intencionat. Una ordre és una promesa. Un cop factureu o lliureu, la promesa s'ha convertit en una cosa real, i Manager la continua seguint per vosaltres a la fitxa del client: a `Qty to deliver` si heu facturat primer, a `Qty to invoice` si heu lliurat primer. Tant en un cas com en l'altre, es manté a la vista.
 
 ::: action
 Si vau desar una consulta avançada que busca ordres amb l'estat antic `Delivered`, obriu-la i comproveu que encara mostra el que espereu.
@@ -133,4 +133,4 @@ Manager el tradueixen voluntaris d'arreu del món. Amb els anys s'hi havien anat
 
 Hem repassat els 62 idiomes i ho hem netejat. No s'ha canviat cap redactat. Allà on una etiqueta havia acabat en un idioma equivocat, es mostra en anglès fins que un traductor l'ompli. L'etiqueta nova `Qty awaiting invoice` també és en anglès de moment.
 
-A partir d'ara, una comprovació automàtica impedeix que imperfeccions com aquestes tornin a entrar en una versió.
+Ara una comprovació automàtica busca imperfeccions com aquestes cada vegada que es prepara una versió nova de Manager.

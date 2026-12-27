@@ -1,7 +1,6 @@
 ---
 title: "Færslur dagsettar aftur í tímann sjást nú á öllum dagsetningum"
-description: "Ef þú skráðir færslu með eldri dagsetningu en allt sem fyrir var á reikningi gat hana vantað í stöðuna á dagsetningunum þar á milli. Nú er staðan rétt á öllum dagsetningum."
-sourceHash: "705c55d47e04"
+description: "Ef þú skráðir færslu með eldri dagsetningu en allt sem fyrir var á reikningi gat hana vantað í stöðuna á dagsetningunum þar á milli. Nú er hún talin með í stöðunni á þeim dagsetningum."
 strings:
   "1 March": "1. mars"
   "10 January": "10. janúar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Sýna stöðuna miðað við"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Þessi dagsetning er á undan 1. mars, sem áður var fyrsti dagur reikningsins. Manager lét eins og ekkert hefði getað gerst svo snemma og sleppti janúarleigunni."
   "Transaction": "Færsla"
+sourceHash: "278fc2e343c7"
 ---
 Ein lagfæring er í þessari útgáfu, á sjaldgæfu tilviki þar sem Manager sýndi stöðu sem vantaði í færslu sem þú hafðir skráð.
 
@@ -49,9 +49,9 @@ Aðeins ef þú skráðir eitthvað sem var dagsett *á undan* elstu færslunni 
 
 Þetta einskorðaðist ekki við bankareikninga. Það sama gat gerst á hvaða bókhaldslykli sem er, og í stöðu starfsmanna, rekstrarfjármuna og birgðavara.
 
-## Gögnin þín voru alltaf örugg
+## Þetta hafði ekki áhrif á gögnin þín
 
-Ekkert tapaðist og ekkert var vistað rangt. Færslan var vistuð nákvæmlega eins og þú skráðir hana. Manager heldur utan um uppsafnaðar samtölur svo að stöður birtist samstundis, og einni þeirra sást yfir nýju færsluna á fyrstu dagsetningunum.
+Ekkert tapaðist og ekkert var vistað rangt. Færslan var vistuð nákvæmlega eins og þú skráðir hana. Manager heldur utan um uppsafnaðar samtölur svo að stöður birtist fljótt, og einni þeirra sást yfir nýju færsluna á fyrstu dagsetningunum.
 
 ## Hvað breyttist
 

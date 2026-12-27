@@ -1,7 +1,6 @@
 ---
 title: "Keçmiş tarixlə daxil edilən yazılar indi hər tarixdə görünür"
-description: "Əgər hesabda artıq olan hər şeydən daha əvvəlki tarixlə əməliyyat daxil etmisinizsə, aradakı tarixlər üzrə qalıqlar onu nəzərə almaya bilərdi. İndi qalıqlar hər tarixdə düzgündür."
-sourceHash: "705c55d47e04"
+description: "Əgər hesabda artıq olan hər şeydən daha əvvəlki tarixlə əməliyyat daxil etmisinizsə, aradakı tarixlər üzrə qalıqlar onu nəzərə almaya bilərdi. İndi həmin qalıqlar onu nəzərə alır."
 strings:
   "1 March": "1 mart"
   "10 January": "10 yanvar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Qalığı bu tarixə göstər"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Bu tarix əvvəllər hesabın ilk günü olan 1 martdan əvvəldir. Manager elə davranırdı ki, sanki bu qədər erkən heç nə baş verə bilməzdi, və yanvar icarəsini nəzərə almırdı."
   "Transaction": "Əməliyyat"
+sourceHash: "278fc2e343c7"
 ---
 Bu buraxılışda bir düzəliş var: Manager-in daxil etdiyiniz əməliyyatı nəzərə almayan qalıq göstərdiyi nadir bir hal üçün.
 
@@ -49,9 +49,9 @@ Yalnız həmin hesabda artıq olan ən erkən əməliyyatdan *əvvəlki* tarixl�
 
 Bu, yalnız bank hesabları ilə məhdudlaşmırdı. Eyni hal istənilən hesabda, həmçinin işçilərin, əsas vəsaitlərin və mal-materialların qalıqlarında baş verə bilərdi.
 
-## Məlumatlarınız həmişə təhlükəsiz idi
+## Məlumatlarınıza təsir olmayıb
 
-Heç nə itməyib və heç nə yanlış saxlanmayıb. Əməliyyat məhz daxil etdiyiniz kimi yadda saxlanıb. Qalıqların dərhal görünməsi üçün Manager cari yekunlar aparır və həmin yekunlardan biri erkən tarixlər üçün yeni yazını nəzərdən qaçırırdı.
+Heç nə itməyib və heç nə yanlış saxlanmayıb. Əməliyyat məhz daxil etdiyiniz kimi yadda saxlanıb. Qalıqların tez görünməsi üçün Manager cari yekunlar aparır və həmin yekunlardan biri erkən tarixlər üçün yeni yazını nəzərdən qaçırırdı.
 
 ## Nə dəyişdi
 

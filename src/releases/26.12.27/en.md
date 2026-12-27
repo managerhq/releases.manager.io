@@ -1,11 +1,11 @@
 ---
-title: Never lose track of goods that moved before the invoice
+title: Goods moved before the invoice get their own columns
 description: Two new columns show what you have delivered but not yet invoiced, and what you have received but not yet been invoiced for. Orders get one clear Status. And the translations in 62 languages got a tidy-up.
 areas: [Inventory, Sales orders, Purchase orders, Translations]
 ---
 In real life, goods often move before the paperwork does. You hand chairs to a customer today and invoice at the end of the month. A supplier drops off a pallet and their invoice follows a week later.
 
-Manager has always recorded this correctly. What it did not do well was *show* it. This release fixes that.
+Manager already recorded this correctly. What it did not do well was *show* it. This release fixes that.
 
 ## Two new columns for goods without an invoice
 
@@ -16,7 +16,7 @@ Manager has always recorded this correctly. What it did not do well was *show* i
 
 Turn them on with `Edit columns`. Click any figure to see which customers, suppliers and items are behind it, and click again to open the documents themselves.
 
-**Why this is better:** these are exactly the goods that get forgotten. Stock that left without an invoice is money you have not asked for. Stock that arrived without an invoice is a bill on its way. Now each has a number you can glance at, and a list you can work through.
+**Why this is better:** these are the goods that are easy to forget. Stock that left without an invoice is money you have not asked for. Stock that arrived without an invoice is a bill on its way. Now each has a number you can glance at, and a list you can work through.
 
 ## What you still owe is no longer hidden
 
@@ -64,7 +64,7 @@ See the difference for yourself:
 
 <div data-widget="order-status"></div>
 
-An order for goods is `Completed` as soon as each item on it is invoiced *or* delivered, whichever comes first. That can sound early, but it is deliberate. An order is a promise. Once you invoice or deliver, the promise has become something real, and Manager keeps following it for you under the customer: in `Qty to deliver` if you invoiced first, in `Qty to invoice` if you delivered first. Nothing falls through the gap.
+An order for goods is `Completed` as soon as each item on it is invoiced *or* delivered, whichever comes first. That can sound early, but it is deliberate. An order is a promise. Once you invoice or deliver, the promise has become something real, and Manager keeps following it for you under the customer: in `Qty to deliver` if you invoiced first, in `Qty to invoice` if you delivered first. Either way, it stays in view.
 
 ::: action
 If you saved an advanced query that looks for orders with the old `Delivered` status, open it and check it still shows what you expect.
@@ -78,4 +78,4 @@ Manager is translated by volunteers around the world. Over the years, small blem
 
 We went through all 62 languages and cleaned these up. No wording was changed. Where a label had ended up in the wrong language, it is shown in English until a translator fills it in. The new `Qty awaiting invoice` label is also in English for now.
 
-From now on, an automatic check stops blemishes like these from getting into a release again.
+An automatic check now looks for blemishes like these whenever a new version of Manager is put together.

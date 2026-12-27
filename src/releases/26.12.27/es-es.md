@@ -1,7 +1,6 @@
 ---
-title: "No pierda de vista la mercancía que se movió antes que la factura"
+title: "La mercancía que se movió antes que la factura tiene sus propias columnas"
 description: "Dos columnas nuevas muestran lo que usted ha entregado pero aún no ha facturado, y lo que ha recibido pero aún no le han facturado. Los pedidos tienen ahora un único Estado, claro. Y las traducciones a 62 idiomas han quedado más limpias."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sillas (un artículo de existencias)"
   "10 hours of consulting": "10 horas de consultoría"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Terminado"
   "Cancelled": "Cancelado"
   "Delivered": "Entregado"
+sourceHash: "0f3c444257a7"
 ---
 En la vida real, la mercancía suele moverse antes que el papeleo. Usted entrega unas sillas a un cliente hoy y factura a final de mes. Un proveedor deja un palé y su factura llega una semana después.
 
-Manager siempre ha registrado esto correctamente. Lo que no hacía bien era *mostrarlo*. Esta versión lo arregla.
+Manager ya registraba esto correctamente. Lo que no hacía bien era *mostrarlo*. Esta versión lo arregla.
 
 ## Dos columnas nuevas para la mercancía sin factura
 
@@ -71,7 +71,7 @@ Manager siempre ha registrado esto correctamente. Lo que no hacía bien era *mos
 
 Actívelas con `Edit columns`. Haga clic en cualquier cifra para ver qué clientes, proveedores y artículos hay detrás, y haga clic otra vez para abrir los propios documentos.
 
-**Por qué es mejor:** esta es justo la mercancía que se olvida. Las existencias que han salido sin factura son dinero que usted aún no ha reclamado. Las existencias que han llegado sin factura son una factura por pagar que viene de camino. Ahora cada una tiene una cifra que puede ver de un vistazo y una lista que puede ir resolviendo.
+**Por qué es mejor:** esta es la mercancía que es fácil olvidar. Las existencias que han salido sin factura son dinero que usted aún no ha reclamado. Las existencias que han llegado sin factura son una factura por pagar que viene de camino. Ahora cada una tiene una cifra que puede ver de un vistazo y una lista que puede ir resolviendo.
 
 ## Lo que usted todavía debe ya no queda oculto
 
@@ -119,7 +119,7 @@ Vea la diferencia usted mismo:
 
 <div data-widget="order-status"></div>
 
-Un pedido de mercancía pasa a `Completed` en cuanto cada artículo del pedido se factura *o* se entrega, lo que ocurra primero. Puede parecer pronto, pero es intencionado. Un pedido es una promesa. Una vez que usted factura o entrega, la promesa se ha convertido en algo real, y Manager la sigue por usted en el cliente: en `Qty to deliver` si ha facturado primero, en `Qty to invoice` si ha entregado primero. Nada se queda por el camino.
+Un pedido de mercancía pasa a `Completed` en cuanto cada artículo del pedido se factura *o* se entrega, lo que ocurra primero. Puede parecer pronto, pero es intencionado. Un pedido es una promesa. Una vez que usted factura o entrega, la promesa se ha convertido en algo real, y Manager la sigue por usted en el cliente: en `Qty to deliver` si ha facturado primero, en `Qty to invoice` si ha entregado primero. En ambos casos, sigue a la vista.
 
 ::: action
 Si ha guardado una consulta avanzada que busca pedidos con el estado anterior `Delivered`, ábrala y compruebe que sigue mostrando lo que usted espera.
@@ -133,4 +133,4 @@ Manager lo traducen voluntarios de todo el mundo. Con los años se habían ido a
 
 Hemos repasado los 62 idiomas y los hemos limpiado. No se ha cambiado ninguna redacción. Donde una etiqueta había acabado en el idioma equivocado, se muestra en inglés hasta que un traductor la complete. La nueva etiqueta `Qty awaiting invoice` también está en inglés por ahora.
 
-A partir de ahora, una comprobación automática impide que defectos como estos vuelvan a colarse en una versión.
+Ahora una comprobación automática busca defectos como estos cada vez que se prepara una nueva versión de Manager.

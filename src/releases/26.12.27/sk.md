@@ -1,7 +1,6 @@
 ---
-title: "Nikdy nestraťte prehľad o tovare, ktorý sa pohol skôr než faktúra"
+title: "Tovar, ktorý sa pohol skôr než faktúra, má vlastné stĺpce"
 description: "Dva nové stĺpce ukazujú, čo ste dodali, ale ešte nevyfakturovali, a čo ste prijali, ale ešte vám to nebolo vyfakturované. Objednávky dostávajú jeden jasný stav. A preklady v 62 jazykoch sme upratali."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoličiek (skladová položka)"
   "10 hours of consulting": "10 hodín poradenstva"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Dokončený"
   "Cancelled": "Zrušené"
   "Delivered": "Dodané"
+sourceHash: "0f3c444257a7"
 ---
 V skutočnom živote sa tovar často pohne skôr než papiere. Dnes odovzdáte zákazníkovi stoličky a faktúru vystavíte na konci mesiaca. Dodávateľ vyloží paletu a jeho faktúra príde o týždeň neskôr.
 
-Manager to vždy zaznamenával správne. Čo mu nešlo dobre, bolo to *ukázať*. Toto vydanie to napráva.
+Manager to už predtým zaznamenával správne. Čo mu nešlo dobre, bolo to *ukázať*. Toto vydanie to napráva.
 
 ## Dva nové stĺpce pre tovar bez faktúry
 
@@ -71,7 +71,7 @@ Manager to vždy zaznamenával správne. Čo mu nešlo dobre, bolo to *ukázať*
 
 Zapnete ich cez `Edit columns`. Kliknite na ktorékoľvek číslo a uvidíte, ktorí zákazníci, dodávatelia a položky za ním stoja. Ďalším kliknutím otvoríte samotné doklady.
 
-**Prečo je to lepšie:** presne na tento tovar sa zabúda. Zásoby, ktoré odišli bez faktúry, sú peniaze, o ktoré ste si ešte nepožiadali. Zásoby, ktoré prišli bez faktúry, sú účet, ktorý je už na ceste. Teraz má každé z toho svoje číslo, na ktoré stačí letmý pohľad, a zoznam, ktorý môžete postupne vybaviť.
+**Prečo je to lepšie:** na tento tovar sa ľahko zabudne. Zásoby, ktoré odišli bez faktúry, sú peniaze, o ktoré ste si ešte nepožiadali. Zásoby, ktoré prišli bez faktúry, sú účet, ktorý je už na ceste. Teraz má každé z toho svoje číslo, na ktoré stačí letmý pohľad, a zoznam, ktorý môžete postupne vybaviť.
 
 ## To, čo ešte dlhujete, už nie je skryté
 
@@ -119,7 +119,7 @@ Pozrite si rozdiel na vlastné oči:
 
 <div data-widget="order-status"></div>
 
-Objednávka tovaru dostane stav `Completed`, len čo je každá položka na nej vyfakturovaná *alebo* dodaná, podľa toho, čo nastane skôr. Môže sa to zdať predčasné, ale je to zámer. Objednávka je sľub. Len čo fakturujete alebo dodáte, zo sľubu sa stalo niečo skutočné a Manager to ďalej sleduje za vás pri zákazníkovi: v stĺpci `Qty to deliver`, ak ste najprv fakturovali, a v stĺpci `Qty to invoice`, ak ste najprv dodali. Nič sa nestratí.
+Objednávka tovaru dostane stav `Completed`, len čo je každá položka na nej vyfakturovaná *alebo* dodaná, podľa toho, čo nastane skôr. Môže sa to zdať predčasné, ale je to zámer. Objednávka je sľub. Len čo fakturujete alebo dodáte, zo sľubu sa stalo niečo skutočné a Manager to ďalej sleduje za vás pri zákazníkovi: v stĺpci `Qty to deliver`, ak ste najprv fakturovali, a v stĺpci `Qty to invoice`, ak ste najprv dodali. V oboch prípadoch zostáva na očiach.
 
 ::: action
 Ak máte uložený rozšírený dopyt, ktorý hľadá objednávky so starým stavom `Delivered`, otvorte ho a skontrolujte, či stále ukazuje to, čo očakávate.
@@ -133,4 +133,4 @@ Manager prekladajú dobrovoľníci z celého sveta. Za tie roky sa nazbierali dr
 
 Prešli sme všetkých 62 jazykov a tieto chybičky sme odstránili. Žiadna formulácia sa nezmenila. Tam, kde sa popis ocitol v nesprávnom jazyku, zobrazuje sa po anglicky, kým ho prekladateľ nedoplní. Nový popis `Qty awaiting invoice` je zatiaľ tiež po anglicky.
 
-Odteraz automatická kontrola bráni tomu, aby sa takéto chybičky znova dostali do vydania.
+Automatická kontrola teraz hľadá takéto chybičky vždy, keď sa zostavuje nová verzia Managera.

@@ -1,12 +1,12 @@
 ---
-title: "Oggolaanshaha isticmaalayaashu hadda dalool ma leh"
-description: "Casriyayn ammaan oo loogu talagalay ganacsiyada leh in ka badan hal isticmaale. Xadadka aad isticmaale kasta u dejiso hadda laba jeer ayaa la hubiyaa mar kasta, si kasta oo codsigu Manager u soo gaaro."
-sourceHash: "93a2a8faa6e4"
+title: "Oggolaanshaha isticmaalayaasha hadda meelo ka badan ayaa lagu dhaqangeliyaa"
+description: "Casriyayn ammaan oo loogu talagalay ganacsiyada leh in ka badan hal isticmaale. Dhawr meelood, Manager wuxuu isku hallaynayey inuusan isticmaalaha u soo bandhigin waxa aan loo oggolayn inuu sameeyo. Hadda wuxuu mar kale hubiyaa xadadka aad dejisay marka codsigu yimaado."
 labels:
   "Delete": "Baabi'i"
   "Users": "Isticmaalayaasha"
+sourceHash: "097f54acedef"
 ---
-Haddii aad Manager la wadaagto shaqaale ama xisaabiye, adiga ayaa go'aaminaya waxa qof kastaa arki karo iyo waxa uu samayn karo. Nuqulkani wuxuu hubinayaa in xadadkaasi ay xaalad kasta ku taagan yihiin, ma aha oo kaliya shaashadaha dadku caadi ahaan isticmaalaan.
+Haddii aad Manager la wadaagto shaqaale ama xisaabiye, adiga ayaa go'aaminaya waxa qof kastaa arki karo iyo waxa uu samayn karo. Nuqulkani wuxuu xirayaa dhawr dalool oo xadadkaasi ay ku taagnaayeen shaashadaha dadku caadi ahaan isticmaalaan, laakiin aanay ku taagnayn codsi si toos ah Manager loogu diray.
 
 Waxba si kale uma muuqdaan ka dib markaad casriyeyso, cidna ma weynayso helitaankii la siiyey.
 
@@ -20,14 +20,14 @@ Marka isticmaale aan loo oggolayn inuu wax sameeyo, Manager ma soo bandhigo: tab
 
 Laakiin qof go'aansaday oo xirfad farsamo leh kuma khasbana inuu badhamada isticmaalo. Wuxuu Manager u diri karay codsi aan weligii loo soo bandhigin. Dhawr meelood, Manager wuxuu isku hallaynayey badhanka maqan, mana weydiin jirin mar kale in isticmaalaha loo oggol yahay.
 
-Hadda mar kasta wuu weydiiyaa. U fakar sidii tigidhka oo laga hubiyo albaabka laga galo iyo weliba meesha laga iibsado.
+Meelahaas, hadda wuu weydiiyaa. U fakar sidii tigidhka oo laga hubiyo albaabka laga galo iyo weliba meesha laga iibsado.
 
-## Waxa hadda mar kasta la hubiyo
+## Waxa hadda la hubiyo
 
 - **Tirtiridda.** Kaliya isticmaalayaasha aad u oggolaatay inay wax tirtiraan ayaa wax tirtiri kara. Tani waxay khusaysaa diiwaan keli ah, tirtiridda dhawr hal mar, iyo saaridda lifaaqyada.
 - **Abuuridda.** Isticmaale sixi kara diiwaannada jira, laakiin aan abuuri karin kuwo cusub, kama abuuri karo diiwaan albaab dambe.
 - **Qof walba xadkiisa.** Oggolaanshaha hal nooc oo diiwaan ah looma isticmaali karo in lagu beddelo nooc kale. Isticmaale sixi kara qaansheegyada iibka oo kaliya kama gaari karo macaamiisha, dejimaha ama wax kale shaashadda qaansheegta.
-- **Daawashada.** Shaashadaha aan isticmaaluhu daawan karin waa la diidaa qaab kasta, oo ay ku jiraan qaybaha bogga ee Manager si gooni ah u soo raro.
+- **Daawashada.** Shaashad aan isticmaaluhu daawan karin hadda sidoo kale waa la diidaa marka qayb ka mid ah oo kaliya la codsado, sida qaybaha bogga ee Manager si gooni ah u soo raro.
 - **Ganacsiga saxda ah.** Isticmaaluhu wuxuu ka shaqayn karaa oo kaliya ganacsiyada aad u xilsaartay.
 
 Isla xeerarkaas ayaa khuseeya tokennada helitaanka ee barnaamijyada kale isticmaalaan.

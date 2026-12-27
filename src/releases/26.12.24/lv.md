@@ -1,12 +1,12 @@
 ---
-title: "Lietotāju atļaujas tagad ir pilnīgi drošas"
-description: "Drošības atjauninājums uzņēmumiem, kuros ir vairāk nekā viens lietotājs. Katram lietotājam noteiktie ierobežojumi tagad tiek pārbaudīti divreiz, katru reizi, lai kādā ceļā pieprasījums nonāktu līdz Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Lietotāju atļaujas tagad tiek ievērotas vairāk vietās"
+description: "Drošības atjauninājums uzņēmumiem, kuros ir vairāk nekā viens lietotājs. Vairākās vietās Manager paļāvās uz to, ka nepiedāvā lietotājam to, ko viņš nedrīkst darīt. Tagad tas jūsu noteiktos ierobežojumus pārbauda vēlreiz, kad pieprasījums pienāk."
 labels:
   "Delete": "Dzēst"
   "Users": "Lietotāji"
+sourceHash: "097f54acedef"
 ---
-Ja Manager lietojat kopā ar darbiniekiem vai grāmatvedi, jūs izlemjat, ko katrs drīkst redzēt un darīt. Šis laidiens gādā, lai šie ierobežojumi būtu spēkā ikvienā situācijā, nevis tikai ekrānos, kurus cilvēki parasti lieto.
+Ja Manager lietojat kopā ar darbiniekiem vai grāmatvedi, jūs izlemjat, ko katrs drīkst redzēt un darīt. Šis laidiens aizver vairākus robus, kur šie ierobežojumi bija spēkā ekrānos, kurus cilvēki parasti lieto, bet ne pret pieprasījumu, kas nosūtīts tieši uz Manager.
 
 Pēc atjaunināšanas nekas neizskatās citādi, un neviens nezaudē piekļuvi, kas viņam bija piešķirta.
 
@@ -20,14 +20,14 @@ Ja lietotājs kaut ko nedrīkst darīt, Manager to nepiedāvā: cilnes nav vai n
 
 Taču apņēmīgam cilvēkam ar zināmām tehniskām prasmēm pogas nav obligāti jāizmanto. Viņš varēja nosūtīt Manager pieprasījumu, kuru tas viņam nekad nebija piedāvājis. Vairākās vietās Manager paļāvās uz to, ka pogas nav, un nepārjautāja, vai lietotājam tas ir atļauts.
 
-Tagad tas pārjautā vienmēr. Iztēlojieties, ka biļeti pārbauda ne tikai kasē, bet arī pie ieejas.
+Šajās vietās tas tagad pārjautā. Iztēlojieties, ka biļeti pārbauda ne tikai kasē, bet arī pie ieejas.
 
-## Kas tagad tiek pārbaudīts katru reizi
+## Kas tagad tiek pārbaudīts
 
 - **Dzēšana.** Dzēst var tikai lietotāji, kuriem to esat atļāvis. Tas attiecas uz atsevišķiem ierakstiem, vairāku ierakstu dzēšanu vienlaikus un pielikumu noņemšanu.
 - **Izveide.** Lietotājs, kurš drīkst rediģēt esošos ierakstus, bet ne veidot jaunus, nevar izveidot ierakstu pa sētas durvīm.
 - **Katrs savā lauciņā.** Atļauju vienam ierakstu veidam nevar izmantot, lai mainītu citu veidu. Lietotājs, kurš drīkst rediģēt tikai pārdošanas rēķinus, caur rēķina ekrānu nevar piekļūt klientiem, iestatījumiem vai kam citam.
-- **Skatīšana.** Ekrāni, kurus lietotājs nedrīkst skatīt, tiek atteikti jebkurā veidā, arī tās lapas daļas, kuras Manager ielādē atsevišķi.
+- **Skatīšana.** Ekrāns, kuru lietotājs nedrīkst skatīt, tagad tiek atteikts arī tad, ja tiek pieprasīta tikai tā daļa, piemēram, lapas daļas, kuras Manager ielādē atsevišķi.
 - **Pareizais uzņēmums.** Lietotājs var strādāt tikai tajos uzņēmumos, kurus esat viņam piešķīris.
 
 Tie paši noteikumi attiecas uz piekļuves marķieriem, kurus izmanto citas programmas.

@@ -1,7 +1,6 @@
 ---
 title: "A visszadátumozott tételek mostantól minden dátumnál megjelennek"
-description: "Ha olyan tranzakciót rögzített, amelynek dátuma korábbi volt, mint bármi, ami a számlán már szerepelt, a közbeeső dátumok egyenlegeiből kimaradhatott. Az egyenlegek mostantól minden dátumnál helyesek."
-sourceHash: "705c55d47e04"
+description: "Ha olyan tranzakciót rögzített, amelynek dátuma korábbi volt, mint bármi, ami a számlán már szerepelt, a közbeeső dátumok egyenlegeiből kimaradhatott. Ezek az egyenlegek mostantól tartalmazzák."
 strings:
   "1 March": "március 1."
   "10 January": "január 10."
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Egyenleg megjelenítése ezen a napon:"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ez a dátum március 1. előtti, az pedig korábban a számla első napja volt. A Manager úgy viselkedett, mintha ilyen korán semmi sem történhetett volna, és kihagyta a januári bérleti díjat."
   "Transaction": "Tranzakció"
+sourceHash: "278fc2e343c7"
 ---
 Ebben a kiadásban egyetlen javítás van, egy ritka helyzetre, amelyben a Manager olyan egyenleget mutatott, amelyből hiányzott egy Ön által rögzített tranzakció.
 
@@ -49,9 +49,9 @@ Csak akkor, ha olyasmit rögzített, aminek a dátuma *korábbi* volt, mint az a
 
 Nem csak a bankszámlákat érintette. Ugyanez bármelyik számlával megtörténhetett, és az alkalmazottak, a befektetett eszközök és a készletcikkek egyenlegeivel is.
 
-## Az adatai mindvégig biztonságban voltak
+## Az adatait ez nem érintette
 
-Semmi sem veszett el, és semmi sem lett hibásan tárolva. A tranzakciót a Manager pontosan úgy mentette el, ahogyan Ön rögzítette. A Manager göngyölített összegeket vezet, hogy az egyenlegek azonnal megjelenjenek, és ezek egyike a korai dátumoknál nem vette észre az új tételt.
+Semmi sem veszett el, és semmi sem lett hibásan tárolva. A tranzakciót a Manager pontosan úgy mentette el, ahogyan Ön rögzítette. A Manager göngyölített összegeket vezet, hogy az egyenlegek gyorsan megjelenjenek, és ezek egyike a korai dátumoknál nem vette észre az új tételt.
 
 ## Mi változott
 

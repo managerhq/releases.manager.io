@@ -1,12 +1,12 @@
 ---
-title: "Naudotojų teisės dabar be spragų"
-description: "Saugumo atnaujinimas įmonėms, turinčioms daugiau nei vieną naudotoją. Kiekvienam naudotojui jūsų nustatyti apribojimai dabar kaskart patikrinami dar kartą, kad ir kokiu keliu užklausa pasiektų Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Naudotojų teisių dabar paisoma daugiau vietų"
+description: "Saugumo atnaujinimas įmonėms, turinčioms daugiau nei vieną naudotoją. Keliose vietose Manager pasikliaudavo tuo, kad nesiūlo naudotojui to, ko jam daryti neleidžiama. Dabar, gavusi užklausą, ji dar kartą patikrina jūsų nustatytus apribojimus."
 labels:
   "Delete": "Panaikinti"
   "Users": "Naudotojai"
+sourceHash: "097f54acedef"
 ---
-Jei Manager dalijatės su darbuotojais ar buhalteriu, jūs sprendžiate, ką kiekvienas žmogus gali matyti ir daryti. Ši versija užtikrina, kad tie apribojimai galiotų visose situacijose, o ne tik ekranuose, kuriais žmonės naudojasi įprastai.
+Jei Manager dalijatės su darbuotojais ar buhalteriu, jūs sprendžiate, ką kiekvienas žmogus gali matyti ir daryti. Ši versija užtaiso kelias spragas, kai tie apribojimai galiojo ekranuose, kuriais žmonės naudojasi įprastai, bet ne tada, kai užklausa siunčiama tiesiai į Manager.
 
 Atnaujinus niekas neatrodo kitaip, ir niekas nepraranda jam suteiktos prieigos.
 
@@ -20,14 +20,14 @@ Kai naudotojui kažko daryti neleidžiama, Manager to ir nesiūlo: nėra skirtuk
 
 Tačiau ryžtingai nusiteikusiam žmogui, turinčiam šiek tiek techninių įgūdžių, mygtukų naudoti nebūtina. Jis galėjo nusiųsti Manager užklausą, kurios programa jam niekada nesiūlė. Keliose vietose Manager pasikliaudavo tuo, kad mygtuko nėra, ir dar kartą nepasitikrindavo, ar naudotojui tai leidžiama.
 
-Dabar ji tikrina visada. Įsivaizduokite, kad bilietas tikrinamas ne tik kasoje, bet ir prie durų.
+Tose vietose ji dabar pasitikrina. Įsivaizduokite, kad bilietas tikrinamas ne tik kasoje, bet ir prie durų.
 
-## Kas dabar tikrinama kiekvieną kartą
+## Kas dabar tikrinama
 
 - **Naikinimas.** Naikinti gali tik tie naudotojai, kuriems leidote naikinti. Tai apima pavienius įrašus, kelių įrašų naikinimą vienu metu ir priedų šalinimą.
 - **Kūrimas.** Naudotojas, kuris gali redaguoti esamus įrašus, bet negali kurti naujų, nesukurs įrašo ir aplinkiniu keliu.
 - **Kiekvienas savo ribose.** Vienos rūšies įrašų teisė negali būti panaudota kitos rūšies įrašams keisti. Naudotojas, kuris gali redaguoti tik pardavimų sąskaitas, per sąskaitos ekraną nepasieks nei klientų, nei nustatymų, nei nieko kito.
-- **Peržiūra.** Ekranai, kurių naudotojas negali matyti, neparodomi jokiu pavidalu, įskaitant puslapio dalis, kurias Manager įkelia atskirai.
+- **Peržiūra.** Ekranas, kurio naudotojas negali matyti, dabar neparodomas ir tada, kai prašoma tik jo dalies, pavyzdžiui, puslapio dalių, kurias Manager įkelia atskirai.
 - **Tinkama įmonė.** Naudotojas gali dirbti tik tose įmonėse, kurias jam priskyrėte.
 
 Tos pačios taisyklės galioja ir prieigos raktams, kuriuos naudoja kitos programos.

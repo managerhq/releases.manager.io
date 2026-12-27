@@ -1,7 +1,6 @@
 ---
-title: "Verlies nooit meer goederen uit het oog die eerder bewogen dan de factuur"
+title: "Goederen die eerder bewogen dan de factuur krijgen hun eigen kolommen"
 description: "Twee nieuwe kolommen laten zien wat je hebt geleverd maar nog niet gefactureerd, en wat je hebt ontvangen maar waarvoor je nog geen factuur hebt gekregen. Orders krijgen één duidelijke Status. En de vertalingen in 62 talen zijn opgeruimd."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoelen (een voorraadartikel)"
   "10 hours of consulting": "10 uur advieswerk"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Gereed"
   "Cancelled": "Geannuleerd"
   "Delivered": "Geleverd"
+sourceHash: "0f3c444257a7"
 ---
 In de praktijk gaan goederen vaak eerder de deur uit dan het papierwerk. Je geeft vandaag stoelen mee aan een klant en factureert aan het eind van de maand. Een leverancier zet een pallet neer en de factuur volgt een week later.
 
-Manager heeft dit altijd correct vastgelegd. Wat het niet goed deed, was het *laten zien*. Deze versie lost dat op.
+Manager legde dit al correct vast. Wat het niet goed deed, was het *laten zien*. Deze versie lost dat op.
 
 ## Twee nieuwe kolommen voor goederen zonder factuur
 
@@ -70,7 +70,7 @@ Manager heeft dit altijd correct vastgelegd. Wat het niet goed deed, was het *la
 
 Zet ze aan met `Edit columns`. Klik op een getal om te zien welke klanten, leveranciers en artikelen erachter zitten, en klik nog een keer om de documenten zelf te openen.
 
-**Waarom dit beter is:** dit zijn precies de goederen die worden vergeten. Voorraad die zonder factuur is vertrokken, is geld waar je nog niet om hebt gevraagd. Voorraad die zonder factuur is binnengekomen, is een rekening die onderweg is. Nu heeft elk van beide een getal dat je in één oogopslag ziet, en een lijst die je kunt afwerken.
+**Waarom dit beter is:** dit zijn de goederen die je makkelijk vergeet. Voorraad die zonder factuur is vertrokken, is geld waar je nog niet om hebt gevraagd. Voorraad die zonder factuur is binnengekomen, is een rekening die onderweg is. Nu heeft elk van beide een getal dat je in één oogopslag ziet, en een lijst die je kunt afwerken.
 
 ## Wat je nog moet leveren, is niet langer verborgen
 
@@ -118,7 +118,7 @@ Bekijk het verschil zelf:
 
 <div data-widget="order-status"></div>
 
-Een order voor goederen krijgt de status `Completed` zodra elk artikel erop is gefactureerd *of* geleverd, wat het eerst gebeurt. Dat kan vroeg klinken, maar het is bewust zo. Een order is een belofte. Zodra je factureert of levert, is de belofte iets echts geworden, en Manager blijft het voor je volgen bij de klant: in `Qty to deliver` als je eerst hebt gefactureerd, in `Qty to invoice` als je eerst hebt geleverd. Er valt niets tussen wal en schip.
+Een order voor goederen krijgt de status `Completed` zodra elk artikel erop is gefactureerd *of* geleverd, wat het eerst gebeurt. Dat kan vroeg klinken, maar het is bewust zo. Een order is een belofte. Zodra je factureert of levert, is de belofte iets echts geworden, en Manager blijft het voor je volgen bij de klant: in `Qty to deliver` als je eerst hebt gefactureerd, in `Qty to invoice` als je eerst hebt geleverd. Hoe dan ook blijft die in beeld.
 
 ::: action
 Heb je een geavanceerde zoekopdracht opgeslagen die zoekt naar orders met de oude status `Delivered`, open die dan en controleer of die nog steeds toont wat je verwacht.
@@ -132,4 +132,4 @@ Manager wordt vertaald door vrijwilligers over de hele wereld. In de loop van de
 
 We zijn alle 62 talen doorgelopen en hebben dit opgeruimd. Er is geen enkele formulering gewijzigd. Waar een label in de verkeerde taal was terechtgekomen, wordt het in het Engels getoond totdat een vertaler het invult. Het nieuwe label `Qty awaiting invoice` staat voorlopig ook in het Engels.
 
-Vanaf nu voorkomt een automatische controle dat zulke schoonheidsfoutjes opnieuw in een versie terechtkomen.
+Een automatische controle zoekt nu naar zulke schoonheidsfoutjes telkens wanneer een nieuwe versie van Manager wordt samengesteld.

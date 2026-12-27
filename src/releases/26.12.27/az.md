@@ -1,7 +1,6 @@
 ---
-title: "Hesab-fakturadan əvvəl hərəkət edən malları bir daha gözdən qaçırmayın"
+title: "Hesab-fakturadan əvvəl hərəkət edən mallar öz sütunlarını alır"
 description: "İki yeni sütun çatdırdığınız, lakin hələ hesab-faktura yazmadığınız malları və qəbul etdiyiniz, lakin hələ hesab-fakturasını almadığınız malları göstərir. Sifarişlərin bir aydın vəziyyəti olur. 62 dildəki tərcümələr də səliqəyə salındı."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stul (mal-material)"
   "10 hours of consulting": "10 saat məsləhət xidməti"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Tamamlandı"
   "Cancelled": "Ləğv olundu"
   "Delivered": "Çatdırılmış"
+sourceHash: "0f3c444257a7"
 ---
 Real həyatda mallar çox vaxt sənədlərdən əvvəl hərəkət edir. Bu gün alıcıya stullar verirsiniz, hesab-fakturanı isə ayın sonunda yazırsınız. Təchizatçı bir palet mal gətirir, onun hesab-fakturası isə bir həftə sonra gəlir.
 
-Manager bunu həmişə düzgün qeydə alıb. Yaxşı bacarmadığı şey bunu *göstərmək* idi. Bu buraxılış bunu düzəldir.
+Manager bunu artıq düzgün qeydə alırdı. Yaxşı bacarmadığı şey bunu *göstərmək* idi. Bu buraxılış bunu düzəldir.
 
 ## Hesab-fakturasız mallar üçün iki yeni sütun
 
@@ -71,7 +71,7 @@ Manager bunu həmişə düzgün qeydə alıb. Yaxşı bacarmadığı şey bunu *
 
 Onları `Edit columns` vasitəsilə yandırın. Hər hansı rəqəmin arxasında hansı alıcıların, təchizatçıların və mal-materialların durduğunu görmək üçün onu klikləyin, sənədlərin özünü açmaq üçün isə yenidən klikləyin.
 
-**Bu nə üçün daha yaxşıdır:** unudulan mallar məhz bunlardır. Hesab-fakturasız çıxmış mal hələ tələb etmədiyiniz puldur. Hesab-fakturasız gəlmiş mal isə yolda olan borcdur. İndi hər birinin bir baxışda görə biləcəyiniz rəqəmi və bir-bir üzərində işləyə biləcəyiniz siyahısı var.
+**Bu nə üçün daha yaxşıdır:** bunlar asanlıqla unudulan mallardır. Hesab-fakturasız çıxmış mal hələ tələb etmədiyiniz puldur. Hesab-fakturasız gəlmiş mal isə yolda olan borcdur. İndi hər birinin bir baxışda görə biləcəyiniz rəqəmi və bir-bir üzərində işləyə biləcəyiniz siyahısı var.
 
 ## Hələ borclu olduğunuz artıq gizlənmir
 
@@ -119,7 +119,7 @@ Fərqi özünüz görün:
 
 <div data-widget="order-status"></div>
 
-Mal sifarişi ondakı hər bir mal-materiala hesab-faktura yazılan *və ya* o çatdırılan kimi, hansı birinci olursa, `Completed` olur. Bu, tez görünə bilər, amma belə düşünülüb. Sifariş vəddir. Hesab-faktura yazan və ya çatdıran kimi vəd real bir şeyə çevrilir və Manager onu sizin üçün alıcı üzrə izləməyə davam edir: əvvəl hesab-faktura yazmısınızsa `Qty to deliver` sütununda, əvvəl çatdırmısınızsa `Qty to invoice` sütununda. Heç nə diqqətdən kənarda qalmır.
+Mal sifarişi ondakı hər bir mal-materiala hesab-faktura yazılan *və ya* o çatdırılan kimi, hansı birinci olursa, `Completed` olur. Bu, tez görünə bilər, amma belə düşünülüb. Sifariş vəddir. Hesab-faktura yazan və ya çatdıran kimi vəd real bir şeyə çevrilir və Manager onu sizin üçün alıcı üzrə izləməyə davam edir: əvvəl hesab-faktura yazmısınızsa `Qty to deliver` sütununda, əvvəl çatdırmısınızsa `Qty to invoice` sütununda. Hər iki halda o, göz qabağında qalır.
 
 ::: action
 Köhnə `Delivered` vəziyyətli sifarişləri axtaran “Əlavə Gösrərici” sorğusu saxlamısınızsa, onu açın və hələ də gözlədiyinizi göstərdiyini yoxlayın.
@@ -133,4 +133,4 @@ Manager-i dünyanın hər yerindən olan könüllülər tərcümə edir. İllər
 
 Biz 62 dilin hamısını nəzərdən keçirdik və bunları təmizlədik. Heç bir ifadə dəyişdirilməyib. Yazı səhv dilə düşmüşdüsə, tərcüməçi onu doldurana qədər ingiliscə göstərilir. Yeni `Qty awaiting invoice` yazısı da hələlik ingiliscədir.
 
-Bundan sonra avtomatik yoxlama belə qüsurların yenidən buraxılışa düşməsinin qarşısını alır.
+İndi avtomatik yoxlama Manager-in yeni versiyası hazırlananda belə qüsurları axtarır.

@@ -1,7 +1,6 @@
 ---
-title: "Pa janm pèdi tras machandiz ki deplase anvan fakti a"
+title: "Machandiz ki deplase anvan fakti a jwenn pwòp kolòn pa yo"
 description: "De nouvo kolòn montre sa ou livre men ou poko faktire, ak sa ou resevwa men yo poko faktire ou. Kòmand yo jwenn yon sèl Eta ki klè. Epi tradiksyon nan 62 lang yo jwenn yon ti netwayaj."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chèz (yon itèm envantè)"
   "10 hours of consulting": "10 èdtan konsiltasyon"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Konplè"
   "Cancelled": "Anile"
   "Delivered": "Livré"
+sourceHash: "0f3c444257a7"
 ---
 Nan lavi reyèl, machandiz souvan deplase anvan papye yo. Ou remèt yon kliyan chèz jodi a epi ou faktire nan fen mwa a. Yon founisè depoze yon palèt epi fakti li a vini yon semèn apre.
 
-Manager te toujou anrejistre sa kòrèkteman. Sa li pa t fè byen, se *montre* l. Vèsyon sa a korije sa.
+Manager te deja anrejistre sa kòrèkteman. Sa li pa t fè byen, se *montre* l. Vèsyon sa a korije sa.
 
 ## De nouvo kolòn pou machandiz san fakti
 
@@ -71,7 +71,7 @@ Manager te toujou anrejistre sa kòrèkteman. Sa li pa t fè byen, se *montre* l
 
 Aktive yo ak `Edit columns`. Klike sou nenpòt chif pou wè ki kliyan, ki founisè ak ki itèm ki dèyè l, epi klike ankò pou louvri dokiman yo menm.
 
-**Poukisa sa pi bon:** se egzakteman machandiz sa yo moun konn bliye. Estòk ki soti san fakti, se lajan ou poko mande. Estòk ki rive san fakti, se yon bòdwo ki sou wout. Kounye a chak gen yon chif ou ka wè nan yon koudèy, ak yon lis ou ka travay sou li youn apre lòt.
+**Poukisa sa pi bon:** se machandiz sa yo ki fasil pou bliye. Estòk ki soti san fakti, se lajan ou poko mande. Estòk ki rive san fakti, se yon bòdwo ki sou wout. Kounye a chak gen yon chif ou ka wè nan yon koudèy, ak yon lis ou ka travay sou li youn apre lòt.
 
 ## Sa ou dwe toujou a pa kache ankò
 
@@ -119,7 +119,7 @@ Gade diferans lan ou menm:
 
 <div data-widget="order-status"></div>
 
-Yon kòmand pou machandiz vin `Completed` depi chak atik sou li faktire *oswa* livre, sa ki rive an premye a. Sa ka sanble bonè, men se fèt espre. Yon kòmand se yon pwomès. Depi ou faktire oswa ou livre, pwomès la tounen yon bagay reyèl, epi Manager kontinye swiv li pou ou anba kliyan an: nan `Qty to deliver` si ou te faktire an premye, nan `Qty to invoice` si ou te livre an premye. Anyen pa pèdi nan wout.
+Yon kòmand pou machandiz vin `Completed` depi chak atik sou li faktire *oswa* livre, sa ki rive an premye a. Sa ka sanble bonè, men se fèt espre. Yon kòmand se yon pwomès. Depi ou faktire oswa ou livre, pwomès la tounen yon bagay reyèl, epi Manager kontinye swiv li pou ou anba kliyan an: nan `Qty to deliver` si ou te faktire an premye, nan `Qty to invoice` si ou te livre an premye. Nan toulède ka yo, li rete devan je ou.
 
 ::: action
 Si ou te sove yon rechèch avanse ki chèche kòmand ak ansyen eta `Delivered` la, louvri l epi verifye li toujou montre sa ou atann.
@@ -133,4 +133,4 @@ Se volontè toupatou nan lemonn ki tradui Manager. Pandan ane yo, ti defo te aki
 
 Nou pase nan tout 62 lang yo epi nou netwaye bagay sa yo. Okenn fòmilasyon pa chanje. Kote yon etikèt te tonbe nan move lang, li parèt ann anglè jiskaske yon tradiktè ranpli l. Nouvo etikèt `Qty awaiting invoice` la ann anglè tou pou kounye a.
 
-Apati kounye a, yon verifikasyon otomatik anpeche defo konsa antre nan yon vèsyon ankò.
+Kounye a, yon verifikasyon otomatik chèche defo konsa chak fwa y ap prepare yon nouvo vèsyon Manager.

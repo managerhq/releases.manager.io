@@ -1,7 +1,6 @@
 ---
 title: "Le registrazioni retrodatate ora compaiono a ogni data"
-description: "Se inserivi una transazione con una data precedente a tutto ciò che era già presente in un conto, i saldi alle date intermedie potevano non includerla. Ora sono corretti a ogni data."
-sourceHash: "705c55d47e04"
+description: "Se inserivi una transazione con una data precedente a tutto ciò che era già presente in un conto, i saldi alle date intermedie potevano non includerla. Ora quei saldi la includono."
 strings:
   "1 March": "1º marzo"
   "10 January": "10 gennaio"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Mostra il saldo al"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Questa data è precedente al 1º marzo, che prima era il primo giorno del conto. Manager si comportava come se così presto non potesse essere successo nulla e lasciava fuori l'affitto di gennaio."
   "Transaction": "Transazione"
+sourceHash: "278fc2e343c7"
 ---
 Una sola correzione in questa versione, per una situazione rara in cui Manager mostrava un saldo a cui mancava una transazione che avevi inserito.
 
@@ -49,9 +49,9 @@ Solo chi inseriva qualcosa con una data *precedente* alla transazione più vecch
 
 Non riguardava solo i conti bancari. Lo stesso poteva succedere con qualsiasi conto, e con i saldi di dipendenti, immobilizzazioni e articoli di inventario.
 
-## I tuoi dati sono sempre stati al sicuro
+## I tuoi dati non ne hanno risentito
 
-Nulla è andato perso né è stato salvato in modo errato. La transazione veniva salvata esattamente come l'avevi inserita. Manager tiene dei totali progressivi perché i saldi compaiano all'istante, e a uno di quei totali sfuggiva la nuova registrazione per le date più vecchie.
+Nulla è andato perso né è stato salvato in modo errato. La transazione veniva salvata esattamente come l'avevi inserita. Manager tiene dei totali progressivi perché i saldi compaiano rapidamente, e a uno di quei totali sfuggiva la nuova registrazione per le date più vecchie.
 
 ## Che cosa è cambiato
 

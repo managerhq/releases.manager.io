@@ -1,7 +1,6 @@
 ---
-title: "Log masuk yang lebih selamat, dan Manager yang kekal pantas walaupun sibuk"
-description: "Log keluar dan menukar kata laluan kini berkuat kuasa pada setiap peranti yang anda log masuk. Dan apabila program lain membanjiri Manager dengan permintaan, orang yang sedang menggunakannya tidak perlu menunggu lagi."
-sourceHash: "61c35f61ac2b"
+title: "Log masuk yang lebih selamat, dan program yang sibuk kurang memperlahankan Manager"
+description: "Log keluar dan menukar kata laluan kini berkuat kuasa pada setiap peranti yang anda log masuk. Dan apabila program lain membanjiri Manager dengan permintaan, permintaan itu kini menunggu giliran, jadi orang yang menggunakan Manager kurang tergendala."
 strings:
   "A copy of the laptop's login": "Salinan log masuk komputer riba"
   "Before": "Dahulu"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Anda log masuk pada tiga peranti"
 labels:
   "Logout": "Log keluar"
+sourceHash: "3e71089c334a"
 ---
-Tiga penambahbaikan untuk perniagaan yang menggunakan Manager dalam talian, iaitu edisi awan dan edisi pelayan. Dua daripadanya menjadikan log masuk anda lebih selamat. Satu lagi memastikan Manager kekal pantas untuk orang ramai ketika program lain sedang sibuk dengannya.
+Tiga penambahbaikan untuk perniagaan yang menggunakan Manager dalam talian, iaitu edisi awan dan edisi pelayan. Dua daripadanya menjadikan log masuk anda lebih selamat. Satu lagi bermakna orang kurang tergendala ketika program lain sedang sibuk dengan Manager.
 
-## Menukar kata laluan melindungi setiap peranti
+## Menukar kata laluan melog keluar peranti anda yang lain
 
 Sebab biasa orang menukar kata laluan ialah bimbang ada orang lain yang mengetahuinya. Sehingga kini, menukar kata laluan tidak memberi apa-apa kesan kepada sesiapa yang sudah pun log masuk. Mereka terus kekal di dalam.
 
@@ -56,14 +56,14 @@ Tiada apa-apa yang perlu disediakan. Cuma jangkakan anda perlu log masuk semula 
 
 Dahulu, pelayar melupakan bahawa anda telah log masuk, tetapi Manager masih akan menerima log masuk yang sama itu sekiranya seseorang berjaya menyalinnya. Perkara itu memerlukan usaha dan niat jahat, tetapi pada komputer yang dikongsi atau dipinjam, itulah perkara yang anda mahu elakkan sama sekali. Kini ia tidak mungkin berlaku lagi: sebaik sahaja anda log keluar, log masuk itu tamat di semua tempat.
 
-## Manager kekal pantas apabila program lain sibuk
+## Program yang sibuk kurang memperlahankan Manager
 
 Banyak perniagaan menyambungkan perisian lain kepada Manager: kedai dalam talian yang mencipta invois, atau skrip yang mengimport transaksi bank pada waktu malam. Program sebegini boleh menghantar permintaan jauh lebih laju daripada seseorang mengklik.
 
-Dua perkara telah berubah supaya orang yang bekerja dalam Manager tidak merasainya:
+Dua perkara telah berubah supaya orang yang bekerja dalam Manager kurang merasainya:
 
-- **Permintaan daripada program menunggu giliran.** Apabila sesebuah program menghantar lebih banyak permintaan daripada yang mampu dikendalikan oleh pelayan pada satu masa, permintaan yang berlebihan menunggu dalam barisan yang pendek. Program itu cuma menerima jawapannya lewat sedikit. Orang yang menggunakan Manager melalui pelayar tidak pernah menunggu dalam barisan itu.
-- **Program dikenali dengan lebih cepat.** Menyemak kata laluan sengaja dibuat perlahan supaya usaha meneka menjadi sia-sia. Dahulu, sesebuah program melalui semakan itu pada setiap permintaan. Kini Manager mengingati program yang telah dibenarkan masuk, jadi semakan dibuat sekali sahaja. Kata laluan yang salah masih disemak sepenuhnya, setiap kali.
+- **Permintaan daripada program menunggu giliran.** Apabila sesebuah program menghantar lebih banyak permintaan daripada yang mampu dikendalikan oleh pelayan pada satu masa, permintaan yang berlebihan menunggu dalam barisan yang pendek. Program itu cuma menerima jawapannya lewat sedikit. Orang yang menggunakan Manager melalui pelayar tidak menunggu dalam barisan itu.
+- **Program dikenali dengan lebih cepat.** Menyemak kata laluan sengaja dibuat perlahan untuk memperlahankan sesiapa yang cuba menekanya. Dahulu, sesebuah program melalui semakan itu pada setiap permintaan. Kini Manager mengingati program yang telah dibenarkan masuk, jadi semakan dibuat sekali sahaja. Kata laluan yang salah masih disemak sepenuhnya, setiap kali.
 
 **Mengapa ini penting:** import pada waktu malam atau integrasi yang sibuk tidak sepatutnya menjadi punca skrin anda terasa perlahan.
 

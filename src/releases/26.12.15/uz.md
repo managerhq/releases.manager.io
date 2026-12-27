@@ -1,7 +1,6 @@
 ---
-title: "Xavfsizroq kirish va yuklama ostida ham tez ishlaydigan Manager"
-description: "Tizimdan chiqish va parolni o'zgartirish endi siz kirgan har bir qurilmaga ta'sir qiladi. Boshqa dastur Manager'ga so'rovlarni yog'dirib yuborganda esa undan foydalanayotgan odamlar endi kutib qolmaydi."
-sourceHash: "61c35f61ac2b"
+title: "Xavfsizroq kirish, band dasturlar esa Manager'ni kamroq sekinlashtiradi"
+description: "Tizimdan chiqish va parolni o'zgartirish endi siz kirgan har bir qurilmaga ta'sir qiladi. Boshqa dastur Manager'ga so'rovlarni yog'dirib yuborganda esa bu so'rovlar endi navbat bilan bajariladi, shuning uchun Manager'dan foydalanayotgan odamlar kamroq kutib qoladi."
 strings:
   "A copy of the laptop's login": "Noutbukdagi kirishning nusxasi"
   "Before": "Avval"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Siz uchta qurilmada tizimga kirgansiz"
 labels:
   "Logout": "Chiqish"
+sourceHash: "3e71089c334a"
 ---
-Manager'dan onlayn foydalanadigan bizneslar uchun uchta yaxshilanish: bulutli nashr va server nashri. Ikkitasi tizimga kirishingizni xavfsizroq qiladi. Bittasi boshqa dasturlar Manager bilan band bo'lgan paytda ham uni odamlar uchun tez saqlaydi.
+Manager'dan onlayn foydalanadigan bizneslar uchun uchta yaxshilanish: bulutli nashr va server nashri. Ikkitasi tizimga kirishingizni xavfsizroq qiladi. Bittasi tufayli boshqa dasturlar Manager bilan band bo'lgan paytda odamlar kamroq kutib qoladi.
 
-## Parolni o'zgartirish har bir qurilmani himoya qiladi
+## Parolni o'zgartirish boshqa qurilmalaringizni tizimdan chiqaradi
 
 Parolni o'zgartirishning odatiy sababi uni boshqa birov bilib qolgan bo'lishi mumkinligidan xavotirdir. Shu paytgacha parolni o'zgartirish allaqachon tizimga kirib olgan odamga hech qanday ta'sir qilmas edi. U shunchaki tizimda qolaverardi.
 
@@ -56,14 +56,14 @@ Hech narsani sozlash shart emas. Faqat parolni o'zgartirganingizdan keyin boshqa
 
 Avval brauzer sizning tizimga kirganingizni unutardi, lekin kimdir o'sha kirishni nusxalab olishga ulgurgan bo'lsa, Manager uni baribir qabul qilgan bo'lardi. Buning uchun harakat va yomon niyat kerak edi, ammo umumiy yoki vaqtincha olingan kompyuterda aynan shuning oldini olishni xohlaysiz. Endi buning oldi olindi: tizimdan chiqdingizmi, o'sha kirish hamma joyda tugaydi.
 
-## Boshqa dasturlar band bo'lganda ham Manager tez ishlaydi
+## Band dasturlar Manager'ni kamroq sekinlashtiradi
 
 Ko'p bizneslar Manager'ga boshqa dasturlarni ulaydi: fakturalar yaratadigan internet-do'kon, tunda bank operatsiyalarini import qiladigan skript. Bunday dasturlar so'rovlarni odam sichqonchani bosganidan ancha tez yubora oladi.
 
-Manager'da ishlayotgan odamlar buni sezmasligi uchun ikki narsa o'zgardi:
+Manager'da ishlayotgan odamlar buni kamroq sezishi uchun ikki narsa o'zgardi:
 
-- **Dasturlarning so'rovlari navbat bilan bajariladi.** Dastur server bir vaqtda uddalay oladiganidan ko'proq so'rov yuborsa, ortiqcha so'rovlar qisqa navbatda kutadi. Dastur javoblarini shunchaki biroz kechroq oladi. Manager'dan brauzerda foydalanayotgan odamlar bu navbatda hech qachon kutmaydi.
-- **Dasturlar tezroq taniladi.** Parolni tekshirish ataylab sekin qilingan, shunda uni taxmin qilib topishga urinish befoyda bo'ladi. Ilgari dastur har bir so'rovda shu tekshiruvdan o'tar edi. Endi Manager bir marta ichkariga kiritgan dasturini eslab qoladi, shuning uchun tekshiruv bir marta bajariladi. Noto'g'ri parollar esa hali ham har safar to'liq tekshiriladi.
+- **Dasturlarning so'rovlari navbat bilan bajariladi.** Dastur server bir vaqtda uddalay oladiganidan ko'proq so'rov yuborsa, ortiqcha so'rovlar qisqa navbatda kutadi. Dastur javoblarini shunchaki biroz kechroq oladi. Manager'dan brauzerda foydalanayotgan odamlar bu navbatda kutmaydi.
+- **Dasturlar tezroq taniladi.** Parolni tekshirish ataylab sekin qilingan, shunda uni taxmin qilib topishga urinayotgan odamning ishi sekinlashadi. Ilgari dastur har bir so'rovda shu tekshiruvdan o'tar edi. Endi Manager bir marta ichkariga kiritgan dasturini eslab qoladi, shuning uchun tekshiruv bir marta bajariladi. Noto'g'ri parollar esa hali ham har safar to'liq tekshiriladi.
 
 **Bu nega muhim:** tungi import yoki band integratsiya hech qachon ekraningiz sekin ishlashiga sabab bo'lmasligi kerak.
 

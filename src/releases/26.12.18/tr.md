@@ -1,7 +1,6 @@
 ---
 title: "Geçmiş tarihli kayıtlar artık her tarihte görünüyor"
-description: "Bir hesapta zaten bulunan her şeyden daha eski tarihli bir işlem girdiyseniz, aradaki tarihlerin bakiyeleri bu işlemi içermeyebiliyordu. Artık bakiyeler her tarihte doğru."
-sourceHash: "705c55d47e04"
+description: "Bir hesapta zaten bulunan her şeyden daha eski tarihli bir işlem girdiyseniz, aradaki tarihlerin bakiyeleri bu işlemi içermeyebiliyordu. Artık bu bakiyeler o işlemi içeriyor."
 strings:
   "1 March": "1 Mart"
   "10 January": "10 Ocak"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Şu tarihteki bakiyeyi göster"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Bu tarih, eskiden hesabın ilk günü olan 1 Mart'tan önce. Manager o kadar erken bir tarihte hiçbir şey olamazmış gibi davranıyor ve Ocak kirasını dışarıda bırakıyordu."
   "Transaction": "İşlem"
+sourceHash: "278fc2e343c7"
 ---
 Bu sürümde tek bir düzeltme var. Manager'ın, girdiğiniz bir işlemi içermeyen bir bakiye gösterdiği nadir bir durumla ilgili.
 
@@ -49,9 +49,9 @@ Yalnızca, o hesapta zaten bulunan en eski işlemden *daha önceki* bir tarihe k
 
 Sorun banka hesaplarıyla sınırlı değildi. Aynısı her hesapta, ayrıca personellerin, duran varlıkların ve envanter ürünlerinin bakiyelerinde de olabiliyordu.
 
-## Verileriniz her zaman güvendeydi
+## Verileriniz etkilenmedi
 
-Hiçbir şey kaybolmadı, hiçbir şey yanlış kaydedilmedi. İşlem tam girdiğiniz gibi kaydedildi. Manager, bakiyeler anında görünsün diye ara toplamlar tutar. Bu toplamlardan biri, erken tarihler için yeni kaydı gözden kaçırıyordu.
+Hiçbir şey kaybolmadı, hiçbir şey yanlış kaydedilmedi. İşlem tam girdiğiniz gibi kaydedildi. Manager, bakiyeler hızlıca görünsün diye ara toplamlar tutar. Bu toplamlardan biri, erken tarihler için yeni kaydı gözden kaçırıyordu.
 
 ## Ne değişti
 

@@ -1,7 +1,6 @@
 ---
 title: "Teruggedateerde inskrywings wys nou op elke datum"
-description: "As jy 'n transaksie ingevoer het met 'n datum vroeër as enigiets wat reeds in 'n rekening was, kon balanse vir die datums tussenin dit mis. Hulle is nou op elke datum reg."
-sourceHash: "705c55d47e04"
+description: "As jy 'n transaksie ingevoer het met 'n datum vroeër as enigiets wat reeds in 'n rekening was, kon balanse vir die datums tussenin dit mis. Daardie balanse sluit dit nou in."
 strings:
   "1 March": "1 Maart"
   "10 January": "10 Januarie"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Wys die balans soos op"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Hierdie datum is voor 1 Maart, wat vroeër die rekening se eerste dag was. Manager het opgetree asof niks so vroeg kon gebeur het nie en die Januarie-huur uitgelaat."
   "Transaction": "Transaksie"
+sourceHash: "278fc2e343c7"
 ---
 Een regstelling in hierdie vrystelling, vir 'n seldsame situasie waar Manager 'n balans gewys het waarin 'n transaksie wat jy ingevoer het, ontbreek het.
 
@@ -49,9 +49,9 @@ Slegs as jy iets ingevoer het wat gedateer is *voor* die vroegste transaksie wat
 
 Dit was nie tot bankrekeninge beperk nie. Dieselfde kon met enige rekening gebeur, en met die balanse van werknemers, vaste bates en voorraaditems.
 
-## Jou data was altyd veilig
+## Jou data is nie geraak nie
 
-Niks het verlore gegaan of is verkeerd gestoor nie. Die transaksie is gestoor presies soos jy dit ingevoer het. Manager hou lopende totale by sodat balanse onmiddellik verskyn, en een van daardie totale het die nuwe inskrywing vir vroeë datums oor die hoof gesien.
+Niks het verlore gegaan of is verkeerd gestoor nie. Die transaksie is gestoor presies soos jy dit ingevoer het. Manager hou lopende totale by sodat balanse vinnig verskyn, en een van daardie totale het die nuwe inskrywing vir vroeë datums oor die hoof gesien.
 
 ## Wat verander het
 

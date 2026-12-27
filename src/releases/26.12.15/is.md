@@ -1,7 +1,6 @@
 ---
-title: "Öruggari innskráning og Manager sem heldur hraðanum undir álagi"
-description: "Útskráning og breyting á lykilorði ná nú til allra tækja sem þú hefur skráð þig inn á. Og þegar annað forrit dælir beiðnum á Manager þarf fólkið sem er að nota kerfið ekki lengur að bíða."
-sourceHash: "61c35f61ac2b"
+title: "Öruggari innskráning, og annasöm forrit hægja minna á Manager"
+description: "Útskráning og breyting á lykilorði ná nú til allra tækja sem þú hefur skráð þig inn á. Og þegar annað forrit dælir beiðnum á Manager bíða þær beiðnir nú eftir að röðin komi að þeim, svo fólkið sem er að nota Manager tefst minna."
 strings:
   "A copy of the laptop's login": "Afrit af innskráningu fartölvunnar"
   "Before": "Áður"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Innskráning þín er virk á þremur tækjum"
 labels:
   "Logout": "Skrá út"
+sourceHash: "3e71089c334a"
 ---
-Þrjár endurbætur fyrir fyrirtæki sem nota Manager á netinu: skýjaútgáfuna og þjónustuútgáfuna. Tvær gera innskráninguna þína öruggari. Sú þriðja sér til þess að Manager sé áfram snar í snúningum fyrir fólk þótt önnur forrit hafi nóg að gera í kerfinu.
+Þrjár endurbætur fyrir fyrirtæki sem nota Manager á netinu: skýjaútgáfuna og þjónustuútgáfuna. Tvær gera innskráninguna þína öruggari. Sú þriðja sér til þess að fólk tefjist minna þegar önnur forrit hafa nóg að gera í Manager.
 
-## Að breyta lykilorði ver öll tækin
+## Að breyta lykilorði skráir þig út á hinum tækjunum þínum
 
 Algengasta ástæðan fyrir því að breyta lykilorði er óttinn við að einhver annar kunni það. Hingað til hafði breytingin engin áhrif á þá sem voru þegar skráðir inn. Þeir voru einfaldlega áfram inni.
 
@@ -56,14 +56,14 @@ Ekkert þarf að stilla. Gerðu bara ráð fyrir að þurfa að skrá þig inn a
 
 Áður gleymdi vafrinn því að þú hefðir skráð þig inn, en Manager hefði samt tekið við þessari sömu innskráningu ef einhverjum hefði tekist að afrita hana. Til þess þurfti bæði fyrirhöfn og illan ásetning, en á sameiginlegri tölvu eða tölvu sem þú færð lánaða er það einmitt það sem þú vilt útiloka. Nú er það útilokað: þegar þú skráir þig út er sú innskráning úr sögunni alls staðar.
 
-## Manager heldur hraðanum þegar önnur forrit hafa mikið að gera
+## Annasöm forrit hægja minna á Manager
 
 Mörg fyrirtæki tengja annan hugbúnað við Manager: vefverslun sem býr til reikninga, skriftu sem flytur inn bankafærslur á nóttunni. Slík forrit geta sent beiðnir miklu hraðar en manneskja smellir.
 
-Tvennt breyttist til þess að fólk sem vinnur í Manager finni ekki fyrir því:
+Tvennt breyttist til þess að fólk sem vinnur í Manager finni minna fyrir því:
 
-- **Beiðnir frá forritum bíða eftir að röðin komi að þeim.** Þegar forrit sendir meira en þjónninn ræður við í einu bíða umframbeiðnirnar í stuttri biðröð. Forritið fær svörin sín bara örlítið seinna. Fólk sem notar Manager í vafra bíður aldrei í þeirri röð.
-- **Forrit þekkjast hraðar.** Það er viljandi haft hægvirkt að sannreyna lykilorð, til að gera ágiskanir vonlausar. Áður fór forrit í gegnum þá athugun við hverja einustu beiðni. Nú man Manager eftir forriti sem þegar hefur verið hleypt inn, svo athugunin er gerð einu sinni. Röng lykilorð eru áfram athuguð til fulls, í hvert skipti.
+- **Beiðnir frá forritum bíða eftir að röðin komi að þeim.** Þegar forrit sendir meira en þjónninn ræður við í einu bíða umframbeiðnirnar í stuttri biðröð. Forritið fær svörin sín bara örlítið seinna. Fólk sem notar Manager í vafra bíður ekki í þeirri röð.
+- **Forrit þekkjast hraðar.** Það er viljandi haft hægvirkt að sannreyna lykilorð, til að tefja fyrir þeim sem reyna að giska á það. Áður fór forrit í gegnum þá athugun við hverja einustu beiðni. Nú man Manager eftir forriti sem þegar hefur verið hleypt inn, svo athugunin er gerð einu sinni. Röng lykilorð eru áfram athuguð til fulls, í hvert skipti.
 
 **Af hverju þetta skiptir máli:** innflutningur að næturlagi eða annasöm tenging á aldrei að vera ástæðan fyrir því að skjárinn þinn virðist hægur.
 

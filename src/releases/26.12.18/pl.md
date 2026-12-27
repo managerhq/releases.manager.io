@@ -1,7 +1,6 @@
 ---
 title: "Wpisy z datą wsteczną są teraz widoczne na każdy dzień"
-description: "Jeśli wprowadzona transakcja miała datę wcześniejszą niż wszystko, co było już na koncie, salda na dni pomiędzy mogły jej nie uwzględniać. Teraz są poprawne na każdy dzień."
-sourceHash: "705c55d47e04"
+description: "Jeśli wprowadzona transakcja miała datę wcześniejszą niż wszystko, co było już na koncie, salda na dni pomiędzy mogły jej nie uwzględniać. Teraz te salda ją uwzględniają."
 strings:
   "1 March": "1 marca"
   "10 January": "10 stycznia"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Pokaż saldo na dzień"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ta data przypada przed 1 marca, który był wcześniej pierwszym dniem rachunku. Manager zachowywał się tak, jakby tak wcześnie nic nie mogło się wydarzyć, i pomijał styczniowy czynsz."
   "Transaction": "Transakcja"
+sourceHash: "278fc2e343c7"
 ---
 W tym wydaniu jest jedna poprawka. Dotyczy rzadkiej sytuacji, w której Manager pokazywał saldo bez wprowadzonej przez Ciebie transakcji.
 
@@ -49,9 +49,9 @@ Tylko osób, które wprowadziły coś z datą *wcześniejszą* niż najwcześnie
 
 Nie dotyczyło to wyłącznie rachunków bankowych. To samo mogło się zdarzyć na dowolnym koncie, a także w saldach pracowników, środków trwałych i pozycji zapasów.
 
-## Twoje dane były cały czas bezpieczne
+## Twoje dane pozostały nienaruszone
 
-Nic nie zginęło ani nie zostało błędnie zapisane. Transakcja była zapisana dokładnie tak, jak ją wprowadzono. Manager prowadzi sumy bieżące, żeby salda pojawiały się natychmiast, i jedna z tych sum pomijała nowy wpis dla wczesnych dat.
+Nic nie zginęło ani nie zostało błędnie zapisane. Transakcja była zapisana dokładnie tak, jak ją wprowadzono. Manager prowadzi sumy bieżące, żeby salda pojawiały się szybko, i jedna z tych sum pomijała nowy wpis dla wczesnych dat.
 
 ## Co się zmieniło
 

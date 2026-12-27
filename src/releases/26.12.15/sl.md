@@ -1,7 +1,6 @@
 ---
-title: "Varnejša prijava in Manager, ki ostane hiter tudi pod obremenitvijo"
-description: "Odjava in sprememba gesla zdaj veljata za vsako napravo, na kateri ste prijavljeni. In ko drug program Manager zasuje z zahtevami, ljudem, ki ga uporabljajo, ni več treba čakati."
-sourceHash: "61c35f61ac2b"
+title: "Varnejša prijava, programi z veliko dela pa Manager manj upočasnijo"
+description: "Odjava in sprememba gesla zdaj veljata za vsako napravo, na kateri ste prijavljeni. In ko drug program Manager zasuje z zahtevami, te zahteve zdaj počakajo, da pridejo na vrsto, zato so ljudje, ki Manager uporabljajo, manj ovirani."
 strings:
   "A copy of the laptop's login": "Kopija prijave s prenosnika"
   "Before": "Prej"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Prijavljeni ste na treh napravah"
 labels:
   "Logout": "Odjava"
+sourceHash: "3e71089c334a"
 ---
-Tri izboljšave za podjeme, ki Manager uporabljajo prek spleta, torej v oblačni ali strežniški različici. Dve poskrbita za varnejšo prijavo. Tretja skrbi, da Manager za ljudi ostane hiter, medtem ko imajo z njim delo drugi programi.
+Tri izboljšave za podjeme, ki Manager uporabljajo prek spleta, torej v oblačni ali strežniški različici. Dve poskrbita za varnejšo prijavo. Tretja pomeni, da so ljudje manj ovirani, medtem ko imajo z Managerjem delo drugi programi.
 
-## Sprememba gesla zaščiti vsako napravo
+## Sprememba gesla vas odjavi z drugih naprav
 
 Geslo običajno spremenimo, ker nas skrbi, da ga pozna še kdo. Doslej sprememba gesla ni storila ničesar glede tistih, ki so bili že prijavljeni. Preprosto so ostali prijavljeni.
 
@@ -56,14 +56,14 @@ Ukaz `Logout` zdaj prekliče vašo prijavo v samem Managerju, ne le v brskalniku
 
 Prej je brskalnik pozabil, da ste prijavljeni, Manager pa bi isto prijavo še vedno sprejel, če bi jo komu uspelo kopirati. Za to sta bila potrebna trud in slab namen, a na skupnem ali izposojenem računalniku želite izključiti prav to. Zdaj je izključeno: ko se odjavite, je ta prijava končana povsod.
 
-## Manager ostane hiter, ko imajo drugi programi veliko dela
+## Programi z veliko dela Manager manj upočasnijo
 
 Številni podjemi z Managerjem povežejo drugo programsko opremo: spletno trgovino, ki ustvarja račune, ali skript, ki ponoči uvaža bančne knjižbe. Takšni programi lahko zahteve pošiljajo veliko hitreje, kot človek klika.
 
-Spremenili smo dve stvari, da ljudje, ki delajo v Managerju, tega ne občutijo:
+Spremenili smo dve stvari, da ljudje, ki delajo v Managerju, to manj občutijo:
 
-- **Zahteve programov počakajo, da pridejo na vrsto.** Ko program pošlje več zahtev, kot jih strežnik zmore hkrati, odvečne zahteve počakajo v kratki vrsti. Program odgovore le dobi malo pozneje. Ljudje, ki Manager uporabljajo v brskalniku, v tej vrsti nikoli ne čakajo.
-- **Programi so hitreje prepoznani.** Preverjanje gesla je namenoma počasno, da je ugibanje brezupno. Program je moral prej skozi to preverjanje pri vsaki posamezni zahtevi. Zdaj si Manager zapomni program, ki ga je že spustil naprej, zato se preverjanje opravi enkrat. Napačna gesla se še vedno preverijo v celoti, vsakič.
+- **Zahteve programov počakajo, da pridejo na vrsto.** Ko program pošlje več zahtev, kot jih strežnik zmore hkrati, odvečne zahteve počakajo v kratki vrsti. Program odgovore le dobi malo pozneje. Ljudje, ki Manager uporabljajo v brskalniku, v tej vrsti ne čakajo.
+- **Programi so hitreje prepoznani.** Preverjanje gesla je namenoma počasno, da upočasni vsakogar, ki bi ga poskušal uganiti. Program je moral prej skozi to preverjanje pri vsaki posamezni zahtevi. Zdaj si Manager zapomni program, ki ga je že spustil naprej, zato se preverjanje opravi enkrat. Napačna gesla se še vedno preverijo v celoti, vsakič.
 
 **Zakaj je to pomembno:** nočni uvoz ali zelo dejavna povezava ne sme biti nikoli razlog, da se vam zaslon zdi počasen.
 

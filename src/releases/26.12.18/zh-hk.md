@@ -1,7 +1,6 @@
 ---
 title: "補記的早期交易，現在每個日期都看得到"
-description: "如果你輸入的交易日期早於某個賬戶內已有的所有交易，兩者之間各個日期的結餘可能會漏掉它。現在，每個日期的結餘都是正確的。"
-sourceHash: "705c55d47e04"
+description: "如果你輸入的交易日期早於某個賬戶內已有的所有交易，兩者之間各個日期的結餘可能會漏掉它。現在，這些結餘會把它計算在內。"
 strings:
   "1 March": "3月1日"
   "10 January": "1月10日"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "顯示截至該日的結餘"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "這個日期早於 3月1日，而 3月1日原本是這個賬戶的第一天。Manager 當時以為那麼早不可能發生任何事，於是漏掉了 1 月的租金。"
   "Transaction": "交易"
+sourceHash: "278fc2e343c7"
 ---
 這個版本只有一項修正，針對一種少見的情況：Manager 顯示的結餘漏掉了你已經輸入的一筆交易。
 
@@ -49,9 +49,9 @@ strings:
 
 這並不限於銀行賬戶。任何賬戶都可能出現同樣的情況，員工、固定資產和存貨項目的結餘也一樣。
 
-## 你的資料一直都安全
+## 你的資料沒有受到影響
 
-沒有任何資料遺失或儲存錯誤。交易完全按照你輸入的樣子儲存着。Manager 會保留累計總數，好讓結餘即時顯示，而其中一個總數在較早的日期上漏計了這筆新輸入的交易。
+沒有任何資料遺失或儲存錯誤。交易完全按照你輸入的樣子儲存着。Manager 會保留累計總數，好讓結餘很快顯示，而其中一個總數在較早的日期上漏計了這筆新輸入的交易。
 
 ## 改了甚麼
 

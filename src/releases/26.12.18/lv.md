@@ -1,7 +1,6 @@
 ---
 title: "Ar atpakaļejošu datumu ievadīti ieraksti tagad redzami katrā datumā"
-description: "Ja ievadījāt transakciju ar datumu, kas ir agrāks par visu, kas kontā jau bija, atlikumos starpposma datumos tā varēja nebūt iekļauta. Tagad atlikumi ir pareizi katrā datumā."
-sourceHash: "705c55d47e04"
+description: "Ja ievadījāt transakciju ar datumu, kas ir agrāks par visu, kas kontā jau bija, atlikumos starpposma datumos tā varēja nebūt iekļauta. Tagad šajos atlikumos tā ir iekļauta."
 strings:
   "1 March": "1. marts"
   "10 January": "10. janvāris"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Rādīt atlikumu uz datumu"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Šis datums ir pirms 1. marta, kas agrāk bija konta pirmā diena. Manager rīkojās tā, it kā tik agri nekas nevarētu būt noticis, un janvāra īri neieskaitīja."
   "Transaction": "Transakcija"
+sourceHash: "278fc2e343c7"
 ---
 Šajā laidienā ir viens labojums retai situācijai, kurā Manager rādīja atlikumu, kam trūka jūsu ievadītas transakcijas.
 
@@ -49,9 +49,9 @@ Tikai tad, ja ievadījāt kaut ko ar datumu *pirms* agrākās transakcijas, kas 
 
 Tas neattiecās tikai uz bankas kontiem. Tas pats varēja notikt ar jebkuru kontu, kā arī ar darbinieku, ilgtermiņa aktīvu un inventāra vienību atlikumiem.
 
-## Jūsu dati vienmēr bija drošībā
+## Jūsu dati netika skarti
 
-Nekas netika pazaudēts vai saglabāts nepareizi. Transakcija tika saglabāta tieši tā, kā to ievadījāt. Manager uztur tekošās kopsummas, lai atlikumi parādītos acumirklī, un viena no šīm kopsummām agrīnajos datumos nepamanīja jauno ierakstu.
+Nekas netika pazaudēts vai saglabāts nepareizi. Transakcija tika saglabāta tieši tā, kā to ievadījāt. Manager uztur tekošās kopsummas, lai atlikumi parādītos ātri, un viena no šīm kopsummām agrīnajos datumos nepamanīja jauno ierakstu.
 
 ## Kas mainījās
 

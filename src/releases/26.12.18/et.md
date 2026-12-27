@@ -1,7 +1,6 @@
 ---
 title: "Tagantjärele sisestatud kanded on nüüd näha igal kuupäeval"
-description: "Kui sisestasite tehingu, mille kuupäev oli varasem kui miski muu sellel kontol, võis see vahepealsete kuupäevade saldodest puududa. Nüüd on saldod õiged igal kuupäeval."
-sourceHash: "705c55d47e04"
+description: "Kui sisestasite tehingu, mille kuupäev oli varasem kui miski muu sellel kontol, võis see vahepealsete kuupäevade saldodest puududa. Nüüd on see nendes saldodes sees."
 strings:
   "1 March": "1. märts"
   "10 January": "10. jaanuar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Näita saldot seisuga"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "See kuupäev on varasem kui 1. märts, mis oli varem konto esimene päev. Manager käitus nii, nagu poleks nii vara saanud midagi juhtuda, ja jättis jaanuari üüri välja."
   "Transaction": "Tehing"
+sourceHash: "278fc2e343c7"
 ---
 Selles väljalaskes on üks parandus. See puudutab harva esinevat olukorda, kus Manager näitas saldot, millest puudus teie sisestatud tehing.
 
@@ -49,9 +49,9 @@ Ainult siis, kui sisestasite midagi kuupäevaga, mis oli *varasem* kui selle kon
 
 See ei piirdunud pangakontodega. Sama võis juhtuda iga kontoga ning töötajate, põhivarade ja laoartiklite saldodega.
 
-## Teie andmed olid kogu aeg kaitstud
+## Teie andmeid see ei mõjutanud
 
-Midagi ei läinud kaduma ega salvestatud valesti. Tehing salvestati täpselt nii, nagu te selle sisestasite. Manager peab jooksvaid kogusummasid, et saldod ilmuksid silmapilkselt, ja üks neist summadest jättis uue kande varaste kuupäevade puhul kahe silma vahele.
+Midagi ei läinud kaduma ega salvestatud valesti. Tehing salvestati täpselt nii, nagu te selle sisestasite. Manager peab jooksvaid kogusummasid, et saldod ilmuksid kiiresti, ja üks neist summadest jättis uue kande varaste kuupäevade puhul kahe silma vahele.
 
 ## Mis muutus
 

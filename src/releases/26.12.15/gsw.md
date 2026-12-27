@@ -1,7 +1,6 @@
 ---
-title: "Sicherere Anmeldungen und ein Manager, der auch unter Last flink bleibt"
-description: "Abmelden und Passwort ändern wirken jetzt auf jedem Gerät, auf dem Sie angemeldet sind. Und wenn ein anderes Programm Manager mit Anfragen überhäuft, müssen die Menschen, die damit arbeiten, nicht mehr warten."
-sourceHash: "61c35f61ac2b"
+title: "Sicherere Anmeldungen, und viel beschäftigte Programme bremsen Manager weniger"
+description: "Abmelden und Passwort ändern wirken jetzt auf jedem Gerät, auf dem Sie angemeldet sind. Und wenn ein anderes Programm Manager mit Anfragen überhäuft, kommen diese Anfragen jetzt der Reihe nach dran, sodass die Menschen, die mit Manager arbeiten, weniger aufgehalten werden."
 strings:
   "A copy of the laptop's login": "Eine Kopie der Anmeldung des Laptops"
   "Before": "Bisher"
@@ -23,10 +22,11 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Der Bürocomputer, an dem Sie die Änderung vorgenommen haben, bleibt angemeldet. Laptop und Handy müssen sich mit dem neuen Passwort neu anmelden. Bisher machten sie einfach weiter."
   "What do you do?": "Was tun Sie?"
   "You are logged in on three devices": "Sie sind auf drei Geräten angemeldet"
+sourceHash: "3e71089c334a"
 ---
-Drei Verbesserungen für Unternehmen, die Manager online nutzen: in der Cloud-Edition und in der Server-Edition. Zwei machen Ihre Anmeldung sicherer. Eine sorgt dafür, dass Manager für Menschen flink bleibt, während andere Programme damit beschäftigt sind.
+Drei Verbesserungen für Unternehmen, die Manager online nutzen: in der Cloud-Edition und in der Server-Edition. Zwei machen Ihre Anmeldung sicherer. Eine sorgt dafür, dass Menschen weniger aufgehalten werden, während andere Programme mit Manager beschäftigt sind.
 
-## Eine Passwortänderung schützt jedes Gerät
+## Eine Passwortänderung meldet Ihre anderen Geräte ab
 
 Meistens ändert man ein Passwort, weil man befürchtet, dass jemand anderes es kennt. Bisher änderte das nichts für jemanden, der bereits angemeldet war. Er blieb einfach angemeldet.
 
@@ -54,14 +54,14 @@ Sie müssen nichts einrichten. Rechnen Sie nur damit, dass Sie sich nach einer P
 
 Bisher vergass der Browser, dass Sie angemeldet waren, aber Manager hätte genau diese Anmeldung weiterhin akzeptiert, wenn es jemandem gelungen wäre, sie zu kopieren. Das erforderte Aufwand und böse Absicht, aber an einem gemeinsam genutzten oder ausgeliehenen Computer möchten Sie genau das ausschliessen. Jetzt ist es ausgeschlossen: Sobald Sie sich abmelden, ist diese Anmeldung überall beendet.
 
-## Manager bleibt flink, wenn andere Programme viel zu tun haben
+## Viel beschäftigte Programme bremsen Manager weniger
 
 Viele Unternehmen verbinden andere Software mit Manager: einen Webshop, der Rechnungen erstellt, oder ein Skript, das über Nacht Banktransaktionen importiert. Solche Programme können Anfragen viel schneller senden, als ein Mensch klicken kann.
 
-Zwei Dinge haben sich geändert, damit die Menschen, die in Manager arbeiten, davon nichts merken:
+Zwei Dinge haben sich geändert, damit die Menschen, die in Manager arbeiten, davon weniger merken:
 
-- **Anfragen von Programmen kommen der Reihe nach dran.** Wenn ein Programm mehr sendet, als der Server auf einmal bewältigen kann, warten die überzähligen Anfragen in einer kurzen Warteschlange. Das Programm erhält seine Antworten einfach etwas später. Wer Manager im Browser nutzt, wartet nie in dieser Schlange.
-- **Programme werden schneller erkannt.** Die Prüfung eines Passworts ist absichtlich langsam, damit Raten aussichtslos ist. Bisher durchlief ein Programm diese Prüfung bei jeder einzelnen Anfrage. Jetzt merkt sich Manager ein Programm, das es bereits hereingelassen hat, und prüft nur einmal. Falsche Passwörter werden weiterhin jedes Mal vollständig geprüft.
+- **Anfragen von Programmen kommen der Reihe nach dran.** Wenn ein Programm mehr sendet, als der Server auf einmal bewältigen kann, warten die überzähligen Anfragen in einer kurzen Warteschlange. Das Programm erhält seine Antworten einfach etwas später. Wer Manager im Browser nutzt, wartet nicht in dieser Schlange.
+- **Programme werden schneller erkannt.** Die Prüfung eines Passworts ist absichtlich langsam, damit gebremst wird, wer es zu erraten versucht. Bisher durchlief ein Programm diese Prüfung bei jeder einzelnen Anfrage. Jetzt merkt sich Manager ein Programm, das es bereits hereingelassen hat, und prüft nur einmal. Falsche Passwörter werden weiterhin jedes Mal vollständig geprüft.
 
 **Warum das wichtig ist:** Ein nächtlicher Import oder eine fleissige Schnittstelle sollte nie der Grund sein, warum sich Ihr Bildschirm langsam anfühlt.
 

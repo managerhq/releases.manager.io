@@ -1,12 +1,12 @@
 ---
-title: "İstifadəçi hüquqları indi tam etibarlıdır"
-description: "Birdən çox istifadəçisi olan təşkilatlar üçün təhlükəsizlik yeniləməsi. Hər istifadəçi üçün qoyduğunuz məhdudiyyətlər indi, sorğu Manager-ə hansı yolla çatırsa çatsın, hər dəfə ikiqat yoxlanılır."
-sourceHash: "93a2a8faa6e4"
+title: "İstifadəçi hüquqları indi daha çox yerdə tətbiq olunur"
+description: "Birdən çox istifadəçisi olan təşkilatlar üçün təhlükəsizlik yeniləməsi. Bir neçə yerdə Manager istifadəçiyə edə bilməyəcəyi şeyi təklif etməməyə arxalanırdı. İndi sorğu gələndə qoyduğunuz məhdudiyyətləri yenidən yoxlayır."
 labels:
   "Delete": "Sil"
   "Users": "İstifadəçilər"
+sourceHash: "097f54acedef"
 ---
-Manager-i əməkdaşlarınızla və ya mühasiblə paylaşırsınızsa, hər kəsin nəyi görə və nə edə biləcəyinə siz qərar verirsiniz. Bu buraxılış həmin məhdudiyyətlərin yalnız insanların adətən istifadə etdiyi ekranlarda deyil, hər bir vəziyyətdə qüvvədə qalmasını təmin edir.
+Manager-i əməkdaşlarınızla və ya mühasiblə paylaşırsınızsa, hər kəsin nəyi görə və nə edə biləcəyinə siz qərar verirsiniz. Bu buraxılış bir neçə boşluğu bağlayır: həmin məhdudiyyətlər insanların adətən istifadə etdiyi ekranlarda qüvvədə idi, amma Manager-ə birbaşa göndərilən sorğuya qarşı yox.
 
 Yeniləmədən sonra heç nə fərqli görünmür və heç kim ona verilmiş girişi itirmir.
 
@@ -20,14 +20,14 @@ Server nəşrindən istifadə edirsinizsə və məhdud girişli istifadəçilər
 
 Lakin bir qədər texniki bacarığı olan israrlı şəxs düymələrdən istifadə etməyə məcbur deyil. O, Manager-ə heç vaxt təklif olunmamış sorğu göndərə bilərdi. Bir neçə yerdə Manager düymənin olmamasına arxalanır və istifadəçiyə icazə verilib-verilmədiyini yenidən soruşmurdu.
 
-İndi həmişə soruşur. Bunu biletin yalnız kassada deyil, qapıda da yoxlanması kimi təsəvvür edin.
+Həmin yerlərdə indi soruşur. Bunu biletin yalnız kassada deyil, qapıda da yoxlanması kimi təsəvvür edin.
 
-## İndi hər dəfə nə yoxlanılır
+## İndi nə yoxlanılır
 
 - **Silmə.** Yalnız silməyə icazə verdiyiniz istifadəçilər silə bilər. Bu, tək qeydlərə, bir neçəsinin birdən silinməsinə və qoşmaların silinməsinə aiddir.
 - **Yaratma.** Mövcud qeydləri redaktə edə bilən, lakin yenilərini yarada bilməyən istifadəçi dolayı yolla qeyd yarada bilməz.
 - **Hər kəs öz sahəsində.** Bir növ qeyd üçün verilmiş icazədən başqa növü dəyişmək üçün istifadə etmək olmaz. Yalnız satış fakturalarını redaktə edə bilən istifadəçi faktura ekranı vasitəsilə alıcılara, sazlamalara və ya başqa bir şeyə çata bilməz.
-- **Baxış.** İstifadəçinin baxa bilmədiyi ekranlar hər formada rədd edilir, o cümlədən səhifənin Manager-in ayrıca yüklədiyi hissələri.
+- **Baxış.** İstifadəçinin baxa bilmədiyi ekran indi onun yalnız bir hissəsi sorğu ediləndə də rədd edilir, məsələn, səhifənin Manager-in ayrıca yüklədiyi hissələri.
 - **Düzgün təşkilat.** İstifadəçi yalnız ona təyin etdiyiniz təşkilatlarda işləyə bilər.
 
 Eyni qaydalar başqa proqramların istifadə etdiyi giriş nişanlarına da aiddir.

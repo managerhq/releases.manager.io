@@ -1,12 +1,12 @@
 ---
-title: "Kasutajaõigused on nüüd veekindlad"
-description: "Turvauuendus ettevõtetele, kus on rohkem kui üks kasutaja. Igale kasutajale seatud piire kontrollitakse nüüd iga kord topelt, ükskõik mis teed pidi päring Managerini jõuab."
-sourceHash: "93a2a8faa6e4"
+title: "Kasutajaõigusi jõustatakse nüüd rohkemates kohtades"
+description: "Turvauuendus ettevõtetele, kus on rohkem kui üks kasutaja. Mitmes kohas lootis Manager sellele, et ta ei paku kasutajale seda, mida kasutaja teha ei tohi. Nüüd kontrollib ta teie seatud piire uuesti, kui päring kohale jõuab."
 labels:
   "Delete": "Kustuta"
   "Users": "Kasutajad"
+sourceHash: "097f54acedef"
 ---
-Kui jagate Manageri töötajate või raamatupidajaga, otsustate teie, mida keegi näha ja teha tohib. See väljalase hoolitseb selle eest, et need piirid peaksid igas olukorras, mitte ainult nendes vaadetes, mida inimesed tavaliselt kasutavad.
+Kui jagate Manageri töötajate või raamatupidajaga, otsustate teie, mida keegi näha ja teha tohib. See väljalase sulgeb mitu lünka, kus need piirid pidasid nendes vaadetes, mida inimesed tavaliselt kasutavad, kuid mitte otse Managerile saadetud päringu puhul.
 
 Pärast uuendamist ei näe miski teistsugune välja ja keegi ei kaota juurdepääsu, mis talle on antud.
 
@@ -20,14 +20,14 @@ Kui kasutajal pole lubatud midagi teha, siis Manager seda ei paku: vahekaart puu
 
 Aga sihikindel ja mõningate tehniliste oskustega inimene ei pea nuppe kasutama. Ta võis saata Managerile päringu, mida talle kunagi ei pakutud. Mitmes kohas lootis Manager puuduvale nupule ega küsinud uuesti, kas kasutajal on selleks luba.
 
-Nüüd küsib ta alati. Mõelge sellest nii, et piletit kontrollitakse nii kassas kui ka uksel.
+Nendes kohtades küsib ta nüüd. Mõelge sellest nii, et piletit kontrollitakse nii kassas kui ka uksel.
 
-## Mida nüüd iga kord kontrollitakse
+## Mida nüüd kontrollitakse
 
 - **Kustutamine.** Kustutada saavad ainult need kasutajad, kellele olete kustutamise lubanud. See hõlmab üksikuid kirjeid, mitme kirje korraga kustutamist ja manuste eemaldamist.
 - **Loomine.** Kasutaja, kes tohib olemasolevaid kirjeid muuta, kuid mitte uusi luua, ei saa kirjet luua tagaukse kaudu.
 - **Igaüks püsib oma rajal.** Üht liiki kirjete jaoks antud luba ei saa kasutada teist liiki kirjete muutmiseks. Kasutaja, kes tohib muuta ainult müügiarveid, ei pääse arvevaate kaudu klientide, seadete ega millegi muu juurde.
-- **Vaatamine.** Vaated, mida kasutaja näha ei tohi, keelatakse igal kujul, kaasa arvatud need lehe osad, mille Manager laadib eraldi.
+- **Vaatamine.** Vaade, mida kasutaja näha ei tohi, keelatakse nüüd ka siis, kui küsitakse ainult osa sellest, näiteks neid lehe osi, mille Manager laadib eraldi.
 - **Õige ettevõte.** Kasutaja saab töötada ainult nendes ettevõtetes, mille olete talle määranud.
 
 Samad reeglid kehtivad juurdepääsulubadele, mida kasutavad teised programmid.

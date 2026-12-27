@@ -1,7 +1,6 @@
 ---
 title: "Rückdatierte Buchungen erscheinen jetzt an jedem Datum"
-description: "Wenn Sie einen Geschäftsfall erfasst haben, der früher datiert war als alles, was bereits auf einem Konto stand, konnte er in den Salden für die Tage dazwischen fehlen. Jetzt stimmen sie an jedem Datum."
-sourceHash: "705c55d47e04"
+description: "Wenn Sie einen Geschäftsfall erfasst haben, der früher datiert war als alles, was bereits auf einem Konto stand, konnte er in den Salden für die Tage dazwischen fehlen. Jetzt ist er in diesen Salden enthalten."
 strings:
   "1 March": "1. März"
   "10 January": "10. Januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Saldo anzeigen zum"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Dieses Datum liegt vor dem 1. März, der früher der erste Tag des Kontos war. Manager tat so, als hätte so früh nichts passieren können, und ließ die Januar-Miete weg."
   "Transaction": "Geschäftsfall"
+sourceHash: "278fc2e343c7"
 ---
 Eine Korrektur in dieser Version, für eine seltene Situation, in der Manager einen Saldo anzeigte, in dem ein von Ihnen erfasster Geschäftsfall fehlte.
 
@@ -49,9 +49,9 @@ Nur wenn Sie etwas erfasst haben, das *vor* dem frühesten Geschäftsfall datier
 
 Es war nicht auf Bankkonten beschränkt. Dasselbe konnte bei jedem Konto passieren, ebenso bei den Salden von Mitarbeitern, Sachanlagen und Lagerartikeln.
 
-## Ihre Daten waren immer sicher
+## Ihre Daten waren nicht betroffen
 
-Nichts ging verloren oder wurde falsch gespeichert. Der Geschäftsfall wurde genau so gespeichert, wie Sie ihn erfasst haben. Manager führt laufende Summen mit, damit Salden sofort erscheinen, und eine dieser Summen übersah die neue Buchung für frühe Daten.
+Nichts ging verloren oder wurde falsch gespeichert. Der Geschäftsfall wurde genau so gespeichert, wie Sie ihn erfasst haben. Manager führt laufende Summen mit, damit Salden schnell erscheinen, und eine dieser Summen übersah die neue Buchung für frühe Daten.
 
 ## Was sich geändert hat
 

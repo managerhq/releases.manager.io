@@ -1,7 +1,6 @@
 ---
-title: "Non perdere più di vista la merce che si è mossa prima della fattura"
+title: "La merce che si è mossa prima della fattura ha ora le sue colonne"
 description: "Due nuove colonne mostrano ciò che hai consegnato ma non ancora fatturato, e ciò che hai ricevuto ma non ti è ancora stato fatturato. Gli ordini hanno un unico Stato, chiaro. E le traduzioni in 62 lingue sono state rimesse in ordine."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sedie (un articolo di inventario)"
   "10 hours of consulting": "10 ore di consulenza"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Completato"
   "Cancelled": "Annullato"
   "Delivered": "Consegnato"
+sourceHash: "0f3c444257a7"
 ---
 Nella vita reale, la merce si muove spesso prima dei documenti. Oggi consegni delle sedie a un cliente e fatturi a fine mese. Un fornitore scarica un bancale e la sua fattura arriva una settimana dopo.
 
-Manager ha sempre registrato tutto questo correttamente. Quello che non faceva bene era *mostrarlo*. Questa versione rimedia.
+Manager registrava già tutto questo correttamente. Quello che non faceva bene era *mostrarlo*. Questa versione rimedia.
 
 ## Due nuove colonne per la merce senza fattura
 
@@ -71,7 +71,7 @@ Manager ha sempre registrato tutto questo correttamente. Quello che non faceva b
 
 Attivale con `Edit columns`. Fai clic su una cifra qualsiasi per vedere quali clienti, fornitori e articoli ci sono dietro, e fai clic di nuovo per aprire i documenti veri e propri.
 
-**Perché è meglio:** è proprio questa la merce che si finisce per dimenticare. La merce uscita senza fattura è denaro che non hai ancora chiesto. La merce arrivata senza fattura è un conto in arrivo. Ora ciascuna ha un numero che puoi controllare a colpo d'occhio, e un elenco da smaltire una voce alla volta.
+**Perché è meglio:** è questa la merce che è facile dimenticare. La merce uscita senza fattura è denaro che non hai ancora chiesto. La merce arrivata senza fattura è un conto in arrivo. Ora ciascuna ha un numero che puoi controllare a colpo d'occhio, e un elenco da smaltire una voce alla volta.
 
 ## Ciò che devi ancora consegnare non è più nascosto
 
@@ -119,7 +119,7 @@ Guarda tu stesso la differenza:
 
 <div data-widget="order-status"></div>
 
-Un ordine di merce è `Completed` non appena ogni articolo al suo interno è stato fatturato *oppure* consegnato, a seconda di cosa avviene prima. Può sembrare presto, ma è voluto. Un ordine è una promessa. Una volta che fatturi o consegni, la promessa è diventata qualcosa di concreto, e Manager continua a seguirla per te sotto il cliente: in `Qty to deliver` se hai fatturato prima, in `Qty to invoice` se hai consegnato prima. Niente va perso per strada.
+Un ordine di merce è `Completed` non appena ogni articolo al suo interno è stato fatturato *oppure* consegnato, a seconda di cosa avviene prima. Può sembrare presto, ma è voluto. Un ordine è una promessa. Una volta che fatturi o consegni, la promessa è diventata qualcosa di concreto, e Manager continua a seguirla per te sotto il cliente: in `Qty to deliver` se hai fatturato prima, in `Qty to invoice` se hai consegnato prima. In un caso o nell'altro, resta in vista.
 
 ::: action
 Se hai salvato un'interrogazione avanzata che cerca gli ordini con il vecchio stato `Delivered`, aprila e controlla che mostri ancora ciò che ti aspetti.
@@ -133,4 +133,4 @@ Manager è tradotto da volontari di tutto il mondo. Negli anni si erano accumula
 
 Abbiamo passato in rassegna tutte le 62 lingue e le abbiamo ripulite. Nessuna formulazione è stata cambiata. Dove un'etichetta era finita nella lingua sbagliata, viene mostrata in inglese finché un traduttore non la completa. Anche la nuova etichetta `Qty awaiting invoice` per ora è in inglese.
 
-D'ora in poi, un controllo automatico impedisce che imperfezioni come queste entrino di nuovo in una versione.
+Ora un controllo automatico cerca imperfezioni come queste ogni volta che viene preparata una nuova versione di Manager.

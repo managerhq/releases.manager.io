@@ -1,12 +1,12 @@
 ---
-title: "Uprawnienia użytkowników są teraz szczelne"
-description: "Aktualizacja bezpieczeństwa dla firm, które mają więcej niż jednego użytkownika. Ograniczenia ustawione dla każdego użytkownika są teraz sprawdzane dodatkowo za każdym razem, bez względu na to, jaką drogą żądanie trafia do Managera."
-sourceHash: "93a2a8faa6e4"
+title: "Uprawnienia użytkowników są teraz egzekwowane w większej liczbie miejsc"
+description: "Aktualizacja bezpieczeństwa dla firm, które mają więcej niż jednego użytkownika. W kilku miejscach Manager polegał na tym, że nie proponuje użytkownikowi tego, czego nie wolno mu robić. Teraz ponownie sprawdza ustawione przez Ciebie ograniczenia, gdy żądanie do niego dociera."
 labels:
   "Delete": "Usuń"
   "Users": "Użytkownicy"
+sourceHash: "097f54acedef"
 ---
-Jeśli korzystasz z Managera razem z pracownikami lub księgowym, to Ty decydujesz, co każda osoba może zobaczyć i zrobić. To wydanie gwarantuje, że te ograniczenia obowiązują w każdej sytuacji, a nie tylko na ekranach, z których ludzie zwykle korzystają.
+Jeśli korzystasz z Managera razem z pracownikami lub księgowym, to Ty decydujesz, co każda osoba może zobaczyć i zrobić. To wydanie usuwa kilka luk, w których te ograniczenia działały na ekranach, z których ludzie zwykle korzystają, ale nie wobec żądania wysłanego bezpośrednio do Managera.
 
 Po aktualizacji nic nie wygląda inaczej i nikt nie traci dostępu, który został mu przyznany.
 
@@ -20,14 +20,14 @@ Gdy użytkownikowi nie wolno czegoś zrobić, Manager mu tego nie proponuje: bra
 
 Jednak zdeterminowana osoba z pewnymi umiejętnościami technicznymi nie musi używać przycisków. Mogła wysłać do Managera żądanie, którego Manager nigdy jej nie zaproponował. W kilku miejscach Manager polegał na braku przycisku i nie pytał ponownie, czy użytkownik ma do tego prawo.
 
-Teraz pyta zawsze. To tak, jakby sprawdzać bilet nie tylko w kasie, ale i przy wejściu.
+W tych miejscach teraz pyta. To tak, jakby sprawdzać bilet nie tylko w kasie, ale i przy wejściu.
 
-## Co jest teraz sprawdzane za każdym razem
+## Co jest teraz sprawdzane
 
 - **Usuwanie.** Usuwać mogą tylko użytkownicy, którym na to pozwolono. Dotyczy to pojedynczych rekordów, usuwania kilku naraz oraz usuwania załączników.
 - **Tworzenie.** Użytkownik, który może edytować istniejące rekordy, ale nie może tworzyć nowych, nie utworzy rekordu tylnymi drzwiami.
 - **Trzymanie się swojego zakresu.** Uprawnienia do jednego rodzaju rekordów nie da się wykorzystać do zmiany innego rodzaju. Użytkownik, który może edytować tylko faktury sprzedaży, nie dostanie się przez ekran faktury do klientów, ustawień ani czegokolwiek innego.
-- **Wyświetlanie.** Ekrany, których użytkownik nie może wyświetlać, są odrzucane w każdej postaci, łącznie z tymi częściami strony, które Manager wczytuje osobno.
+- **Wyświetlanie.** Ekran, którego użytkownik nie może wyświetlać, jest teraz odrzucany także wtedy, gdy żądanie dotyczy tylko jego części, na przykład tych części strony, które Manager wczytuje osobno.
 - **Właściwa firma.** Użytkownik może pracować tylko w tych firmach, które zostały mu przypisane.
 
 Te same zasady dotyczą tokenów dostępu, z których korzystają inne programy.

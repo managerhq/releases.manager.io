@@ -1,7 +1,6 @@
 ---
-title: "Veiliger inloggen, en een Manager die ook onder druk snel blijft"
-description: "Uitloggen en je wachtwoord wijzigen werken nu door op elk apparaat waarop je bent ingelogd. En als een ander programma Manager overspoelt met verzoeken, hoeven de mensen die ermee werken niet meer te wachten."
-sourceHash: "61c35f61ac2b"
+title: "Veiliger inloggen, en drukke programma's vertragen Manager minder"
+description: "Uitloggen en je wachtwoord wijzigen werken nu door op elk apparaat waarop je bent ingelogd. En als een ander programma Manager overspoelt met verzoeken, wachten die verzoeken nu op hun beurt, zodat de mensen die met Manager werken minder worden opgehouden."
 strings:
   "A copy of the laptop's login": "Een kopie van de login van de laptop"
   "Before": "Vroeger"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Je bent ingelogd op drie apparaten"
 labels:
   "Logout": "Uitloggen"
+sourceHash: "3e71089c334a"
 ---
-Drie verbeteringen voor bedrijven die Manager online gebruiken: de cloudeditie en de servereditie. Twee maken het inloggen veiliger. De derde houdt Manager snel voor mensen terwijl andere programma's er druk mee bezig zijn.
+Drie verbeteringen voor bedrijven die Manager online gebruiken: de cloudeditie en de servereditie. Twee maken het inloggen veiliger. De derde zorgt ervoor dat mensen minder worden opgehouden terwijl andere programma's druk met Manager bezig zijn.
 
-## Je wachtwoord wijzigen beschermt elk apparaat
+## Je wachtwoord wijzigen logt je andere apparaten uit
 
 Meestal wijzig je een wachtwoord omdat je bang bent dat iemand anders het kent. Tot nu toe veranderde dat niets voor wie al was ingelogd. Die bleef gewoon binnen.
 
@@ -56,14 +56,14 @@ Je hoeft niets in te stellen. Houd er alleen rekening mee dat je na het wijzigen
 
 Vroeger vergat de browser dat je was ingelogd, maar Manager zou diezelfde login nog steeds hebben geaccepteerd als iemand erin was geslaagd die te kopiëren. Dat vroeg moeite en kwade opzet, maar op een gedeelde of geleende computer is het precies wat je wilt uitsluiten. Nu is het uitgesloten: zodra je uitlogt, is die login overal voorbij.
 
-## Manager blijft snel als andere programma's druk bezig zijn
+## Drukke programma's vertragen Manager minder
 
 Veel bedrijven koppelen andere software aan Manager: een webwinkel die facturen aanmaakt, een script dat 's nachts banktransacties importeert. Zulke programma's kunnen verzoeken veel sneller versturen dan een mens kan klikken.
 
-Er zijn twee dingen veranderd, zodat mensen die in Manager werken daar niets van merken:
+Er zijn twee dingen veranderd, zodat mensen die in Manager werken daar minder van merken:
 
-- **Verzoeken van programma's wachten op hun beurt.** Als een programma meer stuurt dan de server tegelijk aankan, wachten de extra verzoeken in een korte rij. Het programma krijgt zijn antwoorden gewoon iets later. Wie Manager in een browser gebruikt, staat nooit in die rij.
-- **Programma's worden sneller herkend.** Een wachtwoord controleren gaat met opzet langzaam, zodat raden kansloos is. Een programma moest vroeger bij elk verzoek opnieuw door die controle. Nu onthoudt Manager een programma dat al is toegelaten, zodat de controle maar één keer gebeurt. Verkeerde wachtwoorden worden nog steeds volledig gecontroleerd, elke keer weer.
+- **Verzoeken van programma's wachten op hun beurt.** Als een programma meer stuurt dan de server tegelijk aankan, wachten de extra verzoeken in een korte rij. Het programma krijgt zijn antwoorden gewoon iets later. Wie Manager in een browser gebruikt, wacht niet in die rij.
+- **Programma's worden sneller herkend.** Een wachtwoord controleren gaat met opzet langzaam, om iedereen die het probeert te raden af te remmen. Een programma moest vroeger bij elk verzoek opnieuw door die controle. Nu onthoudt Manager een programma dat al is toegelaten, zodat de controle maar één keer gebeurt. Verkeerde wachtwoorden worden nog steeds volledig gecontroleerd, elke keer weer.
 
 **Waarom dit belangrijk is:** een nachtelijke import of een drukke koppeling mag nooit de reden zijn dat je scherm traag aanvoelt.
 

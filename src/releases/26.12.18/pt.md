@@ -1,7 +1,6 @@
 ---
 title: "Os lançamentos com data anterior aparecem agora em todas as datas"
-description: "Se introduziu uma transação com data anterior a tudo o que já existia numa conta, os saldos das datas intermédias podiam não a incluir. Agora estão certos em todas as datas."
-sourceHash: "705c55d47e04"
+description: "Se introduziu uma transação com data anterior a tudo o que já existia numa conta, os saldos das datas intermédias podiam não a incluir. Esses saldos passam agora a incluí-la."
 strings:
   "1 March": "1 de março"
   "10 January": "10 de janeiro"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Mostrar o saldo à data de"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Esta data é anterior a 1 de março, que era o primeiro dia da conta. O Manager agia como se nada pudesse ter acontecido tão cedo e deixava de fora a renda de janeiro."
   "Transaction": "Transação"
+sourceHash: "278fc2e343c7"
 ---
 Uma correção nesta versão, para uma situação rara em que o Manager mostrava um saldo ao qual faltava uma transação que tinha introduzido.
 
@@ -49,9 +49,9 @@ Apenas quem introduziu algo com data *anterior* à transação mais antiga já e
 
 Não se limitava às contas bancárias. O mesmo podia acontecer com qualquer conta, e com os saldos de trabalhadores, ativos fixos e itens de inventário.
 
-## Os seus dados estiveram sempre seguros
+## Os seus dados não foram afetados
 
-Nada se perdeu nem ficou mal guardado. A transação foi guardada exatamente como a introduziu. O Manager mantém totais acumulados para que os saldos apareçam de imediato, e um desses totais ignorava o novo lançamento nas datas iniciais.
+Nada se perdeu nem ficou mal guardado. A transação foi guardada exatamente como a introduziu. O Manager mantém totais acumulados para que os saldos apareçam rapidamente, e um desses totais ignorava o novo lançamento nas datas iniciais.
 
 ## O que mudou
 

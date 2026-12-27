@@ -1,7 +1,6 @@
 ---
 title: "Vnosi s starejšim datumom so zdaj upoštevani na vsak datum"
-description: "Če ste vnesli knjižbo z datumom pred vsem, kar je že bilo na kontu, so jo lahko saldi za vmesne datume izpustili. Zdaj so pravilni na vsak datum."
-sourceHash: "705c55d47e04"
+description: "Če ste vnesli knjižbo z datumom pred vsem, kar je že bilo na kontu, so jo lahko saldi za vmesne datume izpustili. Ti saldi jo zdaj upoštevajo."
 strings:
   "1 March": "1. marec"
   "10 January": "10. januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Prikaži saldo na dan"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Ta datum je pred 1. marcem, ki je bil prej prvi dan konta. Manager je ravnal, kot da se tako zgodaj ni moglo zgoditi nič, in je januarsko najemnino izpustil."
   "Transaction": "Knjižba"
+sourceHash: "278fc2e343c7"
 ---
 V tej izdaji je en popravek, in sicer za redek primer, ko je Manager prikazal saldo, v katerem je manjkala knjižba, ki ste jo vnesli.
 
@@ -49,9 +49,9 @@ Samo tiste, ki ste vnesli nekaj z datumom *pred* najzgodnejšo knjižbo, ki je �
 
 Težava ni bila omejena na bančne račune. Enako se je lahko zgodilo pri kateremkoli kontu ter pri saldih zaposlenih, opredmetenih sredstev in artiklov na zalogi.
 
-## Vaši podatki so bili ves čas varni
+## Vaši podatki niso bili prizadeti
 
-Nič se ni izgubilo in nič ni bilo napačno shranjeno. Knjižba je bila shranjena natanko tako, kot ste jo vnesli. Manager vodi sprotne seštevke, da se saldi prikažejo v trenutku, in eden od teh seštevkov je pri zgodnjih datumih novi vnos spregledal.
+Nič se ni izgubilo in nič ni bilo napačno shranjeno. Knjižba je bila shranjena natanko tako, kot ste jo vnesli. Manager vodi sprotne seštevke, da se saldi prikažejo hitro, in eden od teh seštevkov je pri zgodnjih datumih novi vnos spregledal.
 
 ## Kaj se je spremenilo
 

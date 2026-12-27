@@ -1,7 +1,6 @@
 ---
-title: "Nunca perca de vista a mercadoria que se mexeu antes da fatura"
+title: "A mercadoria que se mexeu antes da fatura ganha colunas próprias"
 description: "Duas novas colunas mostram o que entregou mas ainda não faturou, e o que recebeu mas ainda não lhe foi faturado. As encomendas passam a ter um único Status, bem claro. E as traduções em 62 línguas levaram uma arrumação."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 cadeiras (um item de inventário)"
   "10 hours of consulting": "10 horas de consultoria"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Completo"
   "Cancelled": "Cancelado"
   "Delivered": "Entregue"
+sourceHash: "0f3c444257a7"
 ---
 Na vida real, a mercadoria mexe-se muitas vezes antes da papelada. Entrega cadeiras a um cliente hoje e fatura no fim do mês. Um fornecedor deixa uma palete e a fatura dele chega uma semana depois.
 
-O Manager sempre registou isto corretamente. O que não fazia bem era *mostrá-lo*. Esta versão corrige isso.
+O Manager já registava isto corretamente. O que não fazia bem era *mostrá-lo*. Esta versão corrige isso.
 
 ## Duas novas colunas para mercadoria sem fatura
 
@@ -70,7 +70,7 @@ O Manager sempre registou isto corretamente. O que não fazia bem era *mostrá-l
 
 Ative-as com `Edit columns`. Clique em qualquer número para ver que clientes, fornecedores e itens estão por trás dele, e clique outra vez para abrir os próprios documentos.
 
-**Porque é que é melhor:** esta é exatamente a mercadoria que fica esquecida. Stock que saiu sem fatura é dinheiro que ainda não pediu. Stock que chegou sem fatura é uma conta a caminho. Agora cada um tem um número que pode ver de relance e uma lista que pode percorrer.
+**Porque é que é melhor:** esta é a mercadoria que é fácil esquecer. Stock que saiu sem fatura é dinheiro que ainda não pediu. Stock que chegou sem fatura é uma conta a caminho. Agora cada um tem um número que pode ver de relance e uma lista que pode percorrer.
 
 ## O que ainda deve já não fica escondido
 
@@ -118,7 +118,7 @@ Veja a diferença por si:
 
 <div data-widget="order-status"></div>
 
-Uma encomenda de mercadoria fica em `Completed` assim que cada item nela é faturado *ou* entregue, o que acontecer primeiro. Pode parecer cedo, mas é de propósito. Uma encomenda é uma promessa. Depois de faturar ou entregar, a promessa tornou-se algo real, e o Manager continua a segui-la por si junto do cliente: em `Qty to deliver` se faturou primeiro, em `Qty to invoice` se entregou primeiro. Nada fica esquecido pelo caminho.
+Uma encomenda de mercadoria fica em `Completed` assim que cada item nela é faturado *ou* entregue, o que acontecer primeiro. Pode parecer cedo, mas é de propósito. Uma encomenda é uma promessa. Depois de faturar ou entregar, a promessa tornou-se algo real, e o Manager continua a segui-la por si junto do cliente: em `Qty to deliver` se faturou primeiro, em `Qty to invoice` se entregou primeiro. De uma forma ou de outra, continua à vista.
 
 ::: action
 Se guardou uma consulta avançada que procura encomendas com o antigo estado `Delivered`, abra-a e confirme que ainda mostra o que espera.
@@ -132,4 +132,4 @@ O Manager é traduzido por voluntários de todo o mundo. Ao longo dos anos foram
 
 Percorremos as 62 línguas e limpámos tudo isto. Nenhuma formulação foi alterada. Onde uma etiqueta tinha ido parar à língua errada, é mostrada em inglês até que um tradutor a preencha. A nova etiqueta `Qty awaiting invoice` também está em inglês por agora.
 
-A partir de agora, uma verificação automática impede que imperfeições como estas voltem a entrar numa versão.
+Uma verificação automática procura agora imperfeições como estas sempre que é preparada uma nova versão do Manager.

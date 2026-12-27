@@ -1,7 +1,6 @@
 ---
-title: "Nu mai pierdeți din vedere marfa care a plecat înaintea facturii"
+title: "Marfa care a plecat înaintea facturii primește propriile coloane"
 description: "Două coloane noi arată ce ați livrat, dar nu ați facturat încă, și ce ați primit, dar nu vi s-a facturat încă. Comenzile primesc o singură stare, clară. Iar traducerile în 62 de limbi au fost puse în ordine."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 scaune (un articol de stoc)"
   "10 hours of consulting": "10 ore de consultanță"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Finalizat"
   "Cancelled": "Anulat"
   "Delivered": "Livrat"
+sourceHash: "0f3c444257a7"
 ---
 În viața reală, marfa se mișcă adesea înaintea hârtiilor. Astăzi îi dați unui client niște scaune și facturați la sfârșitul lunii. Un furnizor vă lasă un palet, iar factura lui vine după o săptămână.
 
-Manager a înregistrat întotdeauna corect aceste lucruri. Ce nu făcea bine era să le *arate*. Această versiune rezolvă asta.
+Manager înregistra deja corect aceste lucruri. Ce nu făcea bine era să le *arate*. Această versiune rezolvă asta.
 
 ## Două coloane noi pentru marfa fără factură
 
@@ -70,7 +70,7 @@ Manager a înregistrat întotdeauna corect aceste lucruri. Ce nu făcea bine era
 
 Le activați cu `Edit columns`. Dați clic pe orice cifră ca să vedeți ce clienți, furnizori și articole se află în spatele ei, apoi dați clic din nou ca să deschideți chiar documentele.
 
-**De ce este mai bine:** tocmai aceasta este marfa care se uită. Stocul care a plecat fără factură înseamnă bani pe care nu i-ați cerut. Stocul care a sosit fără factură înseamnă o factură de plată aflată pe drum. Acum fiecare are un număr pe care îl vedeți dintr-o privire și o listă pe care o puteți parcurge pas cu pas.
+**De ce este mai bine:** aceasta este marfa care se uită ușor. Stocul care a plecat fără factură înseamnă bani pe care nu i-ați cerut. Stocul care a sosit fără factură înseamnă o factură de plată aflată pe drum. Acum fiecare are un număr pe care îl vedeți dintr-o privire și o listă pe care o puteți parcurge pas cu pas.
 
 ## Ce mai datorați nu mai este ascuns
 
@@ -118,7 +118,7 @@ Vedeți diferența cu ochii dumneavoastră:
 
 <div data-widget="order-status"></div>
 
-O comandă pentru marfă devine `Completed` de îndată ce fiecare articol de pe ea este facturat *sau* livrat, oricare dintre ele se întâmplă mai întâi. Poate părea devreme, dar este intenționat. O comandă este o promisiune. Odată ce facturați sau livrați, promisiunea a devenit ceva real, iar Manager o urmărește mai departe pentru dumneavoastră la client: în `Qty to deliver` dacă ați facturat mai întâi, în `Qty to invoice` dacă ați livrat mai întâi. Nimic nu se pierde pe drum.
+O comandă pentru marfă devine `Completed` de îndată ce fiecare articol de pe ea este facturat *sau* livrat, oricare dintre ele se întâmplă mai întâi. Poate părea devreme, dar este intenționat. O comandă este o promisiune. Odată ce facturați sau livrați, promisiunea a devenit ceva real, iar Manager o urmărește mai departe pentru dumneavoastră la client: în `Qty to deliver` dacă ați facturat mai întâi, în `Qty to invoice` dacă ați livrat mai întâi. În ambele cazuri, ea rămâne la vedere.
 
 ::: action
 Dacă ați salvat o interogare avansată care caută comenzi cu vechea stare `Delivered`, deschideți-o și verificați că arată în continuare ce vă așteptați.
@@ -132,4 +132,4 @@ Manager este tradus de voluntari din toată lumea. De-a lungul anilor s-au aduna
 
 Am trecut prin toate cele 62 de limbi și le-am curățat. Nicio formulare nu a fost schimbată. Acolo unde o etichetă ajunsese în altă limbă, ea este afișată în engleză până când un traducător o completează. Noua etichetă `Qty awaiting invoice` este și ea în engleză deocamdată.
 
-De acum înainte, o verificare automată împiedică astfel de imperfecțiuni să mai ajungă într-o versiune.
+O verificare automată caută acum astfel de imperfecțiuni ori de câte ori se pregătește o nouă versiune de Manager.

@@ -1,7 +1,6 @@
 ---
 title: "Tilbagedaterede posteringer vises nu på alle datoer"
-description: "Hvis du indtastede en transaktion med en tidligere dato end alt, hvad der allerede stod på en konto, kunne den mangle i saldoen for datoerne derimellem. Nu er saldoen rigtig på alle datoer."
-sourceHash: "705c55d47e04"
+description: "Hvis du indtastede en transaktion med en tidligere dato end alt, hvad der allerede stod på en konto, kunne den mangle i saldoen for datoerne derimellem. Nu er den med i saldoen for de datoer."
 strings:
   "1 March": "1. marts"
   "10 January": "10. januar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Vis saldoen pr."
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Denne dato ligger før 1. marts, som før var kontoens første dag. Manager opførte sig, som om intet kunne være sket så tidligt, og udelod huslejen for januar."
   "Transaction": "Transaktion"
+sourceHash: "278fc2e343c7"
 ---
 Én rettelse i denne version, til en sjælden situation, hvor Manager viste en saldo, der manglede en transaktion, du havde indtastet.
 
@@ -49,9 +49,9 @@ Kun hvis du indtastede noget, der var dateret *før* den tidligste transaktion, 
 
 Det var ikke begrænset til bankkonti. Det samme kunne ske med enhver konto og med saldoen for ansatte, anlægsaktiver og lagervarer.
 
-## Dine data var hele tiden i sikkerhed
+## Dine data var ikke berørt
 
-Intet gik tabt eller blev gemt forkert. Transaktionen blev gemt præcis, som du indtastede den. Manager holder løbende totaler, så saldoer vises med det samme, og en af de totaler overså den nye postering for tidlige datoer.
+Intet gik tabt eller blev gemt forkert. Transaktionen blev gemt præcis, som du indtastede den. Manager holder løbende totaler, så saldoer vises hurtigt, og en af de totaler overså den nye postering for tidlige datoer.
 
 ## Hvad der er ændret
 

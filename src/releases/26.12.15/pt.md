@@ -1,7 +1,6 @@
 ---
-title: "Sessões mais seguras e um Manager que se mantém rápido sob carga"
-description: "Terminar sessão e alterar a palavra-passe passam a ter efeito em todos os dispositivos onde tem sessão iniciada. E quando outro programa envia ao Manager uma enxurrada de pedidos, as pessoas que o estão a usar já não têm de esperar."
-sourceHash: "61c35f61ac2b"
+title: "Sessões mais seguras, e os programas ocupados abrandam menos o Manager"
+description: "Terminar sessão e alterar a palavra-passe passam a ter efeito em todos os dispositivos onde tem sessão iniciada. E quando outro programa envia ao Manager uma enxurrada de pedidos, esses pedidos esperam agora pela sua vez, para que as pessoas que usam o Manager sejam menos atrasadas."
 strings:
   "A copy of the laptop's login": "Uma cópia da sessão do portátil"
   "Before": "Antes"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Tem sessão iniciada em três dispositivos"
 labels:
   "Logout": "Terminar Sessão"
+sourceHash: "3e71089c334a"
 ---
-Três melhorias para as empresas que usam o Manager online: a edição na nuvem e a edição de servidor. Duas tornam o início de sessão mais seguro. Uma mantém o Manager rápido para as pessoas enquanto outros programas estão ocupados com ele.
+Três melhorias para as empresas que usam o Manager online: a edição na nuvem e a edição de servidor. Duas tornam o início de sessão mais seguro. Uma faz com que as pessoas sejam menos atrasadas enquanto outros programas estão ocupados com o Manager.
 
-## Alterar a palavra-passe protege todos os dispositivos
+## Alterar a palavra-passe termina a sessão nos seus outros dispositivos
 
 A razão habitual para alterar uma palavra-passe é o receio de que mais alguém a conheça. Até agora, alterá-la não fazia nada a quem já tivesse sessão iniciada. Essa pessoa simplesmente continuava lá dentro.
 
@@ -56,14 +56,14 @@ O botão `Logout` passa a cancelar a sua sessão no próprio Manager, e não ape
 
 Antes, o navegador esquecia que tinha sessão iniciada, mas o Manager continuaria a aceitar essa mesma sessão se alguém tivesse conseguido copiá-la. Isso exigia esforço e má intenção, mas num computador partilhado ou emprestado é exatamente o que quer excluir. Agora está excluído: depois de terminar sessão, essa sessão acabou em todo o lado.
 
-## O Manager mantém-se rápido quando outros programas estão ocupados
+## Os programas ocupados abrandam menos o Manager
 
 Muitas empresas ligam outro software ao Manager: uma loja online que cria faturas, um script que importa transações bancárias durante a noite. Estes programas conseguem enviar pedidos muito mais depressa do que uma pessoa clica.
 
-Mudaram duas coisas para que as pessoas que trabalham no Manager não o sintam:
+Mudaram duas coisas para que as pessoas que trabalham no Manager o sintam menos:
 
-- **Os pedidos dos programas esperam pela sua vez.** Quando um programa envia mais do que o servidor consegue tratar de uma só vez, os pedidos a mais aguardam numa pequena fila. O programa apenas recebe as respostas um pouco mais tarde. As pessoas que usam o Manager num navegador nunca esperam nessa fila.
-- **Os programas são reconhecidos mais depressa.** Verificar uma palavra-passe é lento de propósito, para que tentar adivinhá-la seja inútil. Um programa passava por essa verificação em cada pedido. Agora o Manager lembra-se de um programa que já deixou entrar, e a verificação é feita uma só vez. As palavras-passe erradas continuam a ser verificadas por completo, todas as vezes.
+- **Os pedidos dos programas esperam pela sua vez.** Quando um programa envia mais do que o servidor consegue tratar de uma só vez, os pedidos a mais aguardam numa pequena fila. O programa apenas recebe as respostas um pouco mais tarde. As pessoas que usam o Manager num navegador não esperam nessa fila.
+- **Os programas são reconhecidos mais depressa.** Verificar uma palavra-passe é lento de propósito, para atrasar quem tente adivinhá-la. Um programa passava por essa verificação em cada pedido. Agora o Manager lembra-se de um programa que já deixou entrar, e a verificação é feita uma só vez. As palavras-passe erradas continuam a ser verificadas por completo, todas as vezes.
 
 **Porque é que isto importa:** uma importação noturna ou uma integração muito ativa nunca devem ser a razão para o seu ecrã parecer lento.
 

@@ -1,7 +1,6 @@
 ---
-title: "Non volva perder de vista a mercadoría que se moveu antes da factura"
+title: "A mercadoría que se moveu antes da factura ten as súas propias columnas"
 description: "Dúas columnas novas mostran o que entregou pero aínda non facturou, e o que recibiu pero aínda non lle facturaron. Os pedidos pasan a ter un único Estado, ben claro. E as traducións a 62 idiomas recibiron un bo repaso."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 cadeiras (un artigo de inventario)"
   "10 hours of consulting": "10 horas de consultoría"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Completado"
   "Cancelled": "Cancelado"
   "Delivered": "Entregado"
+sourceHash: "0f3c444257a7"
 ---
 Na vida real, a mercadoría móvese moitas veces antes ca os papeis. Hoxe entrégalle unhas cadeiras a un cliente e factura a fin de mes. Un proveedor déixalle un palé e a súa factura chega unha semana despois.
 
-Manager sempre rexistrou isto correctamente. O que non facía ben era *mostralo*. Esta versión arránxao.
+Manager xa rexistraba isto correctamente. O que non facía ben era *mostralo*. Esta versión arránxao.
 
 ## Dúas columnas novas para a mercadoría sen factura
 
@@ -71,7 +71,7 @@ Manager sempre rexistrou isto correctamente. O que non facía ben era *mostralo*
 
 Actíveas con `Edit columns`. Faga clic en calquera cifra para ver que clientes, proveedores e artigos hai detrás, e faga clic outra vez para abrir os propios documentos.
 
-**Por que é mellor:** esta é xusto a mercadoría que se esquece. As existencias que saíron sen factura son cartos que aínda non pediu. As existencias que chegaron sen factura son unha factura que vén de camiño. Agora cada unha ten un número que pode ver dunha ollada, e unha lista que pode ir despachando.
+**Por que é mellor:** esta é a mercadoría que é fácil esquecer. As existencias que saíron sen factura son cartos que aínda non pediu. As existencias que chegaron sen factura son unha factura que vén de camiño. Agora cada unha ten un número que pode ver dunha ollada, e unha lista que pode ir despachando.
 
 ## O que aínda debe xa non queda oculto
 
@@ -119,7 +119,7 @@ Vexa a diferenza vostede mesmo:
 
 <div data-widget="order-status"></div>
 
-Un pedido de mercadoría queda en `Completed` en canto cada artigo del está facturado *ou* entregado, o que ocorra primeiro. Pode parecer cedo, pero é á mantenta. Un pedido é unha promesa. En canto factura ou entrega, a promesa converteuse en algo real, e Manager segue a levarlle a conta dentro do cliente: en `Qty to deliver` se facturou primeiro, en `Qty to invoice` se entregou primeiro. Non queda nada sen atar.
+Un pedido de mercadoría queda en `Completed` en canto cada artigo del está facturado *ou* entregado, o que ocorra primeiro. Pode parecer cedo, pero é á mantenta. Un pedido é unha promesa. En canto factura ou entrega, a promesa converteuse en algo real, e Manager segue a levarlle a conta dentro do cliente: en `Qty to deliver` se facturou primeiro, en `Qty to invoice` se entregou primeiro. Nos dous casos, segue á vista.
 
 ::: action
 Se gardou unha consulta avanzada que busca pedidos co estado antigo `Delivered`, ábraa e comprobe que segue mostrando o que espera.
@@ -133,4 +133,4 @@ Manager tradúceno persoas voluntarias de todo o mundo. Co paso dos anos fórans
 
 Repasamos os 62 idiomas e limpamos todo isto. Non se cambiou ningunha redacción. Onde unha etiqueta acabara no idioma equivocado, móstrase en inglés ata que un tradutor a complete. A nova etiqueta `Qty awaiting invoice` tamén está en inglés polo de agora.
 
-De agora en diante, unha comprobación automática impide que imperfeccións coma estas volvan entrar nunha versión.
+Agora unha comprobación automática busca imperfeccións coma estas cada vez que se prepara unha nova versión de Manager.

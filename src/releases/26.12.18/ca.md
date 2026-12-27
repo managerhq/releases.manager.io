@@ -1,7 +1,6 @@
 ---
 title: "Els apunts amb data endarrerida ara surten a totes les dates"
-description: "Si introduíeu una transacció amb una data anterior a tot el que ja hi havia en un compte, els saldos de les dates intermèdies podien no incloure-la. Ara són correctes a totes les dates."
-sourceHash: "705c55d47e04"
+description: "Si introduíeu una transacció amb una data anterior a tot el que ja hi havia en un compte, els saldos de les dates intermèdies podien no incloure-la. Ara aquests saldos la inclouen."
 strings:
   "1 March": "1 de març"
   "10 January": "10 de gener"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Mostra el saldo a data de"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Aquesta data és anterior a l'1 de març, que abans era el primer dia del compte. Manager feia com si no hagués pogut passar res tan aviat i deixava fora el lloguer de gener."
   "Transaction": "Transacció"
+sourceHash: "278fc2e343c7"
 ---
 Una sola correcció en aquesta versió, per a una situació poc freqüent en què Manager mostrava un saldo al qual faltava una transacció que havíeu introduït.
 
@@ -49,9 +49,9 @@ Només si introduíeu alguna cosa amb data *anterior* a la transacció més anti
 
 No es limitava als comptes bancaris. Podia passar el mateix amb qualsevol compte, i amb els saldos dels treballadors, dels actius fixos i dels articles d'inventari.
 
-## Les vostres dades sempre han estat segures
+## Les vostres dades no s'han vist afectades
 
-No s'ha perdut res ni s'ha desat res malament. La transacció es va desar exactament com la vau introduir. Manager manté uns totals acumulats perquè els saldos apareguin a l'instant, i un d'aquests totals passava per alt l'apunt nou a les dates primerenques.
+No s'ha perdut res ni s'ha desat res malament. La transacció es va desar exactament com la vau introduir. Manager manté uns totals acumulats perquè els saldos apareguin de pressa, i un d'aquests totals passava per alt l'apunt nou a les dates primerenques.
 
 ## Què ha canviat
 

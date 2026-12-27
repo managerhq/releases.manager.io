@@ -1,7 +1,6 @@
 ---
-title: "Kyçje më të sigurta dhe një Manager që mbetet i shpejtë edhe nën ngarkesë"
-description: "Çkyçja dhe ndryshimi i fjalëkalimit tani vlejnë për çdo pajisje ku jeni të kyçur. Dhe kur një program tjetër i dërgon Manager-it një lumë kërkesash, njerëzit që punojnë me të nuk kanë më pse të presin."
-sourceHash: "61c35f61ac2b"
+title: "Kyçje më të sigurta, dhe programet e zëna e ngadalësojnë më pak Manager-in"
+description: "Çkyçja dhe ndryshimi i fjalëkalimit tani vlejnë për çdo pajisje ku jeni të kyçur. Dhe kur një program tjetër i dërgon Manager-it një lumë kërkesash, ato kërkesa tani presin radhën, kështu që njerëzit që punojnë me Manager-in vonohen më pak."
 strings:
   "A copy of the laptop's login": "Një kopje e kyçjes së laptopit"
   "Before": "Më parë"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Jeni të kyçur në tri pajisje"
 labels:
   "Logout": "Çkyçu"
+sourceHash: "3e71089c334a"
 ---
-Tri përmirësime për bizneset që e përdorin Manager-in online: verzioni Cloud dhe verzioni Server. Dy prej tyre e bëjnë kyçjen tuaj më të sigurt. Njëri e mban Manager-in të shpejtë për njerëzit, ndërkohë që programe të tjera janë të zëna me të.
+Tri përmirësime për bizneset që e përdorin Manager-in online: verzioni Cloud dhe verzioni Server. Dy prej tyre e bëjnë kyçjen tuaj më të sigurt. Njëri bën që njerëzit të vonohen më pak, ndërkohë që programe të tjera janë të zëna me Manager-in.
 
-## Ndryshimi i fjalëkalimit mbron çdo pajisje
+## Ndryshimi i fjalëkalimit ju çkyç nga pajisjet e tjera
 
 Arsyeja e zakonshme për të ndryshuar fjalëkalimin është shqetësimi se e di edhe dikush tjetër. Deri tani, ndryshimi nuk bënte asgjë për këdo që ishte tashmë i kyçur. Ai thjesht mbetej brenda.
 
@@ -56,14 +56,14 @@ Butoni `Logout` tani e anulon kyçjen tuaj në vetë Manager-in, jo vetëm në s
 
 Më parë, shfletuesi harronte se ishit të kyçur, por Manager-i do ta kishte pranuar ende po atë kyçje, nëse dikush do të kishte arritur ta kopjonte. Kjo kërkonte mund dhe qëllim të keq, por në një kompjuter të përbashkët ose të huazuar është pikërisht ajo që doni ta përjashtoni. Tani është e përjashtuar: sapo çkyçeni, ajo kyçje ka mbaruar kudo.
 
-## Manager-i mbetet i shpejtë kur programe të tjera janë të zëna
+## Programet e zëna e ngadalësojnë më pak Manager-in
 
 Shumë biznese lidhin programe të tjera me Manager-in: një dyqan online që krijon fatura, një skript që importon transaksionet bankare gjatë natës. Këto programe mund të dërgojnë kërkesa shumë më shpejt sesa klikon një njeri.
 
-Dy gjëra ndryshuan, që njerëzit që punojnë në Manager të mos e ndiejnë:
+Dy gjëra ndryshuan, që njerëzit që punojnë në Manager ta ndiejnë më pak:
 
-- **Kërkesat e programeve presin radhën.** Kur një program dërgon më shumë kërkesa sesa serveri mund të përballojë njëherësh, kërkesat e tepërta presin në një radhë të shkurtër. Programi thjesht i merr përgjigjet pak më vonë. Njerëzit që e përdorin Manager-in në shfletues nuk presin kurrë në atë radhë.
-- **Programet njihen më shpejt.** Verifikimi i një fjalëkalimi është i ngadaltë me qëllim, që hamendësimi të jetë i pashpresë. Më parë, një program e kalonte atë verifikim në çdo kërkesë. Tani Manager-i e mban mend një program që e ka lejuar tashmë të hyjë, kështu që verifikimi bëhet një herë. Fjalëkalimet e gabuara verifikohen ende plotësisht, çdo herë.
+- **Kërkesat e programeve presin radhën.** Kur një program dërgon më shumë kërkesa sesa serveri mund të përballojë njëherësh, kërkesat e tepërta presin në një radhë të shkurtër. Programi thjesht i merr përgjigjet pak më vonë. Njerëzit që e përdorin Manager-in në shfletues nuk presin në atë radhë.
+- **Programet njihen më shpejt.** Verifikimi i një fjalëkalimi është i ngadaltë me qëllim, për të ngadalësuar këdo që përpiqet ta hamendësojë. Më parë, një program e kalonte atë verifikim në çdo kërkesë. Tani Manager-i e mban mend një program që e ka lejuar tashmë të hyjë, kështu që verifikimi bëhet një herë. Fjalëkalimet e gabuara verifikohen ende plotësisht, çdo herë.
 
 **Pse ka rëndësi kjo:** një importim gjatë natës ose një integrim i ngarkuar nuk duhet të jetë kurrë arsyeja pse ekrani juaj duket i ngadaltë.
 

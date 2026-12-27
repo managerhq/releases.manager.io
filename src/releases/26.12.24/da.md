@@ -1,12 +1,12 @@
 ---
-title: "Brugerrettigheder er nu vandtætte"
-description: "En sikkerhedsopdatering til virksomheder med mere end én bruger. De grænser, du sætter for hver bruger, bliver nu dobbelttjekket hver gang, uanset hvordan en forespørgsel når frem til Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Brugerrettigheder håndhæves nu flere steder"
+description: "En sikkerhedsopdatering til virksomheder med mere end én bruger. Flere steder stolede Manager på, at den ikke tilbød en bruger det, brugeren ikke må. Nu kontrollerer den de grænser, du har sat, igen, når forespørgslen ankommer."
 labels:
   "Delete": "Slet"
   "Users": "Brugere"
+sourceHash: "097f54acedef"
 ---
-Hvis du deler Manager med medarbejdere eller en revisor, bestemmer du, hvad hver person må se og gøre. Denne version sørger for, at de grænser holder i enhver situation, ikke kun på de skærmbilleder, folk normalt bruger.
+Hvis du deler Manager med medarbejdere eller en revisor, bestemmer du, hvad hver person må se og gøre. Denne version lukker flere huller, hvor de grænser holdt på de skærmbilleder, folk normalt bruger, men ikke over for en forespørgsel sendt direkte til Manager.
 
 Intet ser anderledes ud, når du har opdateret, og ingen mister en adgang, de har fået.
 
@@ -20,14 +20,14 @@ Når en bruger ikke må gøre noget, tilbyder Manager det ikke: Fanen mangler, e
 
 Men en beslutsom person med lidt teknisk snilde behøver ikke bruge knapperne. Vedkommende kunne sende Manager en forespørgsel, som aldrig var blevet tilbudt. Flere steder stolede Manager på den manglende knap og spurgte ikke igen, om brugeren havde lov.
 
-Nu spørger den altid. Tænk på det som at tjekke billetten ved indgangen og ikke kun i billetlugen.
+De steder spørger den nu. Tænk på det som at tjekke billetten ved indgangen og ikke kun i billetlugen.
 
-## Hvad der nu kontrolleres hver gang
+## Hvad der nu kontrolleres
 
 - **Sletning.** Kun brugere, du har givet lov til at slette, kan slette. Det gælder enkelte poster, sletning af flere på én gang og fjernelse af vedhæftninger.
 - **Oprettelse.** En bruger, der må redigere eksisterende poster, men ikke oprette nye, kan ikke oprette en post ad en bagdør.
 - **At blive på egen banehalvdel.** Tilladelse til én slags poster kan ikke bruges til at ændre en anden slags. En bruger, der kun må redigere salgsfakturaer, kan ikke nå kunder, indstillinger eller noget andet gennem fakturaskærmbilledet.
-- **Visning.** Skærmbilleder, som en bruger ikke må se, afvises i enhver form, også de dele af en side, som Manager indlæser separat.
+- **Visning.** Et skærmbillede, som en bruger ikke må se, afvises nu også, når der kun bedes om en del af det, for eksempel de dele af en side, som Manager indlæser separat.
 - **Den rigtige virksomhed.** En bruger kan kun arbejde i de virksomheder, du har tildelt vedkommende.
 
 De samme regler gælder for adgangstokens, der bruges af andre programmer.

@@ -1,12 +1,12 @@
 ---
-title: "Korisničke dozvole sada su nepropusne"
-description: "Sigurnosno ažuriranje za poslovanja s više korisnika. Ograničenja koja postavite svakom korisniku sada se svaki put dvaput provjeravaju, kojim god putem zahtjev stigao do Managera."
-sourceHash: "93a2a8faa6e4"
+title: "Korisničke dozvole sada se provode na više mjesta"
+description: "Sigurnosno ažuriranje za poslovanja s više korisnika. Na nekoliko mjesta Manager se oslanjao na to da korisniku ne nudi ono što ne smije raditi. Sada ograničenja koja ste postavili ponovno provjerava kada zahtjev stigne."
 labels:
   "Delete": "Izbriši"
   "Users": "Korisnici"
+sourceHash: "097f54acedef"
 ---
-Ako Manager dijelite sa zaposlenicima ili računovođom, vi odlučujete što svaka osoba smije vidjeti i raditi. Ovo izdanje brine se da ta ograničenja vrijede u svakoj situaciji, a ne samo na zaslonima koje ljudi inače koriste.
+Ako Manager dijelite sa zaposlenicima ili računovođom, vi odlučujete što svaka osoba smije vidjeti i raditi. Ovo izdanje zatvara nekoliko propusta zbog kojih su ta ograničenja vrijedila na zaslonima koje ljudi inače koriste, ali ne i za zahtjev poslan izravno Manageru.
 
 Nakon ažuriranja ništa ne izgleda drukčije i nitko ne gubi pristup koji mu je dan.
 
@@ -20,14 +20,14 @@ Kada korisnik nešto ne smije raditi, Manager mu to i ne nudi: kartice nema ili 
 
 No uporna osoba s nešto tehničkog znanja ne mora koristiti gumbe. Mogla je Manageru poslati zahtjev koji joj on nikada nije ponudio. Na nekoliko mjesta Manager se oslanjao na to da gumba nema i nije ponovno pitao smije li korisnik to učiniti.
 
-Sada uvijek pita. Zamislite to kao da se karta provjerava i na ulazu u dvoranu, a ne samo na blagajni.
+Na tim mjestima sada pita. Zamislite to kao da se karta provjerava i na ulazu u dvoranu, a ne samo na blagajni.
 
-## Što se sada provjerava svaki put
+## Što se sada provjerava
 
 - **Brisanje.** Brisati mogu samo korisnici kojima ste dopustili brisanje. To vrijedi za pojedinačne zapise, za brisanje više zapisa odjednom i za uklanjanje priloga.
 - **Izrada.** Korisnik koji smije uređivati postojeće zapise, ali ne i izrađivati nove, ne može izraditi zapis na mala vrata.
 - **Svatko u svom dvorištu.** Dozvola za jednu vrstu zapisa ne može se iskoristiti za izmjenu druge vrste. Korisnik koji smije uređivati samo izlazne račune ne može preko zaslona računa doći do kupaca, postavki ni bilo čega drugog.
-- **Pregled.** Zasloni koje korisnik ne smije pregledavati odbijaju se u svakom obliku, uključujući dijelove stranice koje Manager učitava zasebno.
+- **Pregled.** Zaslon koji korisnik ne smije pregledavati sada se odbija i kada se zatraži samo njegov dio, primjerice dijelovi stranice koje Manager učitava zasebno.
 - **Pravo poslovanje.** Korisnik može raditi samo u poslovanjima koja ste mu dodijelili.
 
 Ista pravila vrijede i za pristupne tokene kojima se služe drugi programi.

@@ -1,7 +1,6 @@
 ---
-title: "Bezpečnejšie prihlásenie a Manager, ktorý zostane svižný aj pri záťaži"
-description: "Odhlásenie a zmena hesla sa teraz prejavia na každom zariadení, na ktorom ste prihlásení. A keď iný program zahltí Manager požiadavkami, ľudia, ktorí s ním pracujú, už nemusia čakať."
-sourceHash: "61c35f61ac2b"
+title: "Bezpečnejšie prihlásenie a vyťažené programy spomaľujú Manager menej"
+description: "Odhlásenie a zmena hesla sa teraz prejavia na každom zariadení, na ktorom ste prihlásení. A keď iný program zahltí Manager požiadavkami, tieto požiadavky teraz čakajú, kým na ne príde rad, takže ľudí, ktorí s Managerom pracujú, to zdržiava menej."
 strings:
   "A copy of the laptop's login": "Kópia prihlásenia z notebooku"
   "Before": "Predtým"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Ste prihlásení na troch zariadeniach"
 labels:
   "Logout": "Odhlásiť sa"
+sourceHash: "3e71089c334a"
 ---
-Tri vylepšenia pre firmy, ktoré používajú Manager online, teda cloudovú alebo serverovú verziu. Dve z nich robia vaše prihlásenie bezpečnejším. Tretie sa stará o to, aby bol Manager pre ľudí svižný, aj keď ho práve zamestnávajú iné programy.
+Tri vylepšenia pre firmy, ktoré používajú Manager online, teda cloudovú alebo serverovú verziu. Dve z nich robia vaše prihlásenie bezpečnejším. Tretie znamená, že ľudí to zdržiava menej, keď Manager práve zamestnávajú iné programy.
 
-## Zmena hesla ochráni každé zariadenie
+## Zmena hesla vás odhlási na ostatných zariadeniach
 
 Heslo si najčastejšie meníme vtedy, keď sa obávame, že ho pozná niekto ďalší. Doteraz však zmena hesla nijako nezasiahla toho, kto už bol prihlásený. Jednoducho zostal dnu.
 
@@ -56,14 +56,14 @@ Voľba `Logout` teraz zruší vaše prihlásenie priamo v Manageri, nielen v pre
 
 Predtým prehliadač zabudol, že ste prihlásení, ale Manager by to isté prihlásenie stále prijal, keby sa ho niekomu podarilo skopírovať. Vyžadovalo si to námahu a zlý úmysel, no na spoločnom alebo požičanom počítači chcete vylúčiť práve toto. Teraz je to vylúčené: len čo sa odhlásite, toto prihlásenie prestane platiť všade.
 
-## Manager zostane svižný, aj keď majú iné programy napilno
+## Vyťažené programy spomaľujú Manager menej
 
 Mnohé firmy prepájajú Manager s iným softvérom: s e-shopom, ktorý vytvára faktúry, alebo so skriptom, ktorý v noci importuje bankové transakcie. Takéto programy dokážu posielať požiadavky oveľa rýchlejšie, než človek stíha klikať.
 
-Zmenili sa dve veci, aby to ľudia pracujúci v Manageri nepocítili:
+Zmenili sa dve veci, aby to ľudia pracujúci v Manageri pociťovali menej:
 
-- **Požiadavky od programov čakajú, kým na ne príde rad.** Keď program pošle viac požiadaviek, než server zvládne naraz, tie navyše počkajú v krátkom rade. Program jednoducho dostane odpovede o chvíľu neskôr. Ľudia, ktorí používajú Manager v prehliadači, v tomto rade nečakajú nikdy.
-- **Programy sa rozpoznajú rýchlejšie.** Overenie hesla je zámerne pomalé, aby hádanie nemalo zmysel. Program týmto overením predtým prechádzal pri každej jednej požiadavke. Teraz si Manager zapamätá program, ktorý už raz vpustil, takže overenie prebehne iba raz. Nesprávne heslá sa stále overujú v plnom rozsahu, zakaždým.
+- **Požiadavky od programov čakajú, kým na ne príde rad.** Keď program pošle viac požiadaviek, než server zvládne naraz, tie navyše počkajú v krátkom rade. Program jednoducho dostane odpovede o chvíľu neskôr. Ľudia, ktorí používajú Manager v prehliadači, v tomto rade nečakajú.
+- **Programy sa rozpoznajú rýchlejšie.** Overenie hesla je zámerne pomalé, aby spomalilo každého, kto by sa ho pokúšal uhádnuť. Program týmto overením predtým prechádzal pri každej jednej požiadavke. Teraz si Manager zapamätá program, ktorý už raz vpustil, takže overenie prebehne iba raz. Nesprávne heslá sa stále overujú v plnom rozsahu, zakaždým.
 
 **Prečo je to dôležité:** nočný import ani vyťažené prepojenie by nikdy nemali byť dôvodom, prečo sa vám obrazovka zdá pomalá.
 

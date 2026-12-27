@@ -30,6 +30,11 @@ node scripts/i18n.mjs examples <version>   # the English text of that release's 
   cookies, caches, code names). Lead with what the reader gains. The reader should come away confident that
   Manager is improving and looked after. Honest about fixes: what went wrong, who was affected, was data safe.
   Developer-only detail goes in one short `::: note For developers` box at the end. Internal refactoring is left out.
+- **Claim no more than the diff shows.** Confident means clear, not grand. A title or sentence says what
+  changed ("permissions are now checked in these places", "two new columns"), not a promise about the outcome
+  ("watertight", "never lose track", "always", "in every situation", "nothing falls through"). An absolute
+  stays only where the code makes it literally true. A security fix lists what is now checked; it never says
+  that no gap remains.
 - **Show a change where that is clearer than telling it**: an interactive before/now example
   (`src/releases/<version>/<name>.js`, see README), always with a static table beside it that says the same thing.
 - **A release shares nothing with another release.** Its post, translations, examples and example text

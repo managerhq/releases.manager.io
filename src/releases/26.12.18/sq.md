@@ -1,7 +1,6 @@
 ---
 title: "Regjistrimet me datë të mëparshme tani shfaqen në çdo datë"
-description: "Nëse keni regjistruar një transaksion me datë më të hershme se gjithçka që ishte tashmë në një llogari, gjendjet për datat ndërmjet mund të mos e përfshinin. Tani janë të sakta në çdo datë."
-sourceHash: "705c55d47e04"
+description: "Nëse keni regjistruar një transaksion me datë më të hershme se gjithçka që ishte tashmë në një llogari, gjendjet për datat ndërmjet mund të mos e përfshinin. Ato gjendje tani e përfshijnë."
 strings:
   "1 March": "1 mars"
   "10 January": "10 janar"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Shfaq gjendjen më datë"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Kjo datë është para 1 marsit, që më parë ishte dita e parë e llogarisë. Manager-i sillej sikur asgjë nuk mund të kishte ndodhur kaq herët dhe e linte jashtë qiranë e janarit."
   "Transaction": "Transaksion"
+sourceHash: "278fc2e343c7"
 ---
 Një rregullim në këtë version, për një situatë të rrallë ku Manager-i shfaqte një gjendje pa një transaksion që e kishit regjistruar.
 
@@ -49,9 +49,9 @@ Vetëm nëse keni regjistruar diçka me datë *para* transaksionit më të hersh
 
 Nuk kufizohej te llogaritë bankare. E njëjta gjë mund të ndodhte me çdo llogari, si dhe me gjendjet e punëtorëve, të aseteve fikse dhe të artikujve të stokut.
 
-## Të dhënat tuaja ishin gjithmonë të sigurta
+## Të dhënat tuaja nuk u prekën
 
-Asgjë nuk humbi dhe asgjë nuk u ruajt gabim. Transaksioni u ruajt pikërisht ashtu siç e regjistruat. Manager-i mban totale rrjedhëse, që gjendjet të shfaqen menjëherë, dhe njëri nga ato totale e anashkalonte regjistrimin e ri për datat e hershme.
+Asgjë nuk humbi dhe asgjë nuk u ruajt gabim. Transaksioni u ruajt pikërisht ashtu siç e regjistruat. Manager-i mban totale rrjedhëse, që gjendjet të shfaqen shpejt, dhe njëri nga ato totale e anashkalonte regjistrimin e ri për datat e hershme.
 
 ## Çfarë ndryshoi
 

@@ -1,7 +1,6 @@
 ---
-title: "Login lebih aman, dan Manager tetap gesit saat sedang sibuk"
-description: "Keluar dan mengganti kata sandi kini berlaku di semua perangkat tempat Anda masuk. Dan ketika program lain membanjiri Manager dengan permintaan, orang yang sedang memakainya tidak perlu lagi menunggu."
-sourceHash: "61c35f61ac2b"
+title: "Login lebih aman, dan program yang sibuk tidak terlalu memperlambat Manager"
+description: "Keluar dan mengganti kata sandi kini berlaku di semua perangkat tempat Anda masuk. Dan ketika program lain membanjiri Manager dengan permintaan, permintaan itu kini bergiliran, sehingga orang yang sedang memakai Manager tidak terlalu terhambat."
 strings:
   "A copy of the laptop's login": "Salinan login laptop"
   "Before": "Dulu"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Anda masuk di tiga perangkat"
 labels:
   "Logout": "Keluar"
+sourceHash: "3e71089c334a"
 ---
-Tiga perbaikan untuk bisnis yang memakai Manager secara online: edisi cloud dan edisi server. Dua di antaranya membuat login Anda lebih aman. Satu lagi menjaga Manager tetap gesit bagi orang yang memakainya selagi program lain sibuk bekerja dengannya.
+Tiga perbaikan untuk bisnis yang memakai Manager secara online: edisi cloud dan edisi server. Dua di antaranya membuat login Anda lebih aman. Satu lagi membuat orang tidak terlalu terhambat selagi program lain sibuk bekerja dengan Manager.
 
-## Mengganti kata sandi melindungi semua perangkat
+## Mengganti kata sandi mengeluarkan Anda dari perangkat lain
 
 Alasan paling umum mengganti kata sandi adalah kekhawatiran bahwa orang lain mengetahuinya. Sampai sekarang, mengganti kata sandi tidak berpengaruh apa-apa pada siapa pun yang sudah telanjur masuk. Mereka tetap saja berada di dalam.
 
@@ -56,14 +56,14 @@ Tidak ada yang perlu diatur. Cukup ingat bahwa Anda perlu masuk lagi di perangka
 
 Dulu, peramban melupakan bahwa Anda sedang masuk, tetapi Manager masih akan menerima login yang sama itu seandainya seseorang berhasil menyalinnya. Itu butuh usaha dan niat buruk, tetapi di komputer bersama atau pinjaman, justru itulah yang ingin Anda cegah. Sekarang hal itu sudah tercegah: begitu Anda keluar, login tersebut berakhir di mana pun.
 
-## Manager tetap gesit saat program lain sedang sibuk
+## Program yang sibuk tidak terlalu memperlambat Manager
 
 Banyak bisnis menghubungkan perangkat lunak lain ke Manager: toko online yang membuat faktur, atau skrip yang mengimpor transaksi bank pada malam hari. Program-program ini bisa mengirim permintaan jauh lebih cepat daripada orang mengeklik.
 
-Ada dua perubahan agar orang yang bekerja di Manager tidak ikut merasakannya:
+Ada dua perubahan agar orang yang bekerja di Manager tidak terlalu merasakannya:
 
-- **Permintaan dari program bergiliran.** Ketika sebuah program mengirim lebih banyak permintaan daripada yang sanggup ditangani server sekaligus, permintaan selebihnya menunggu dalam antrean pendek. Program itu hanya menerima jawabannya sedikit lebih lambat. Orang yang memakai Manager lewat peramban tidak pernah ikut mengantre.
-- **Program dikenali lebih cepat.** Pemeriksaan kata sandi memang sengaja dibuat lambat, supaya upaya menebak menjadi sia-sia. Dulu sebuah program harus melewati pemeriksaan itu pada setiap permintaan. Kini Manager mengingat program yang sudah pernah diizinkan masuk, sehingga pemeriksaan cukup dilakukan sekali. Kata sandi yang salah tetap diperiksa sepenuhnya, setiap kali.
+- **Permintaan dari program bergiliran.** Ketika sebuah program mengirim lebih banyak permintaan daripada yang sanggup ditangani server sekaligus, permintaan selebihnya menunggu dalam antrean pendek. Program itu hanya menerima jawabannya sedikit lebih lambat. Orang yang memakai Manager lewat peramban tidak ikut mengantre.
+- **Program dikenali lebih cepat.** Pemeriksaan kata sandi memang sengaja dibuat lambat, untuk memperlambat siapa pun yang mencoba menebaknya. Dulu sebuah program harus melewati pemeriksaan itu pada setiap permintaan. Kini Manager mengingat program yang sudah pernah diizinkan masuk, sehingga pemeriksaan cukup dilakukan sekali. Kata sandi yang salah tetap diperiksa sepenuhnya, setiap kali.
 
 **Mengapa ini penting:** impor di malam hari atau integrasi yang sibuk tidak semestinya menjadi penyebab layar Anda terasa lambat.
 

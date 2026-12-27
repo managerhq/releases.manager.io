@@ -1,7 +1,6 @@
 ---
 title: "Înregistrările antedatate apar acum la orice dată"
-description: "Dacă introduceați o tranzacție cu o dată mai veche decât tot ce exista deja într-un cont, soldurile pentru datele dintre ele puteau să nu o cuprindă. Acum sunt corecte la orice dată."
-sourceHash: "705c55d47e04"
+description: "Dacă introduceați o tranzacție cu o dată mai veche decât tot ce exista deja într-un cont, soldurile pentru datele dintre ele puteau să nu o cuprindă. Acum aceste solduri o cuprind."
 strings:
   "1 March": "1 martie"
   "10 January": "10 ianuarie"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Arată soldul la data de"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Această dată este înainte de 1 martie, care era prima zi a contului. Manager se purta ca și cum nimic nu s-ar fi putut întâmpla atât de devreme și lăsa pe dinafară chiria din ianuarie."
   "Transaction": "Tranzacție"
+sourceHash: "278fc2e343c7"
 ---
 O singură corecție în această versiune, pentru o situație rară în care Manager afișa un sold din care lipsea o tranzacție introdusă de dumneavoastră.
 
@@ -49,9 +49,9 @@ Doar dacă ați introdus ceva cu o dată *anterioară* celei mai vechi tranzacț
 
 Nu era ceva limitat la conturile bancare. Același lucru se putea întâmpla cu orice cont, precum și cu soldurile angajaților, ale mijloacelor fixe și ale articolelor de stoc.
 
-## Datele dumneavoastră au fost mereu în siguranță
+## Datele dumneavoastră nu au fost afectate
 
-Nimic nu s-a pierdut și nimic nu a fost stocat greșit. Tranzacția a fost salvată exact așa cum ați introdus-o. Manager ține totaluri curente, pentru ca soldurile să apară instantaneu, iar unul dintre aceste totaluri trecea cu vederea noua înregistrare pentru datele de la început.
+Nimic nu s-a pierdut și nimic nu a fost stocat greșit. Tranzacția a fost salvată exact așa cum ați introdus-o. Manager ține totaluri curente, pentru ca soldurile să apară rapid, iar unul dintre aceste totaluri trecea cu vederea noua înregistrare pentru datele de la început.
 
 ## Ce s-a schimbat
 

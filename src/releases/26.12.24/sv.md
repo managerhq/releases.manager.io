@@ -1,12 +1,12 @@
 ---
-title: "Användarbehörigheterna är nu vattentäta"
-description: "En säkerhetsuppdatering för företag med fler än en användare. De gränser du sätter för varje användare dubbelkollas nu varje gång, oavsett hur en förfrågan når Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Användarbehörigheterna tillämpas nu på fler ställen"
+description: "En säkerhetsuppdatering för företag med fler än en användare. På flera ställen förlitade sig Manager på att inte erbjuda en användare det som användaren inte får göra. Nu kontrollerar det de gränser du har satt en gång till när förfrågan kommer in."
 labels:
   "Delete": "Radera"
   "Users": "Användare"
+sourceHash: "097f54acedef"
 ---
-Om du delar Manager med personal eller en redovisningskonsult bestämmer du vad var och en får se och göra. Den här versionen ser till att de gränserna håller i alla lägen, inte bara på de skärmar som människor normalt använder.
+Om du delar Manager med personal eller en redovisningskonsult bestämmer du vad var och en får se och göra. Den här versionen täpper till flera luckor där de gränserna höll på de skärmar som människor normalt använder, men inte mot en förfrågan som skickades direkt till Manager.
 
 Ingenting ser annorlunda ut efter uppdateringen, och ingen förlorar åtkomst som de har fått.
 
@@ -20,14 +20,14 @@ När en användare inte får göra något erbjuder Manager det inte: fliken sakn
 
 Men en målmedveten person med viss teknisk kunskap behöver inte använda knapparna. Den personen kunde skicka en förfrågan till Manager som den aldrig hade blivit erbjuden. På flera ställen litade Manager på den saknade knappen och frågade inte en gång till om användaren hade lov.
 
-Nu frågar det alltid. Tänk på det som att biljetten kontrolleras både i kassan och vid ingången.
+På de ställena frågar det nu. Tänk på det som att biljetten kontrolleras både i kassan och vid ingången.
 
-## Vad som nu kontrolleras varje gång
+## Vad som nu kontrolleras
 
 - **Radera.** Bara användare som du har gett lov att radera kan radera. Det gäller enskilda poster, radering av flera på en gång och borttagning av bifogade filer.
 - **Skapa.** En användare som får redigera befintliga poster, men inte skapa nya, kan inte skapa en post bakvägen.
 - **Var och en på sitt område.** Behörighet för en sorts post kan inte användas för att ändra en annan sort. En användare som bara får redigera fakturor kommer inte åt kunder, inställningar eller något annat via fakturaskärmen.
-- **Visa.** Skärmar som en användare inte får visa nekas i alla former, även de delar av en sida som Manager läser in separat.
+- **Visa.** En skärm som en användare inte får visa nekas nu även när bara en del av den begärs, till exempel de delar av en sida som Manager läser in separat.
 - **Rätt företag.** En användare kan bara arbeta i de företag som du har tilldelat den.
 
 Samma regler gäller för åtkomsttoken som används av andra program.

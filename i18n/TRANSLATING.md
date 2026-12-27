@@ -13,8 +13,9 @@ A language has three things to translate:
 
 ## The voice
 
-The reader is a business owner or bookkeeper, not a programmer. The English is plain, warm and confident: it
-explains what got better and why, and reassures where something was fixed. The translation must read the same
+The reader is a business owner or bookkeeper, not a programmer. The English is plain, warm and measured: it
+explains what got better and why, reassures where something was fixed, and claims no more than the change
+delivers. The translation must read the same
 way: as if a friendly native speaker who knows the software wrote it for a customer. Short sentences. No
 jargon the English avoided. Use the polite or neutral form of address that software documentation in the
 language normally uses, and keep it throughout.
@@ -65,9 +66,10 @@ Manager uses today for each backticked name in the post, and the page keeps show
   "goods receipt", "purchase invoice", "sales order", "purchase order", "inventory item", "customer",
   "supplier", "advanced query", "access token", "attachment": use the word Manager uses in this language. Look
   terms up with `node scripts/i18n.mjs term <lang> "Delivery note" "Goods receipt"`. Use each consistently.
-- **Translate meaning, not words.** Idioms ("falls through the gap", "checking the ticket at the door as well as
-  at the box office", "staying in your lane") become whatever a native speaker would say for the same idea.
-- **Do not add, drop or soften anything.** No translator's notes. Keep the examples as they are: customer A and
+- **Translate meaning, not words.** Idioms ("checking the ticket at the door as well as
+  at the box office", "staying in your lane", "by a back door") become whatever a native speaker would say for the same idea.
+- **Do not add, drop, soften or strengthen anything.** Where the English says "in more places" or "less", the
+  translation does not say "everywhere" or "never". No translator's notes. Keep the examples as they are: customer A and
   customer B, 10 chairs, 4 chairs, the dates and the amounts. Month names are translated.
 - **Leave untranslated:** Manager, Manager.io, SQLite, version numbers (26.12.27), URLs, HTML tags.
 - **Typography:** use the quotation marks and punctuation of the language. No em dashes used as an

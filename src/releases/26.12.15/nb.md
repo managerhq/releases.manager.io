@@ -1,7 +1,6 @@
 ---
-title: "Tryggere innlogging, og en Manager som holder seg rask under press"
-description: "Når du logger ut eller bytter passord, gjelder det nå på alle enheter du er logget inn på. Og når et annet program sender Manager en flom av forespørsler, slipper de som bruker Manager å vente."
-sourceHash: "61c35f61ac2b"
+title: "Tryggere innlogging, og travle programmer bremser Manager mindre"
+description: "Når du logger ut eller bytter passord, gjelder det nå på alle enheter du er logget inn på. Og når et annet program sender Manager en flom av forespørsler, står disse forespørslene nå i kø, slik at de som bruker Manager, blir mindre forsinket."
 strings:
   "A copy of the laptop's login": "En kopi av innloggingen på den bærbare"
   "Before": "Før"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Du er logget inn på tre enheter"
 labels:
   "Logout": "Logg ut"
+sourceHash: "3e71089c334a"
 ---
-Tre forbedringer for virksomheter som bruker Manager på nett: skyutgaven og serverutgaven. To av dem gjør innloggingen din tryggere. Den tredje sørger for at Manager er rask for mennesker også når andre programmer holder den travelt opptatt.
+Tre forbedringer for virksomheter som bruker Manager på nett: skyutgaven og serverutgaven. To av dem gjør innloggingen din tryggere. Den tredje gjør at folk blir mindre forsinket mens andre programmer holder Manager travelt opptatt.
 
-## Å bytte passord beskytter alle enhetene dine
+## Å bytte passord logger ut de andre enhetene dine
 
 Den vanligste grunnen til å bytte passord er at du er redd noen andre kjenner det. Til nå gjorde et passordbytte ingenting med dem som allerede var logget inn. De ble rett og slett værende inne.
 
@@ -56,14 +56,14 @@ Du trenger ikke å sette opp noe. Bare regn med at du må logge inn igjen på de
 
 Før glemte nettleseren at du var logget inn, men Manager ville fortsatt ha godtatt den samme innloggingen hvis noen hadde klart å kopiere den. Det krevde både innsats og onde hensikter, men på en delt eller lånt datamaskin er det nettopp dette du vil utelukke. Nå er det utelukket: Når du har logget ut, er den innloggingen over, overalt.
 
-## Manager holder seg rask når andre programmer er travle
+## Travle programmer bremser Manager mindre
 
 Mange virksomheter kobler annen programvare til Manager: en nettbutikk som oppretter fakturaer, et skript som importerer banktransaksjoner om natten. Slike programmer kan sende forespørsler mye raskere enn et menneske klikker.
 
-To ting er endret, slik at de som jobber i Manager, ikke merker det:
+To ting er endret, slik at de som jobber i Manager, merker det mindre:
 
-- **Forespørsler fra programmer står i kø.** Når et program sender mer enn serveren klarer å håndtere på én gang, venter de overskytende forespørslene i en kort kø. Programmet får bare svarene sine litt senere. De som bruker Manager i en nettleser, venter aldri i den køen.
-- **Programmer blir gjenkjent raskere.** Å kontrollere et passord går sakte med vilje, for at det skal være håpløst å gjette. Før måtte et program gjennom den kontrollen for hver eneste forespørsel. Nå husker Manager et program den allerede har sluppet inn, så kontrollen gjøres én gang. Feil passord blir fortsatt kontrollert fullt ut, hver gang.
+- **Forespørsler fra programmer står i kø.** Når et program sender mer enn serveren klarer å håndtere på én gang, venter de overskytende forespørslene i en kort kø. Programmet får bare svarene sine litt senere. De som bruker Manager i en nettleser, venter ikke i den køen.
+- **Programmer blir gjenkjent raskere.** Å kontrollere et passord går sakte med vilje, for å sinke den som prøver å gjette det. Før måtte et program gjennom den kontrollen for hver eneste forespørsel. Nå husker Manager et program den allerede har sluppet inn, så kontrollen gjøres én gang. Feil passord blir fortsatt kontrollert fullt ut, hver gang.
 
 **Hvorfor dette er viktig:** En import om natten eller en travel integrasjon skal aldri være grunnen til at skjermen din føles treg.
 

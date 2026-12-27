@@ -1,7 +1,6 @@
 ---
-title: "Koneksyon ki pi an sekirite, ak yon Manager ki rete rapid menm lè gen anpil chay"
-description: "Lè ou dekonekte oswa ou chanje modpas ou, sa rive kounye a sou tout aparèy kote ou konekte. Epi lè yon lòt pwogram voye yon pakèt demann bay Manager, moun k ap sèvi avè l yo pa bezwen tann ankò."
-sourceHash: "61c35f61ac2b"
+title: "Koneksyon ki pi an sekirite, epi pwogram ki okipe yo ralanti Manager mwens"
+description: "Lè ou dekonekte oswa ou chanje modpas ou, sa rive kounye a sou tout aparèy kote ou konekte. Epi lè yon lòt pwogram voye yon pakèt demann bay Manager, demann sa yo tann tou pa yo kounye a, kidonk moun k ap sèvi ak Manager yo tann mwens."
 strings:
   "A copy of the laptop's login": "Yon kopi koneksyon laptop la"
   "Before": "Anvan"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Ou konekte sou twa aparèy"
 labels:
   "Logout": "Soti sou kont ou"
+sourceHash: "3e71089c334a"
 ---
-Twa amelyorasyon pou komès ki sèvi ak Manager sou entènèt: edisyon cloud la ak edisyon sèvè a. De ladan yo fè koneksyon ou pi an sekirite. Youn kenbe Manager rapid pou moun pandan lòt pwogram ap okipe l.
+Twa amelyorasyon pou komès ki sèvi ak Manager sou entènèt: edisyon cloud la ak edisyon sèvè a. De ladan yo fè koneksyon ou pi an sekirite. Youn fè moun tann mwens pandan lòt pwogram ap okipe Manager.
 
-## Chanje modpas ou pwoteje tout aparèy
+## Chanje modpas ou dekonekte lòt aparèy ou yo
 
 Rezon ki pi souvan fè yon moun chanje modpas, se lè li pè pou yon lòt moun pa konnen l. Jiska kounye a, chanje modpas la pa t fè anyen kont yon moun ki te deja konekte. Li te tou senpleman rete konekte.
 
@@ -56,14 +56,14 @@ Pa gen anyen pou ou konfigire. Sèlman, atann ou pou konekte ankò sou lòt apar
 
 Anvan, navigatè a te bliye ou te konekte, men Manager t ap toujou aksepte menm koneksyon sa a si yon moun te rive kopye l. Sa te mande efò ak move entansyon, men sou yon òdinatè plizyè moun pataje oswa yon òdinatè ou prete, se egzakteman sa ou vle anpeche. Kounye a sa pa posib ankò: depi ou dekonekte, koneksyon sa a fini tout kote.
 
-## Manager rete rapid lè lòt pwogram ap okipe l
+## Pwogram ki okipe yo ralanti Manager mwens
 
 Anpil komès konekte lòt lojisyèl ak Manager: yon boutik sou entènèt ki kreye fakti, yon eskrip ki enpòte tranzaksyon labank pandan lannuit. Pwogram sa yo ka voye demann pi vit anpil pase jan yon moun klike.
 
-De bagay chanje pou moun k ap travay nan Manager pa santi sa:
+De bagay chanje pou moun k ap travay nan Manager santi sa mwens:
 
-- **Demann pwogram yo tann tou pa yo.** Lè yon pwogram voye plis pase sa sèvè a ka trete yon sèl kou, demann anplis yo tann nan yon ti liy kout. Pwogram nan jis resevwa repons li yo yon ti kras pita. Moun k ap sèvi ak Manager nan yon navigatè pa janm tann nan liy sa a.
-- **Manager rekonèt pwogram yo pi vit.** Verifye yon modpas fèt pou l lan, yon fason pou moun k ap eseye devine l pa gen okenn chans. Anvan, yon pwogram te pase nan verifikasyon sa a nan chak demann. Kounye a Manager sonje yon pwogram li te deja kite antre, kidonk verifikasyon an fèt yon sèl fwa. Move modpas yo toujou verifye nèt, chak fwa.
+- **Demann pwogram yo tann tou pa yo.** Lè yon pwogram voye plis pase sa sèvè a ka trete yon sèl kou, demann anplis yo tann nan yon ti liy kout. Pwogram nan jis resevwa repons li yo yon ti kras pita. Moun k ap sèvi ak Manager nan yon navigatè pa tann nan liy sa a.
+- **Manager rekonèt pwogram yo pi vit.** Verifye yon modpas fèt pou l lan, yon fason pou ralanti nenpòt moun k ap eseye devine l. Anvan, yon pwogram te pase nan verifikasyon sa a nan chak demann. Kounye a Manager sonje yon pwogram li te deja kite antre, kidonk verifikasyon an fèt yon sèl fwa. Move modpas yo toujou verifye nèt, chak fwa.
 
 **Poukisa sa enpòtan:** yon enpòtasyon lannuit oswa yon entegrasyon ki okipe pa ta dwe janm lakòz ekran ou parèt lan.
 

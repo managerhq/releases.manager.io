@@ -1,7 +1,6 @@
 ---
-title: "Biztonságosabb bejelentkezés, és terhelés alatt is gyors Manager"
-description: "A kijelentkezés és a jelszócsere mostantól minden eszközre kihat, amelyen be van jelentkezve. Ha pedig egy másik program kérések áradatát küldi a Managernek, a benne dolgozóknak többé nem kell várniuk."
-sourceHash: "61c35f61ac2b"
+title: "Biztonságosabb bejelentkezés, és a sokat dolgozó programok kevésbé lassítják a Managert"
+description: "A kijelentkezés és a jelszócsere mostantól minden eszközre kihat, amelyen be van jelentkezve. Ha pedig egy másik program kérések áradatát küldi a Managernek, ezek a kérések mostantól sorban állnak, így a Managert használókat kevésbé tartják fel."
 strings:
   "A copy of the laptop's login": "A laptop bejelentkezésének másolata"
   "Before": "Eddig"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Három eszközön van bejelentkezve"
 labels:
   "Logout": "Kijelentkezés"
+sourceHash: "3e71089c334a"
 ---
-Három fejlesztés azoknak a cégeknek, amelyek online használják a Managert: a felhőalapú és a szerver kiadásban. Kettő biztonságosabbá teszi a bejelentkezést. A harmadik gondoskodik róla, hogy a Manager az emberek számára akkor is gyors maradjon, amikor más programok is dolgoztatják.
+Három fejlesztés azoknak a cégeknek, amelyek online használják a Managert: a felhőalapú és a szerver kiadásban. Kettő biztonságosabbá teszi a bejelentkezést. A harmadiknak köszönhetően az embereknek kevesebbet kell várniuk, amikor más programok is dolgoztatják a Managert.
 
-## A jelszócsere minden eszközt megvéd
+## A jelszócsere kijelentkezteti a többi eszközét
 
 Jelszót többnyire azért cserélünk, mert attól tartunk, hogy valaki más is ismeri. Eddig a jelszócsere semmit sem tett azokkal, akik már be voltak jelentkezve. Egyszerűen bent maradtak.
 
@@ -56,14 +56,14 @@ A `Logout` mostantól magában a Managerben érvényteleníti a bejelentkezésé
 
 Korábban a böngésző elfelejtette, hogy Ön be van jelentkezve, de a Manager ugyanazt a bejelentkezést továbbra is elfogadta volna, ha valakinek sikerül lemásolnia. Ehhez erőfeszítés és rossz szándék kellett, de közös vagy kölcsönkapott számítógépen pontosan ezt szeretné kizárni. Most már ki van zárva: ha kijelentkezik, az a bejelentkezés mindenhol megszűnik.
 
-## A Manager akkor is gyors marad, ha más programok dolgoztatják
+## A sokat dolgozó programok kevésbé lassítják a Managert
 
 Sok cég más szoftvereket is összekapcsol a Managerrel: webáruházat, amely számlákat hoz létre, vagy egy szkriptet, amely éjszaka banki tranzakciókat importál. Ezek a programok sokkal gyorsabban tudnak kéréseket küldeni, mint ahogy egy ember kattint.
 
-Két dolog változott, hogy a Managerben dolgozó emberek ezt ne érezzék meg:
+Két dolog változott, hogy a Managerben dolgozó emberek ezt kevésbé érezzék meg:
 
-- **A programok kérései sorban állnak.** Ha egy program többet küld, mint amennyit a szerver egyszerre el tud látni, a többletkérések egy rövid sorban várakoznak. A program egyszerűen egy kicsit később kapja meg a válaszokat. Akik böngészőben használják a Managert, soha nem várnak ebben a sorban.
-- **A programokat gyorsabban ismeri fel.** A jelszó ellenőrzése szándékosan lassú, hogy a találgatás reménytelen legyen. Egy programnak eddig minden egyes kérésnél át kellett esnie ezen az ellenőrzésen. A Manager most megjegyzi azt a programot, amelyet egyszer már beengedett, így az ellenőrzés csak egyszer történik meg. A hibás jelszavakat továbbra is teljes egészében ellenőrzi, minden alkalommal.
+- **A programok kérései sorban állnak.** Ha egy program többet küld, mint amennyit a szerver egyszerre el tud látni, a többletkérések egy rövid sorban várakoznak. A program egyszerűen egy kicsit később kapja meg a válaszokat. Akik böngészőben használják a Managert, nem várnak ebben a sorban.
+- **A programokat gyorsabban ismeri fel.** A jelszó ellenőrzése szándékosan lassú, hogy lelassítsa azt, aki találgatni próbál. Egy programnak eddig minden egyes kérésnél át kellett esnie ezen az ellenőrzésen. A Manager most megjegyzi azt a programot, amelyet egyszer már beengedett, így az ellenőrzés csak egyszer történik meg. A hibás jelszavakat továbbra is teljes egészében ellenőrzi, minden alkalommal.
 
 **Miért fontos ez:** egy éjszakai importálás vagy egy forgalmas integráció soha ne legyen az oka annak, hogy lassúnak érzi a képernyőt.
 

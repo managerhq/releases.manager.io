@@ -1,12 +1,12 @@
 ---
-title: "As permissões dos utilizadores são agora à prova de falhas"
-description: "Uma atualização de segurança para empresas com mais de um utilizador. Os limites que define para cada utilizador são agora verificados duas vezes, sempre, seja qual for a forma como um pedido chega ao Manager."
-sourceHash: "93a2a8faa6e4"
+title: "As permissões dos utilizadores são agora aplicadas em mais sítios"
+description: "Uma atualização de segurança para empresas com mais de um utilizador. Em vários sítios, o Manager confiava em não oferecer a um utilizador aquilo que este não pode fazer. Agora volta a verificar os limites que definiu quando o pedido chega."
 labels:
   "Delete": "Eliminar"
   "Users": "Usuários"
+sourceHash: "097f54acedef"
 ---
-Se partilha o Manager com funcionários ou com um contabilista, é você quem decide o que cada pessoa pode ver e fazer. Esta versão garante que esses limites se mantêm em todas as situações, e não apenas nos ecrãs que as pessoas normalmente usam.
+Se partilha o Manager com funcionários ou com um contabilista, é você quem decide o que cada pessoa pode ver e fazer. Esta versão fecha várias falhas em que esses limites se mantinham nos ecrãs que as pessoas normalmente usam, mas não perante um pedido enviado diretamente ao Manager.
 
 Nada parece diferente depois de atualizar, e ninguém perde o acesso que lhe foi dado.
 
@@ -20,14 +20,14 @@ Quando um utilizador não está autorizado a fazer algo, o Manager não lho ofer
 
 Mas uma pessoa determinada e com alguns conhecimentos técnicos não tem de usar os botões. Podia enviar ao Manager um pedido que este nunca lhe ofereceu. Em vários sítios, o Manager confiava na ausência do botão e não voltava a perguntar se o utilizador tinha autorização.
 
-Agora pergunta sempre. Pense nisto como verificar o bilhete à porta, além de na bilheteira.
+Nesses sítios, agora pergunta. Pense nisto como verificar o bilhete à porta, além de na bilheteira.
 
-## O que é agora verificado todas as vezes
+## O que é agora verificado
 
 - **Eliminar.** Só os utilizadores a quem deu permissão para eliminar podem eliminar. Isto abrange registos individuais, a eliminação de vários de uma vez e a remoção de anexos.
 - **Criar.** Um utilizador que pode editar registos existentes, mas não criar novos, não consegue criar um registo pela porta das traseiras.
 - **Cada um no seu lugar.** A permissão para um tipo de registo não pode ser usada para alterar outro tipo. Um utilizador que só pode editar faturas de venda não consegue chegar a clientes, a configurações nem a mais nada através do ecrã da fatura.
-- **Ver.** Os ecrãs que um utilizador não pode ver são recusados em todas as formas, incluindo as partes de uma página que o Manager carrega em separado.
+- **Ver.** Um ecrã que um utilizador não pode ver passa também a ser recusado quando só é pedida uma parte dele, como as partes de uma página que o Manager carrega em separado.
 - **A empresa certa.** Um utilizador só pode trabalhar nas empresas que lhe atribuiu.
 
 As mesmas regras aplicam-se aos tokens de acesso usados por outros programas.

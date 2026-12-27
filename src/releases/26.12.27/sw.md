@@ -1,7 +1,6 @@
 ---
-title: "Usipoteze tena ufuatiliaji wa bidhaa zilizoondoka kabla ya ankara"
+title: "Bidhaa zilizoondoka kabla ya ankara zinapata safu zake zenyewe"
 description: "Safu mbili mpya zinaonyesha ulichopeleka lakini bado hujakiandalia ankara, na ulichopokea lakini bado hujaletewa ankara yake. Maagizo yanapata Hali moja iliyo wazi. Na tafsiri katika lugha 62 zimesafishwa."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "viti 10 (bidhaa)"
   "10 hours of consulting": "saa 10 za ushauri"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Imekamilika"
   "Cancelled": "Imeghairishwa"
   "Delivered": "Iliyotolewa"
+sourceHash: "0f3c444257a7"
 ---
 Katika maisha halisi, mara nyingi bidhaa husafiri kabla ya makaratasi. Unamkabidhi mteja viti leo na unaandaa ankara mwishoni mwa mwezi. Msambazaji anashusha mzigo na ankara yake inafuata wiki moja baadaye.
 
-Manager imekuwa ikirekodi hili kwa usahihi siku zote. Ambacho haikukifanya vizuri ni *kulionyesha*. Toleo hili linarekebisha hilo.
+Manager tayari ilikuwa ikirekodi hili kwa usahihi. Ambacho haikukifanya vizuri ni *kulionyesha*. Toleo hili linarekebisha hilo.
 
 ## Safu mbili mpya kwa bidhaa zisizo na ankara
 
@@ -71,7 +71,7 @@ Manager imekuwa ikirekodi hili kwa usahihi siku zote. Ambacho haikukifanya vizur
 
 Ziwashe kwa `Edit columns`. Bofya namba yoyote ili kuona ni wateja, wasambazaji na bidhaa zipi ziko nyuma yake, kisha bofya tena ili kufungua hati zenyewe.
 
-**Kwa nini hii ni bora:** hizi ndizo hasa bidhaa zinazosahaulika. Bidhaa iliyoondoka bila ankara ni pesa ambayo hujaidai. Bidhaa iliyofika bila ankara ni deni lililo njiani. Sasa kila moja ina namba unayoweza kuitupia jicho, na orodha unayoweza kuipitia moja baada ya nyingine.
+**Kwa nini hii ni bora:** hizi ndizo bidhaa ambazo ni rahisi kuzisahau. Bidhaa iliyoondoka bila ankara ni pesa ambayo hujaidai. Bidhaa iliyofika bila ankara ni deni lililo njiani. Sasa kila moja ina namba unayoweza kuitupia jicho, na orodha unayoweza kuipitia moja baada ya nyingine.
 
 ## Unachodaiwa bado hakifichwi tena
 
@@ -119,7 +119,7 @@ Jionee tofauti mwenyewe:
 
 <div data-widget="order-status"></div>
 
-Agizo la bidhaa linakuwa `Completed` mara tu kila bidhaa ndani yake inapoandaliwa ankara *au* kupelekwa, lolote litakalotangulia. Hilo linaweza kuonekana mapema mno, lakini ni kwa makusudi. Agizo ni ahadi. Ukishaandaa ankara au kupeleka bidhaa, ahadi imekuwa kitu halisi, na Manager inaendelea kukifuatilia kwa niaba yako chini ya mteja: katika `Qty to deliver` kama ulianza na ankara, katika `Qty to invoice` kama ulianza kwa kupeleka. Hakuna kinachopotea njiani.
+Agizo la bidhaa linakuwa `Completed` mara tu kila bidhaa ndani yake inapoandaliwa ankara *au* kupelekwa, lolote litakalotangulia. Hilo linaweza kuonekana mapema mno, lakini ni kwa makusudi. Agizo ni ahadi. Ukishaandaa ankara au kupeleka bidhaa, ahadi imekuwa kitu halisi, na Manager inaendelea kukifuatilia kwa niaba yako chini ya mteja: katika `Qty to deliver` kama ulianza na ankara, katika `Qty to invoice` kama ulianza kwa kupeleka. Kwa vyovyote vile, inabaki ikionekana.
 
 ::: action
 Ikiwa ulihifadhi swali la juu linalotafuta maagizo yenye hali ya zamani ya `Delivered`, lifungue na uhakikishe bado linaonyesha unachotarajia.
@@ -133,4 +133,4 @@ Manager hutafsiriwa na watu wanaojitolea kote duniani. Kwa miaka mingi, kasoro n
 
 Tulipitia lugha zote 62 na kuzisafisha. Hakuna maneno yaliyobadilishwa. Pale lebo ilipokuwa imeishia kwenye lugha isiyo yake, inaonyeshwa kwa Kiingereza hadi mtafsiri aijaze. Lebo mpya ya `Qty awaiting invoice` nayo iko kwa Kiingereza kwa sasa.
 
-Kuanzia sasa, ukaguzi wa kiotomatiki unazuia kasoro kama hizi zisiingie tena kwenye toleo.
+Sasa ukaguzi wa kiotomatiki unatafuta kasoro kama hizi kila toleo jipya la Manager linapoandaliwa.

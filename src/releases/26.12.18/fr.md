@@ -1,7 +1,6 @@
 ---
 title: "Les écritures antidatées apparaissent désormais à chaque date"
-description: "Si vous saisissiez une transaction datée d'avant tout ce que contenait déjà un compte, les soldes des dates intermédiaires pouvaient ne pas en tenir compte. Ils sont désormais justes à chaque date."
-sourceHash: "705c55d47e04"
+description: "Si vous saisissiez une transaction datée d'avant tout ce que contenait déjà un compte, les soldes des dates intermédiaires pouvaient ne pas en tenir compte. Ces soldes en tiennent désormais compte."
 strings:
   "1 March": "1er mars"
   "10 January": "10 janvier"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Afficher le solde au"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Cette date est antérieure au 1er mars, qui était auparavant le premier jour du compte. Manager faisait comme si rien n'avait pu se passer aussi tôt et laissait de côté le loyer de janvier."
   "Transaction": "Transaction"
+sourceHash: "278fc2e343c7"
 ---
 Une seule correction dans cette version, pour une situation rare où Manager affichait un solde auquel il manquait une transaction que vous aviez saisie.
 
@@ -49,9 +49,9 @@ Uniquement si vous aviez saisi quelque chose daté *avant* la plus ancienne tran
 
 Cela ne se limitait pas aux comptes bancaires. La même chose pouvait se produire avec n'importe quel compte, ainsi qu'avec les soldes des employés, des immobilisations corporelles et des items d'inventaire.
 
-## Vos données ont toujours été en sécurité
+## Vos données n'ont pas été affectées
 
-Rien n'a été perdu ni mal enregistré. La transaction était enregistrée exactement comme vous l'aviez saisie. Manager tient des totaux cumulés pour que les soldes s'affichent instantanément, et l'un de ces totaux ne tenait pas compte de la nouvelle écriture pour les dates anciennes.
+Rien n'a été perdu ni mal enregistré. La transaction était enregistrée exactement comme vous l'aviez saisie. Manager tient des totaux cumulés pour que les soldes s'affichent rapidement, et l'un de ces totaux ne tenait pas compte de la nouvelle écriture pour les dates anciennes.
 
 ## Ce qui a changé
 

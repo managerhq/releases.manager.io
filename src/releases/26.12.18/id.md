@@ -1,7 +1,6 @@
 ---
 title: "Entri bertanggal mundur kini muncul di setiap tanggal"
-description: "Jika Anda mencatat transaksi dengan tanggal yang lebih awal daripada semua transaksi yang sudah ada di sebuah akun, saldo untuk tanggal-tanggal di antaranya bisa tidak memuatnya. Kini saldo benar di setiap tanggal."
-sourceHash: "705c55d47e04"
+description: "Jika Anda mencatat transaksi dengan tanggal yang lebih awal daripada semua transaksi yang sudah ada di sebuah akun, saldo untuk tanggal-tanggal di antaranya bisa tidak memuatnya. Kini saldo tersebut sudah memuatnya."
 strings:
   "1 March": "1 Maret"
   "10 January": "10 Januari"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Tampilkan saldo per tanggal"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Tanggal ini sebelum 1 Maret, yang tadinya merupakan hari pertama rekening tersebut. Manager bersikap seolah-olah tidak mungkin ada apa pun yang terjadi sedini itu, lalu tidak menyertakan sewa bulan Januari."
   "Transaction": "Transaksi"
+sourceHash: "278fc2e343c7"
 ---
 Ada satu perbaikan dalam rilis ini, untuk situasi langka ketika Manager menampilkan saldo yang tidak memuat transaksi yang sudah Anda catat.
 
@@ -49,9 +49,9 @@ Hanya jika Anda mencatat sesuatu yang bertanggal *sebelum* transaksi paling awal
 
 Masalah ini tidak terbatas pada rekening bank. Hal yang sama bisa terjadi pada akun apa pun, juga pada saldo pegawai, aset tetap, dan persediaan barang.
 
-## Data Anda selalu aman
+## Data Anda tidak terpengaruh
 
-Tidak ada yang hilang atau tersimpan dengan keliru. Transaksi disimpan persis seperti yang Anda catat. Manager menyimpan total berjalan agar saldo langsung tampil, dan salah satu total itu melewatkan entri baru tersebut untuk tanggal-tanggal awal.
+Tidak ada yang hilang atau tersimpan dengan keliru. Transaksi disimpan persis seperti yang Anda catat. Manager menyimpan total berjalan agar saldo cepat tampil, dan salah satu total itu melewatkan entri baru tersebut untuk tanggal-tanggal awal.
 
 ## Apa yang berubah
 

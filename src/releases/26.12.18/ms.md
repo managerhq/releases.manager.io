@@ -1,7 +1,6 @@
 ---
 title: "Catatan bertarikh lampau kini muncul pada setiap tarikh"
-description: "Jika anda memasukkan transaksi yang bertarikh lebih awal daripada apa-apa yang sudah ada dalam sesuatu akaun, baki bagi tarikh-tarikh di antaranya mungkin tidak mengambil kira transaksi itu. Kini baki betul pada setiap tarikh."
-sourceHash: "705c55d47e04"
+description: "Jika anda memasukkan transaksi yang bertarikh lebih awal daripada apa-apa yang sudah ada dalam sesuatu akaun, baki bagi tarikh-tarikh di antaranya mungkin tidak mengambil kira transaksi itu. Kini baki tersebut mengambil kira transaksi itu."
 strings:
   "1 March": "1 Mac"
   "10 January": "10 Januari"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "Tunjukkan baki pada"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "Tarikh ini sebelum 1 Mac, yang dahulunya hari pertama akaun tersebut. Manager bertindak seolah-olah tiada apa-apa yang mungkin berlaku seawal itu lalu meninggalkan sewa Januari."
   "Transaction": "Transaksi"
+sourceHash: "278fc2e343c7"
 ---
 Satu pembetulan dalam keluaran ini, untuk situasi yang jarang berlaku apabila Manager memaparkan baki yang tertinggal satu transaksi yang telah anda masukkan.
 
@@ -49,9 +49,9 @@ Hanya jika anda memasukkan sesuatu yang bertarikh *sebelum* transaksi terawal ya
 
 Ia tidak terhad kepada akaun bank. Perkara yang sama boleh berlaku pada mana-mana akaun, dan pada baki pekerja, aset tetap dan butiran inventori.
 
-## Data anda sentiasa selamat
+## Data anda tidak terjejas
 
-Tiada apa-apa yang hilang atau disimpan secara salah. Transaksi itu disimpan tepat seperti yang anda masukkan. Manager menyimpan jumlah berjalan supaya baki muncul serta-merta, dan salah satu jumlah itu terlepas pandang catatan baharu tersebut bagi tarikh-tarikh awal.
+Tiada apa-apa yang hilang atau disimpan secara salah. Transaksi itu disimpan tepat seperti yang anda masukkan. Manager menyimpan jumlah berjalan supaya baki muncul dengan cepat, dan salah satu jumlah itu terlepas pandang catatan baharu tersebut bagi tarikh-tarikh awal.
 
 ## Apa yang berubah
 

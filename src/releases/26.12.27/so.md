@@ -1,7 +1,6 @@
 ---
-title: "Weligaa ha lumin raadka alaab dhaqaaqday qaansheegta ka hor"
+title: "Alaabta dhaqaaqday qaansheegta ka hor waxay heshay tiirar u gaar ah"
 description: "Laba tiir oo cusub ayaa muujinaya waxa aad gaarsiisay ee aadan weli qaansheeg ka samayn, iyo waxa aad heshay ee aan weli qaansheeg lagaaga soo dirin. Amarradu waxay helayaan hal xaalad oo cad. Tarjumaadaha 62 luqadoodna waa la nadiifiyey."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kursi (shay kayd)"
   "10 hours of consulting": "10 saacadood oo la-talin ah"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Dhammaystiran"
   "Cancelled": "La xiray"
   "Delivered": "Gaanacsiyey"
+sourceHash: "0f3c444257a7"
 ---
 Nolosha dhabta ah, alaabtu inta badan way dhaqaaqdaa ka hor waraaqaha. Maanta ayaad macmiil kuraas u dhiibaysaa, qaansheegtana waxaad samaynaysaa dhammaadka bisha. Iibiye ayaa baalad kuu soo dejinaya, qaansheegtiisuna toddobaad ka dib ayay soo raacaysaa.
 
-Manager mar kasta si sax ah ayuu tan u diiwaangelin jiray. Waxa uusan si fiican u samayn jirin waxay ahayd inuu *muujiyo*. Nuqulkani taas ayuu saxayaa.
+Manager horeyba si sax ah ayuu tan u diiwaangelin jiray. Waxa uusan si fiican u samayn jirin waxay ahayd inuu *muujiyo*. Nuqulkani taas ayuu saxayaa.
 
 ## Laba tiir oo cusub oo loogu talagalay alaabta aan qaansheeg lahayn
 
@@ -71,7 +71,7 @@ Manager mar kasta si sax ah ayuu tan u diiwaangelin jiray. Waxa uusan si fiican 
 
 Ku shid `Edit columns`. Riix tiro kasta si aad u aragto macaamiisha, iibiyeyaasha iyo shayada ka dambeeya, mar kalena riix si aad u furto dukumentiyada laftooda.
 
-**Sababta ay tani u wanaagsan tahay:** kuwani waa alaabta saxda ah ee la illoobo. Kayd baxay qaansheeg la'aan waa lacag aadan weli dalban. Kayd yimid qaansheeg la'aan waa biil soo socda. Hadda mid kastaa wuxuu leeyahay tiro aad jalleeci karto, iyo liis aad mid mid u dhammayn karto.
+**Sababta ay tani u wanaagsan tahay:** kuwani waa alaabta ay fududahay in la illoobo. Kayd baxay qaansheeg la'aan waa lacag aadan weli dalban. Kayd yimid qaansheeg la'aan waa biil soo socda. Hadda mid kastaa wuxuu leeyahay tiro aad jalleeci karto, iyo liis aad mid mid u dhammayn karto.
 
 ## Waxa weli lagugu leeyahay mar dambe ma qarsoona
 
@@ -119,7 +119,7 @@ Farqiga adigu isu arag:
 
 <div data-widget="order-status"></div>
 
-Amar alaab ah wuxuu noqdaa `Completed` isla marka shay kasta oo ku jira qaansheeg laga sameeyo *ama* la gaarsiiyo, midkii soo horreeya. Taasi waxay u muuqan kartaa goor hore, laakiin waa ula kac. Amarku waa ballan. Markaad qaansheeg samayso ama gaarsiiso, ballantii waxay noqotay wax dhab ah, Manager-na wuu kuu sii raacayaa isagoo macmiilka hoos geynaya: `Qty to deliver` haddii aad qaansheegta ku horraysiisay, `Qty to invoice` haddii aad gaarsiinta ku horraysiisay. Waxba dhexda kama lumaan.
+Amar alaab ah wuxuu noqdaa `Completed` isla marka shay kasta oo ku jira qaansheeg laga sameeyo *ama* la gaarsiiyo, midkii soo horreeya. Taasi waxay u muuqan kartaa goor hore, laakiin waa ula kac. Amarku waa ballan. Markaad qaansheeg samayso ama gaarsiiso, ballantii waxay noqotay wax dhab ah, Manager-na wuu kuu sii raacayaa isagoo macmiilka hoos geynaya: `Qty to deliver` haddii aad qaansheegta ku horraysiisay, `Qty to invoice` haddii aad gaarsiinta ku horraysiisay. Si kastaba, way sii muuqanaysaa.
 
 ::: action
 Haddii aad kaydisay weydiin horumarsan oo raadinaysa amarro leh xaaladdii hore ee `Delivered`, fur oo hubi inay weli muujinayso waxa aad filayso.
@@ -133,4 +133,4 @@ Manager waxaa tarjuma mutadawiciin adduunka oo dhan jooga. Sannadihii la soo dha
 
 Waxaan soo marnay dhammaan 62-da luqadood, kuwaasna waan nadiifinnay. Wax erey ah lama beddelin. Meesha summad ay ku dhacday luqad khaldan, waxaa lagu muujinayaa Ingiriisi ilaa tarjumaan uu buuxiyo. Summadda cusub ee `Qty awaiting invoice` iyaduna hadda waa Ingiriisi.
 
-Wixii hadda ka dambeeya, hubin otomaatig ah ayaa ka hortagaysa in iinta noocan ahi ay mar kale soo gasho nuqul la sii daayo.
+Hubin otomaatig ah ayaa hadda raadisa iinta noocan ah mar kasta oo nuqul cusub oo Manager ah la diyaariyo.

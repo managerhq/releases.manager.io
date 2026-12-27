@@ -1,7 +1,6 @@
 ---
 title: "补录的早期交易，现在每个日期都能看到"
-description: "如果您录入的交易日期早于某个账户中已有的所有交易，那么两者之间各日期的余额可能会漏掉它。现在，每个日期的余额都是正确的。"
-sourceHash: "705c55d47e04"
+description: "如果您录入的交易日期早于某个账户中已有的所有交易，那么两者之间各日期的余额可能会漏掉它。现在，这些余额会把它算进去。"
 strings:
   "1 March": "3月1日"
   "10 January": "1月10日"
@@ -23,6 +22,7 @@ strings:
   "Show the balance as at": "显示截至该日的余额"
   "This date is before 1 March, which used to be the account's first day. Manager acted as if nothing could have happened that early and left the January rent out.": "这个日期早于 3月1日，而 3月1日原本是这个账户的第一天。Manager 当时以为那么早不可能发生任何事，于是漏掉了 1 月的租金。"
   "Transaction": "交易"
+sourceHash: "278fc2e343c7"
 ---
 这个版本只有一项修复，针对一种少见的情况：Manager 显示的余额漏掉了您已经录入的一笔交易。
 
@@ -49,9 +49,9 @@ strings:
 
 这并不限于银行账户。任何账户都可能出现同样的情况，员工、固定资产和库存物品的余额也是如此。
 
-## 您的数据始终是安全的
+## 您的数据没有受到影响
 
-没有任何数据丢失或存错。交易完全按照您录入的样子保存着。Manager 会保留累计总数，好让余额瞬间显示出来，而其中一个总数在较早的日期上漏算了这笔新录入的交易。
+没有任何数据丢失或存错。交易完全按照您录入的样子保存着。Manager 会保留累计总数，好让余额很快显示出来，而其中一个总数在较早的日期上漏算了这笔新录入的交易。
 
 ## 改了什么
 

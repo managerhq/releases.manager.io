@@ -1,7 +1,6 @@
 ---
-title: "Nikada ne gubite iz vida robu koja je krenula pre fakture"
+title: "Roba koja je krenula pre fakture dobija svoje kolone"
 description: "Dve nove kolone pokazuju šta ste isporučili, a još niste fakturisali, i šta ste primili, a još vam nije fakturisano. Predračuni i narudžbenice dobijaju jedan jasan Status. A prevodi na 62 jezika su dovedeni u red."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolica (stavka zaliha)"
   "10 hours of consulting": "10 sati konsultacija"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Završeno"
   "Cancelled": "Otkazano"
   "Delivered": "Isporučeno"
+sourceHash: "0f3c444257a7"
 ---
 U stvarnom životu roba često krene pre papira. Danas kupcu predate stolice, a fakturu izdate na kraju meseca. Dobavljač istovari paletu, a njegova faktura stigne nedelju dana kasnije.
 
-Manager je ovo oduvek ispravno evidentirao. Ono što nije radio dobro bilo je da to *prikaže*. Ova verzija to ispravlja.
+Manager je ovo i do sada ispravno evidentirao. Ono što nije radio dobro bilo je da to *prikaže*. Ova verzija to ispravlja.
 
 ## Dve nove kolone za robu bez fakture
 
@@ -70,7 +70,7 @@ Manager je ovo oduvek ispravno evidentirao. Ono što nije radio dobro bilo je da
 
 Uključite ih pomoću opcije `Edit columns`. Kliknite na bilo koji broj da vidite koji kupci, dobavljači i stavke stoje iza njega, pa kliknite ponovo da otvorite same dokumente.
 
-**Zašto je ovo bolje:** upravo se ova roba zaboravlja. Zalihe koje su otišle bez fakture su novac koji niste zatražili. Zalihe koje su stigle bez fakture su račun koji je na putu. Sada za svaku postoji broj koji vidite jednim pogledom i spisak koji možete redom da rešavate.
+**Zašto je ovo bolje:** ovu robu je lako zaboraviti. Zalihe koje su otišle bez fakture su novac koji niste zatražili. Zalihe koje su stigle bez fakture su račun koji je na putu. Sada za svaku postoji broj koji vidite jednim pogledom i spisak koji možete redom da rešavate.
 
 ## Ono što još dugujete više nije skriveno
 
@@ -118,7 +118,7 @@ Uverite se sami u razliku:
 
 <div data-widget="order-status"></div>
 
-Predračun za robu dobija status `Completed` čim je svaka stavka na njemu fakturisana *ili* isporučena, šta god bude prvo. To može da zvuči prerano, ali je namerno. Predračun je obećanje. Kada fakturišete ili isporučite, obećanje je postalo nešto stvarno, i Manager ga nastavlja da prati za vas kod kupca: u koloni `Qty to deliver` ako ste prvo fakturisali, u koloni `Qty to invoice` ako ste prvo isporučili. Ništa ne ostaje nepokriveno.
+Predračun za robu dobija status `Completed` čim je svaka stavka na njemu fakturisana *ili* isporučena, šta god bude prvo. To može da zvuči prerano, ali je namerno. Predračun je obećanje. Kada fakturišete ili isporučite, obećanje je postalo nešto stvarno, i Manager ga nastavlja da prati za vas kod kupca: u koloni `Qty to deliver` ako ste prvo fakturisali, u koloni `Qty to invoice` ako ste prvo isporučili. U oba slučaja ostaje na vidiku.
 
 ::: action
 Ako ste sačuvali napredni upit koji traži predračune ili narudžbenice sa starim statusom `Delivered`, otvorite ga i proverite da li i dalje prikazuje ono što očekujete.
@@ -132,4 +132,4 @@ Manager prevode volonteri širom sveta. Tokom godina nakupile su se sitne mane: 
 
 Prošli smo kroz sva 62 jezika i to počistili. Nijedna formulacija nije promenjena. Tamo gde je natpis završio u pogrešnom jeziku, prikazuje se na engleskom dok ga prevodilac ne popuni. Novi natpis `Qty awaiting invoice` takođe je za sada na engleskom.
 
-Od sada automatska provera sprečava da ovakve mane ponovo uđu u neku verziju.
+Automatska provera sada traži ovakve mane kad god se sastavlja nova verzija Managera.

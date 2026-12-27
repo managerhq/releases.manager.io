@@ -1,7 +1,6 @@
 ---
-title: "Nekad nepazaudējiet no redzesloka preces, kas izkustējās pirms rēķina"
+title: "Precēm, kas izkustējās pirms rēķina, ir savas kolonnas"
 description: "Divas jaunas kolonnas parāda, ko esat piegādājis, bet vēl neesat iekļāvis rēķinā, un ko esat saņēmis, bet par ko rēķins jums vēl nav izrakstīts. Pasūtījumiem ir viens skaidrs statuss. Un tulkojumi 62 valodās ir sakārtoti."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 krēsli (inventāra vienība)"
   "10 hours of consulting": "10 konsultāciju stundas"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Pabeigts"
   "Cancelled": "Atcelts"
   "Delivered": "Piegādāts"
+sourceHash: "0f3c444257a7"
 ---
 Dzīvē preces bieži izkustas ātrāk nekā dokumenti. Šodien jūs nododat klientam krēslus, bet rēķinu izrakstāt mēneša beigās. Piegādātājs atved paleti, un viņa rēķins pienāk nedēļu vēlāk.
 
-Manager to vienmēr ir uzskaitījis pareizi. Taču tam ne visai labi izdevās to *parādīt*. Šis laidiens to labo.
+Manager to jau iepriekš uzskaitīja pareizi. Taču tam ne visai labi izdevās to *parādīt*. Šis laidiens to labo.
 
 ## Divas jaunas kolonnas precēm bez rēķina
 
@@ -71,7 +71,7 @@ Manager to vienmēr ir uzskaitījis pareizi. Taču tam ne visai labi izdevās to
 
 Ieslēdziet tās ar pogu `Edit columns`. Noklikšķiniet uz jebkura skaitļa, lai redzētu, kuri klienti, piegādātāji un preces aiz tā slēpjas, un noklikšķiniet vēlreiz, lai atvērtu pašus dokumentus.
 
-**Kāpēc tā ir labāk:** tieši šīs preces mēdz aizmirsties. Krājumi, kas aizgājuši bez rēķina, ir nauda, kuru vēl neesat pieprasījis. Krājumi, kas pienākuši bez rēķina, ir rēķins, kas jau ir ceļā. Tagad katram ir skaitlis, kuram varat uzmest aci, un saraksts, kuram varat iziet cauri.
+**Kāpēc tā ir labāk:** šīs ir preces, kuras ir viegli aizmirst. Krājumi, kas aizgājuši bez rēķina, ir nauda, kuru vēl neesat pieprasījis. Krājumi, kas pienākuši bez rēķina, ir rēķins, kas jau ir ceļā. Tagad katram ir skaitlis, kuram varat uzmest aci, un saraksts, kuram varat iziet cauri.
 
 ## Tas, ko vēl esat parādā, vairs nav paslēpts
 
@@ -119,7 +119,7 @@ Paskatieties atšķirību paši:
 
 <div data-widget="order-status"></div>
 
-Preču pasūtījums iegūst statusu `Completed`, tiklīdz katrai precei tajā ir izrakstīts rēķins *vai* tā ir piegādāta, atkarībā no tā, kas notiek vispirms. Tas var šķist par agru, taču tā ir darīts ar nolūku. Pasūtījums ir solījums. Kad izrakstāt rēķinu vai piegādājat, solījums ir kļuvis par kaut ko īstu, un Manager turpina tam sekot jūsu vietā pie klienta: kolonnā `Qty to deliver`, ja vispirms izrakstījāt rēķinu, vai kolonnā `Qty to invoice`, ja vispirms piegādājāt. Nekas nepaliek nepamanīts.
+Preču pasūtījums iegūst statusu `Completed`, tiklīdz katrai precei tajā ir izrakstīts rēķins *vai* tā ir piegādāta, atkarībā no tā, kas notiek vispirms. Tas var šķist par agru, taču tā ir darīts ar nolūku. Pasūtījums ir solījums. Kad izrakstāt rēķinu vai piegādājat, solījums ir kļuvis par kaut ko īstu, un Manager turpina tam sekot jūsu vietā pie klienta: kolonnā `Qty to deliver`, ja vispirms izrakstījāt rēķinu, vai kolonnā `Qty to invoice`, ja vispirms piegādājāt. Abos gadījumos tas paliek redzams.
 
 ::: action
 Ja esat saglabājis izvērsto vaicājumu, kas meklē pasūtījumus ar veco statusu `Delivered`, atveriet to un pārbaudiet, vai tas joprojām rāda to, ko gaidāt.
@@ -133,4 +133,4 @@ Manager tulko brīvprātīgie visā pasaulē. Gadu gaitā bija sakrājušās sī
 
 Mēs izgājām cauri visām 62 valodām un to sakārtojām. Neviens formulējums netika mainīts. Ja nosaukums bija nonācis nepareizā valodā, tas tiek rādīts angliski, līdz tulkotājs to aizpilda. Arī jaunais nosaukums `Qty awaiting invoice` pagaidām ir angliski.
 
-Turpmāk automātiska pārbaude neļaus šādām nepilnībām vēlreiz iekļūt laidienā.
+Tagad automātiska pārbaude meklē šādas nepilnības ikreiz, kad tiek sagatavota jauna Manager versija.

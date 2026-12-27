@@ -1,7 +1,6 @@
 ---
-title: "Turvallisempi kirjautuminen ja Manager, joka pysyy nopeana kuormituksessakin"
-description: "Uloskirjautuminen ja salasanan vaihtaminen ulottuvat nyt jokaiseen laitteeseen, jolla olet kirjautuneena. Ja kun toinen ohjelma lähettää Managerille pyyntöjä tulvimalla, Manageria käyttävien ihmisten ei enää tarvitse odottaa."
-sourceHash: "61c35f61ac2b"
+title: "Turvallisempi kirjautuminen, ja kiireiset ohjelmat hidastavat Manageria vähemmän"
+description: "Uloskirjautuminen ja salasanan vaihtaminen ulottuvat nyt jokaiseen laitteeseen, jolla olet kirjautuneena. Ja kun toinen ohjelma lähettää Managerille pyyntöjä tulvimalla, nuo pyynnöt odottavat nyt vuoroaan, joten Manageria käyttävät ihmiset joutuvat odottamaan vähemmän."
 strings:
   "A copy of the laptop's login": "Kopio kannettavan kirjautumisesta"
   "Before": "Ennen"
@@ -25,10 +24,11 @@ strings:
   "You are logged in on three devices": "Olet kirjautuneena kolmella laitteella"
 labels:
   "Logout": "Kirjaudu ulos"
+sourceHash: "3e71089c334a"
 ---
-Kolme parannusta yrityksille, jotka käyttävät Manageria verkossa: pilviversiota ja palvelinversiota. Kaksi niistä tekee kirjautumisestasi turvallisempaa. Kolmas pitää Managerin nopeana ihmisille silloinkin, kun muut ohjelmat kuormittavat sitä.
+Kolme parannusta yrityksille, jotka käyttävät Manageria verkossa: pilviversiota ja palvelinversiota. Kaksi niistä tekee kirjautumisestasi turvallisempaa. Kolmannen ansiosta ihmiset joutuvat odottamaan vähemmän silloin, kun muut ohjelmat kuormittavat Manageria.
 
-## Salasanan vaihtaminen suojaa jokaisen laitteen
+## Salasanan vaihtaminen kirjaa muut laitteesi ulos
 
 Yleensä salasana vaihdetaan, koska epäillään jonkun muun tietävän sen. Tähän asti vaihtaminen ei vaikuttanut mitenkään niihin, jotka olivat jo kirjautuneina. He yksinkertaisesti pysyivät sisällä.
 
@@ -56,14 +56,14 @@ Mitään ei tarvitse määrittää. Varaudu vain siihen, että salasanan vaihtam
 
 Aiemmin selain unohti, että olit kirjautuneena, mutta Manager olisi yhä hyväksynyt saman kirjautumisen, jos joku olisi onnistunut kopioimaan sen. Se vaati vaivaa ja pahoja aikeita, mutta jaetulla tai lainatulla tietokoneella juuri sen haluat sulkea pois. Nyt se on suljettu pois: kun kirjaudut ulos, kyseinen kirjautuminen päättyy kaikkialla.
 
-## Manager pysyy nopeana, kun muilla ohjelmilla on kiire
+## Kiireiset ohjelmat hidastavat Manageria vähemmän
 
 Moni yritys yhdistää Manageriin muita ohjelmia: verkkokaupan, joka luo laskuja, tai skriptin, joka tuo pankkitapahtumat yön aikana. Tällaiset ohjelmat voivat lähettää pyyntöjä paljon nopeammin kuin ihminen ehtii napsauttaa.
 
-Kaksi asiaa muuttui, jotta Managerissa työskentelevät ihmiset eivät huomaa sitä:
+Kaksi asiaa muuttui, jotta Managerissa työskentelevät ihmiset huomaavat sitä vähemmän:
 
-- **Ohjelmien pyynnöt odottavat vuoroaan.** Kun ohjelma lähettää enemmän pyyntöjä kuin palvelin pystyy käsittelemään kerralla, ylimääräiset pyynnöt odottavat lyhyessä jonossa. Ohjelma vain saa vastauksensa hieman myöhemmin. Manageria selaimessa käyttävät ihmiset eivät koskaan odota tuossa jonossa.
-- **Ohjelmat tunnistetaan nopeammin.** Salasanan tarkistaminen on tarkoituksella hidasta, jotta arvaaminen olisi toivotonta. Ennen ohjelma kävi tämän tarkistuksen läpi jokaisella pyynnöllä. Nyt Manager muistaa ohjelman, jonka se on jo päästänyt sisään, joten tarkistus tehdään kerran. Väärät salasanat tarkistetaan edelleen kokonaan, joka kerta.
+- **Ohjelmien pyynnöt odottavat vuoroaan.** Kun ohjelma lähettää enemmän pyyntöjä kuin palvelin pystyy käsittelemään kerralla, ylimääräiset pyynnöt odottavat lyhyessä jonossa. Ohjelma vain saa vastauksensa hieman myöhemmin. Manageria selaimessa käyttävät ihmiset eivät odota tuossa jonossa.
+- **Ohjelmat tunnistetaan nopeammin.** Salasanan tarkistaminen on tarkoituksella hidasta, jotta salasanaa arvaamaan pyrkivä joutuisi etenemään hitaasti. Ennen ohjelma kävi tämän tarkistuksen läpi jokaisella pyynnöllä. Nyt Manager muistaa ohjelman, jonka se on jo päästänyt sisään, joten tarkistus tehdään kerran. Väärät salasanat tarkistetaan edelleen kokonaan, joka kerta.
 
 **Miksi tällä on merkitystä:** yöllinen tuonti tai vilkas integraatio ei saa koskaan olla syy siihen, että näyttösi tuntuu hitaalta.
 

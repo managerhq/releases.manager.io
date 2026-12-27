@@ -1,7 +1,6 @@
 ---
-title: "Không bao giờ để sót hàng đã đi trước hóa đơn"
+title: "Hàng đã đi trước hóa đơn có cột riêng"
 description: "Hai cột mới cho thấy những gì bạn đã giao nhưng chưa lập hóa đơn, và những gì bạn đã nhận nhưng chưa được lập hóa đơn. Các đơn hàng có một Tình trạng rõ ràng duy nhất. Và bản dịch của 62 ngôn ngữ đã được dọn dẹp gọn gàng."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chiếc ghế (một mục hàng tồn kho)"
   "10 hours of consulting": "10 giờ tư vấn"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Đã hoàn thành"
   "Cancelled": "Đã hủy"
   "Delivered": "Giao hàng"
+sourceHash: "0f3c444257a7"
 ---
 Ngoài đời thực, hàng hóa thường đi trước giấy tờ. Hôm nay bạn trao ghế cho khách hàng và đến cuối tháng mới lập hóa đơn. Một nhà cung cấp thả xuống một pallet hàng và hóa đơn của họ đến sau đó một tuần.
 
-Manager vẫn luôn ghi nhận việc này chính xác. Điều nó chưa làm tốt là *hiển thị* việc đó. Bản phát hành này khắc phục điều ấy.
+Manager vốn đã ghi nhận việc này chính xác. Điều nó chưa làm tốt là *hiển thị* việc đó. Bản phát hành này khắc phục điều ấy.
 
 ## Hai cột mới cho hàng chưa có hóa đơn
 
@@ -71,7 +71,7 @@ Manager vẫn luôn ghi nhận việc này chính xác. Điều nó chưa làm t
 
 Bật chúng lên bằng `Edit columns`. Bấm vào bất kỳ con số nào để xem những khách hàng, nhà cung cấp và mặt hàng nào đứng sau nó, rồi bấm lần nữa để mở chính các chứng từ.
 
-**Vì sao như vậy tốt hơn:** đây chính là những hàng hóa hay bị quên. Hàng đã rời kho mà không có hóa đơn là tiền bạn chưa đòi. Hàng đã về mà không có hóa đơn là một khoản phải trả đang trên đường tới. Giờ mỗi thứ có một con số để bạn liếc qua, và một danh sách để bạn xử lý lần lượt.
+**Vì sao như vậy tốt hơn:** đây là những hàng hóa dễ bị quên. Hàng đã rời kho mà không có hóa đơn là tiền bạn chưa đòi. Hàng đã về mà không có hóa đơn là một khoản phải trả đang trên đường tới. Giờ mỗi thứ có một con số để bạn liếc qua, và một danh sách để bạn xử lý lần lượt.
 
 ## Những gì bạn còn nợ không còn bị che khuất
 
@@ -119,7 +119,7 @@ Hãy tự mình xem sự khác biệt:
 
 <div data-widget="order-status"></div>
 
-Một đơn hàng hóa là `Completed` ngay khi mỗi mặt hàng trên đó được lập hóa đơn *hoặc* được giao, tùy việc nào đến trước. Nghe có vẻ sớm, nhưng đó là chủ ý. Một đơn hàng là một lời hứa. Một khi bạn lập hóa đơn hoặc giao hàng, lời hứa đã trở thành điều có thật, và Manager tiếp tục theo dõi nó giúp bạn ở phần khách hàng: trong `Qty to deliver` nếu bạn lập hóa đơn trước, trong `Qty to invoice` nếu bạn giao hàng trước. Không có gì bị lọt mất.
+Một đơn hàng hóa là `Completed` ngay khi mỗi mặt hàng trên đó được lập hóa đơn *hoặc* được giao, tùy việc nào đến trước. Nghe có vẻ sớm, nhưng đó là chủ ý. Một đơn hàng là một lời hứa. Một khi bạn lập hóa đơn hoặc giao hàng, lời hứa đã trở thành điều có thật, và Manager tiếp tục theo dõi nó giúp bạn ở phần khách hàng: trong `Qty to deliver` nếu bạn lập hóa đơn trước, trong `Qty to invoice` nếu bạn giao hàng trước. Dù theo cách nào, nó vẫn nằm trong tầm mắt.
 
 ::: action
 Nếu bạn đã lưu một truy vấn nâng cao tìm các đơn hàng có tình trạng cũ `Delivered`, hãy mở nó ra và kiểm tra xem nó có còn hiển thị đúng điều bạn mong đợi không.
@@ -133,4 +133,4 @@ Manager được dịch bởi các tình nguyện viên trên khắp thế giớ
 
 Chúng tôi đã rà qua toàn bộ 62 ngôn ngữ và dọn sạch những chỗ này. Không có cách diễn đạt nào bị thay đổi. Ở những chỗ một nhãn đã rơi nhầm sang ngôn ngữ khác, nó được hiển thị bằng tiếng Anh cho đến khi có người dịch điền vào. Nhãn mới `Qty awaiting invoice` hiện cũng tạm thời bằng tiếng Anh.
 
-Từ nay về sau, một bước kiểm tra tự động sẽ ngăn những vết gợn như thế này lọt vào một bản phát hành lần nữa.
+Giờ đây, một bước kiểm tra tự động sẽ tìm những vết gợn như thế này mỗi khi một phiên bản Manager mới được chuẩn bị.

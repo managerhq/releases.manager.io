@@ -1,7 +1,6 @@
 ---
-title: "Misstu aldrei sjónar á vörum sem fóru af stað á undan reikningnum"
+title: "Vörur sem fóru af stað á undan reikningnum fá sína eigin dálka"
 description: "Tveir nýir dálkar sýna hvað þú hefur afhent en ekki enn reikningsfært, og hvað þú hefur tekið við en ekki enn fengið reikning fyrir. Pantanir fá eina skýra stöðu. Og tekið var til í þýðingunum á 62 tungumálum."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stólar (birgðavara)"
   "10 hours of consulting": "10 klukkustundir af ráðgjöf"
@@ -57,10 +56,11 @@ labels:
   "Completed": "Lokið"
   "Cancelled": "Hætt við"
   "Delivered": "Afhent"
+sourceHash: "0f3c444257a7"
 ---
 Í raunveruleikanum fara vörur oft af stað á undan pappírunum. Þú afhendir viðskiptamanni stóla í dag og reikningsfærir í lok mánaðarins. Birgir skilar af sér vörubretti og reikningurinn hans kemur viku seinna.
 
-Manager hefur alltaf skráð þetta rétt. Það sem gekk síður var að *sýna* það. Þessi útgáfa bætir úr því.
+Manager skráði þetta nú þegar rétt. Það sem gekk síður var að *sýna* það. Þessi útgáfa bætir úr því.
 
 ## Tveir nýir dálkar fyrir vörur án reiknings
 
@@ -71,7 +71,7 @@ Manager hefur alltaf skráð þetta rétt. Það sem gekk síður var að *sýna
 
 Kveiktu á þeim með `Edit columns`. Smelltu á hvaða tölu sem er til að sjá hvaða viðskiptamenn, birgjar og vörur standa á bak við hana, og smelltu aftur til að opna sjálf skjölin.
 
-**Af hverju þetta er betra:** þetta eru einmitt vörurnar sem gleymast. Vörur sem fóru út án reiknings eru peningar sem þú hefur ekki beðið um. Vörur sem komu inn án reiknings eru reikningur á leiðinni. Nú á hvort um sig sína tölu sem þú getur litið á í fljótu bragði og lista sem þú getur unnið þig í gegnum.
+**Af hverju þetta er betra:** þetta eru vörurnar sem auðvelt er að gleyma. Vörur sem fóru út án reiknings eru peningar sem þú hefur ekki beðið um. Vörur sem komu inn án reiknings eru reikningur á leiðinni. Nú á hvort um sig sína tölu sem þú getur litið á í fljótu bragði og lista sem þú getur unnið þig í gegnum.
 
 ## Það sem þú átt enn eftir að afhenda er ekki lengur falið
 
@@ -119,7 +119,7 @@ Sjáðu muninn með eigin augum:
 
 <div data-widget="order-status"></div>
 
-Pöntun á vörum fær stöðuna `Completed` um leið og hver vara á henni er reikningsfærð *eða* afhent, hvort sem gerist á undan. Það kann að hljóma snemmt en er með ráðum gert. Pöntun er loforð. Um leið og þú reikningsfærir eða afhendir er loforðið orðið að einhverju raunverulegu, og Manager heldur áfram að fylgjast með því fyrir þig undir viðskiptamanninum: í dálkinum `Qty to deliver` ef þú reikningsfærðir fyrst, í dálkinum `Qty to invoice` ef þú afhentir fyrst. Ekkert fellur milli skips og bryggju.
+Pöntun á vörum fær stöðuna `Completed` um leið og hver vara á henni er reikningsfærð *eða* afhent, hvort sem gerist á undan. Það kann að hljóma snemmt en er með ráðum gert. Pöntun er loforð. Um leið og þú reikningsfærir eða afhendir er loforðið orðið að einhverju raunverulegu, og Manager heldur áfram að fylgjast með því fyrir þig undir viðskiptamanninum: í dálkinum `Qty to deliver` ef þú reikningsfærðir fyrst, í dálkinum `Qty to invoice` ef þú afhentir fyrst. Í báðum tilvikum er það áfram sýnilegt.
 
 ::: action
 Ef þú vistaðir síu sem leitar að pöntunum með gömlu stöðuna `Delivered` skaltu opna hana og ganga úr skugga um að hún sýni enn það sem þú býst við.
@@ -133,4 +133,4 @@ Manager er þýtt af sjálfboðaliðum um allan heim. Með árunum höfðu smáv
 
 Við fórum í gegnum öll 62 tungumálin og hreinsuðum þetta upp. Engu orðalagi var breytt. Þar sem heiti hafði lent í röngu tungumáli er það sýnt á ensku þar til þýðandi fyllir það út. Nýja heitið `Qty awaiting invoice` er líka á ensku í bili.
 
-Héðan í frá kemur sjálfvirk athugun í veg fyrir að hnökrar af þessu tagi rati aftur inn í útgáfu.
+Sjálfvirk athugun leitar nú að hnökrum af þessu tagi í hvert sinn sem ný útgáfa af Manager er sett saman.

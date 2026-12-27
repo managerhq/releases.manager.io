@@ -1,12 +1,12 @@
 ---
-title: "Os permisos dos usuarios son agora a proba de todo"
-description: "Unha actualización de seguridade para as empresas con máis dun usuario. Os límites que vostede fixa para cada usuario compróbanse agora dúas veces, sempre, chegue como chegue unha petición a Manager."
-sourceHash: "93a2a8faa6e4"
+title: "Os permisos dos usuarios aplícanse agora en máis sitios"
+description: "Unha actualización de seguridade para as empresas con máis dun usuario. En varios sitios, Manager fiábase de non ofrecerlle a un usuario o que non ten permitido facer. Agora volve comprobar os límites que vostede fixou cando chega a petición."
 labels:
   "Delete": "Borrar"
   "Users": "Usuarios"
+sourceHash: "097f54acedef"
 ---
-Se comparte Manager co seu persoal ou cun contable, vostede decide o que pode ver e facer cada persoa. Esta versión asegura que eses límites se cumpran en todas as situacións, non só nas pantallas que a xente usa normalmente.
+Se comparte Manager co seu persoal ou cun contable, vostede decide o que pode ver e facer cada persoa. Esta versión pecha varios ocos nos que eses límites se cumprían nas pantallas que a xente usa normalmente, pero non fronte a unha petición enviada directamente a Manager.
 
 Nada se ve distinto despois de actualizar, e ninguén perde o acceso que se lle deu.
 
@@ -20,14 +20,14 @@ Cando un usuario non ten permiso para facer algo, Manager non llo ofrece: falta 
 
 Pero unha persoa decidida e con certa habilidade técnica non ten por que usar os botóns. Podía enviarlle a Manager unha petición que nunca se lle ofreceu. En varios sitios, Manager fiábase de que faltaba o botón e non volvía preguntar se o usuario tiña permiso.
 
-Agora pregunta sempre. É como revisar a entrada na porta ademais de no despacho de billetes.
+Neses sitios, agora pregunta. É como revisar a entrada na porta ademais de no despacho de billetes.
 
-## O que agora se comproba sempre
+## O que agora se comproba
 
 - **Borrar.** Só poden borrar os usuarios aos que vostede lles permitiu borrar. Isto abrangue os rexistros soltos, borrar varios á vez e quitar anexos.
 - **Crear.** Un usuario que pode editar rexistros existentes, pero non crear novos, non pode crear un rexistro pola porta de atrás.
 - **Cada un no seu.** O permiso para un tipo de rexistro non se pode usar para cambiar outro tipo. Un usuario que só pode editar facturas de venta non pode chegar aos clientes, ás configuracións nin a ningunha outra cousa a través da pantalla das facturas.
-- **Ver.** As pantallas que un usuario non pode ver rexéitanse en todas as súas formas, incluídas as partes dunha páxina que Manager carga por separado.
+- **Ver.** Unha pantalla que un usuario non pode ver rexéitase agora tamén cando só se pide unha parte dela, como as partes dunha páxina que Manager carga por separado.
 - **A empresa correcta.** Un usuario só pode traballar nas empresas que vostede lle asignou.
 
 As mesmas regras valen para os tokens de acceso que usan outros programas.

@@ -1,7 +1,6 @@
 ---
-title: "Nikoli več ne izgubite pregleda nad blagom, ki je šlo na pot pred računom"
+title: "Blago, ki je šlo na pot pred računom, dobi svoja stolpca"
 description: "Dva nova stolpca pokažeta, kaj ste dostavili, a še niste zaračunali, in kaj ste prejeli, a vam še ni bilo zaračunano. Naročila dobijo en sam, jasen status. In prevode v 62 jezikih smo pospravili."
-sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolov (artikel na zalogi)"
   "10 hours of consulting": "10 ur svetovanja"
@@ -56,10 +55,11 @@ labels:
   "Completed": "Zaključen"
   "Cancelled": "Preklican"
   "Delivered": "Dostavljen"
+sourceHash: "0f3c444257a7"
 ---
 V resničnem življenju se blago pogosto premakne prej kot papirji. Stranki danes izročite stole, račun pa izdate konec meseca. Dobavitelj pripelje paleto, njegov račun pa pride teden dni pozneje.
 
-Manager je to vedno pravilno zabeležil. Ni pa tega znal dobro *pokazati*. Ta izdaja to popravlja.
+Manager je to že prej pravilno beležil. Ni pa tega znal dobro *pokazati*. Ta izdaja to popravlja.
 
 ## Dva nova stolpca za blago brez računa
 
@@ -70,7 +70,7 @@ Manager je to vedno pravilno zabeležil. Ni pa tega znal dobro *pokazati*. Ta iz
 
 Vklopite ju z ukazom `Edit columns`. Kliknite katerokoli številko in videli boste, katere stranke, dobavitelji in artikli stojijo za njo, s še enim klikom pa odprete same dokumente.
 
-**Zakaj je to bolje:** prav na to blago se najraje pozabi. Zaloga, ki je odšla brez računa, je denar, ki ga še niste zahtevali. Zaloga, ki je prišla brez računa, je račun, ki je že na poti. Zdaj ima vsako od tega svojo številko, ki jo vidite na prvi pogled, in seznam, ki ga lahko postopoma uredite.
+**Zakaj je to bolje:** na to blago se zlahka pozabi. Zaloga, ki je odšla brez računa, je denar, ki ga še niste zahtevali. Zaloga, ki je prišla brez računa, je račun, ki je že na poti. Zdaj ima vsako od tega svojo številko, ki jo vidite na prvi pogled, in seznam, ki ga lahko postopoma uredite.
 
 ## Kar še dolgujete, ni več skrito
 
@@ -118,7 +118,7 @@ Oglejte si razliko sami:
 
 <div data-widget="order-status"></div>
 
-Naročilo blaga dobi status `Completed`, takoj ko je vsaka postavka na njem zaračunana *ali* dostavljena, kar se pač zgodi prej. To se morda sliši zgodaj, vendar je namerno. Naročilo je obljuba. Ko izdate račun ali dostavite, je obljuba postala nekaj resničnega in Manager ji še naprej sledi namesto vas pri stranki: v stolpcu `Qty to deliver`, če ste najprej izdali račun, in v stolpcu `Qty to invoice`, če ste najprej dostavili. Nič se ne izmuzne.
+Naročilo blaga dobi status `Completed`, takoj ko je vsaka postavka na njem zaračunana *ali* dostavljena, kar se pač zgodi prej. To se morda sliši zgodaj, vendar je namerno. Naročilo je obljuba. Ko izdate račun ali dostavite, je obljuba postala nekaj resničnega in Manager ji še naprej sledi namesto vas pri stranki: v stolpcu `Qty to deliver`, če ste najprej izdali račun, in v stolpcu `Qty to invoice`, če ste najprej dostavili. V obeh primerih ostane na očeh.
 
 ::: action
 Če ste shranili napredno poizvedbo, ki išče naročila s starim statusom `Delivered`, jo odprite in preverite, ali še vedno prikazuje to, kar pričakujete.
@@ -132,4 +132,4 @@ Manager prevajajo prostovoljci z vsega sveta. Z leti so se nabrale drobne neprav
 
 Pregledali smo vseh 62 jezikov in to počistili. Nobeno besedilo ni bilo spremenjeno. Kjer je oznaka končala v napačnem jeziku, je prikazana v angleščini, dokler je prevajalec ne dopolni. Tudi nova oznaka `Qty awaiting invoice` je za zdaj v angleščini.
 
-Odslej samodejno preverjanje preprečuje, da bi takšne nepravilnosti še kdaj zašle v izdajo.
+Samodejno preverjanje zdaj poišče takšne nepravilnosti vsakič, ko se sestavlja nova različica Managerja.

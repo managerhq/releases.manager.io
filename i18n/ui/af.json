@@ -1,0 +1,59 @@
+{
+  "skip": "Slaan oor na inhoud",
+  "releases": "Vrystellings",
+  "allReleases": "Alle vrystellings",
+  "guides": "Gidse",
+  "forum": "Forum",
+  "feed": "Voer",
+  "download": "Aflaai",
+  "language": "Taal",
+  "operatedBy": "Bedryf deur {legalName}",
+  "sourceCode": "Bronkode",
+  "forAi": "Vir KI-agente",
+  "privacy": "Privaatheidsbeleid",
+  "older": "Ouer",
+  "newer": "Nuwer",
+  "inThisRelease": "In hierdie vrystelling",
+  "aside": "Vrystellings sê wat verander het. Lees die {guides} om te sien hoe Manager vandag werk. Vrae is welkom op die {forum}.",
+  "asideGuides": "gidse",
+  "asideForum": "forum",
+  "downloadLatest": "Laai die nuutste weergawe af",
+  "changesSince": "Elke bronkodeverandering sedert {version}",
+  "onGitHub": "Hierdie weergawe op GitHub",
+  "interactive": "Interaktief",
+  "interactiveTitle": "Het 'n voorbeeld wat jy kan probeer",
+  "translated": "Hierdie bladsy is outomaties uit Engels vertaal.",
+  "suggest": "Stel 'n verbetering voor",
+  "labelHint": "Name van knoppies, oortjies en kolomme word gewys soos hulle in Manager in hierdie taal verskyn. Hou die muis oor een om dit in Engels te sien.",
+  "tagline": "Wat in elke weergawe van Manager verander het, en hoekom.",
+  "home": {
+    "description": "Wat in elke weergawe van die rekeningkundige sagteware Manager.io verander het, en hoekom. Nuutste eerste.",
+    "title": "Wat verander het, en hoekom",
+    "intro": "Elke weergawe van Manager, nuutste eerste. Elke berig sê wat anders is nadat jy opdateer, hoekom dit beter is, en of jy enigiets moet doen.",
+    "guidesHint": "Wil jy weet hoe iets vandag werk? Die {guides} word op datum gehou met die nuutste weergawe. Hierdie webwerf is die geskiedenis.",
+    "guidesWord": "gidse"
+  },
+  "notFound": {
+    "title": "Bladsy nie gevind nie",
+    "text": "Jammer, ons kon nie die bladsy kry waarna jy soek nie."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Wenk",
+    "warning": "Versigtig",
+    "example": "Voorbeeld",
+    "action": "Wat jy moet doen"
+  },
+  "areas": {
+    "Inventory": "Voorraad",
+    "Sales orders": "Verkope Bestellings",
+    "Purchase orders": "Aankoopsbestellings",
+    "Translations": "Vertalings",
+    "Security": "Sekuriteit",
+    "Users": "Gebruikers",
+    "Business files": "Besigheidslêers",
+    "Reports": "Verslae",
+    "Balances": "Balanse",
+    "Performance": "Werkverrigting"
+  }
+}

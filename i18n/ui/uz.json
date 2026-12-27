@@ -1,0 +1,59 @@
+{
+  "skip": "Asosiy mazmunga o'tish",
+  "releases": "Relizlar",
+  "allReleases": "Barcha relizlar",
+  "guides": "Qo'llanmalar",
+  "forum": "Forum",
+  "feed": "Yangiliklar tasmasi",
+  "download": "Yuklab olish",
+  "language": "Til",
+  "operatedBy": "{legalName} tomonidan boshqariladi",
+  "sourceCode": "Manba kodi",
+  "forAi": "AI agentlari uchun",
+  "privacy": "Maxfiylik siyosati",
+  "older": "Eskiroq",
+  "newer": "Yangiroq",
+  "inThisRelease": "Ushbu relizda",
+  "aside": "Relizlar nima o'zgarganini aytib beradi. Manager bugun qanday ishlashini bilish uchun {guides} o'qing. Savollaringizni {forum} kutib qolamiz.",
+  "asideGuides": "qo'llanmalarni",
+  "asideForum": "forumda",
+  "downloadLatest": "Eng so'nggi versiyani yuklab olish",
+  "changesSince": "{version} versiyasidan beri manba kodidagi har bir o'zgarish",
+  "onGitHub": "Bu versiya GitHub'da",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Sinab ko'rish mumkin bo'lgan misoli bor",
+  "translated": "Bu sahifa ingliz tilidan avtomatik tarjima qilingan.",
+  "suggest": "Tuzatish taklif qilish",
+  "labelHint": "Tugmalar, yorliqlar va ustunlarning nomlari Manager'da shu tilda qanday ko'rinsa, shunday ko'rsatilgan. Inglizchasini ko'rish uchun kursorni nom ustiga olib boring.",
+  "tagline": "Manager'ning har bir versiyasida nima o'zgardi va nima uchun.",
+  "home": {
+    "description": "Manager.io buxgalteriya dasturining har bir versiyasida nima o'zgardi va nima uchun. Eng yangilari birinchi.",
+    "title": "Nima o'zgardi va nima uchun",
+    "intro": "Manager'ning barcha versiyalari, eng yangilari birinchi. Har bir maqola yangilaganingizdan keyin nima boshqacha bo'lishini, bu nimasi bilan yaxshiroq ekanini va biror narsa qilishingiz kerak-kerakmasligini aytib beradi.",
+    "guidesHint": "Biror narsa bugun qanday ishlashini bilmoqchimisiz? {guides} eng so'nggi versiyaga mos holda yangilab boriladi. Bu sayt esa tarixdir.",
+    "guidesWord": "Qo'llanmalar"
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "text": "Kechirasiz, siz izlayotgan sahifani topa olmadik."
+  },
+  "boxes": {
+    "note": "Eslatma",
+    "tip": "Maslahat",
+    "warning": "Ehtiyot bo'ling",
+    "example": "Misol",
+    "action": "Nima qilishingiz kerak"
+  },
+  "areas": {
+    "Inventory": "Inventar",
+    "Sales orders": "Sotish buyurtmalari",
+    "Purchase orders": "Xarid buyurtmalari",
+    "Translations": "Tarjimalar",
+    "Security": "Xavfsizlik",
+    "Users": "Foydalanuvchilar",
+    "Business files": "Biznes fayllari",
+    "Reports": "Hisobotlar",
+    "Balances": "Balanslar",
+    "Performance": "Tezkorlik"
+  }
+}

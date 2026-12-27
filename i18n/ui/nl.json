@@ -1,0 +1,59 @@
+{
+  "skip": "Naar de inhoud",
+  "releases": "Versies",
+  "allReleases": "Alle versies",
+  "guides": "Handleidingen",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Downloaden",
+  "language": "Taal",
+  "operatedBy": "Beheerd door {legalName}",
+  "sourceCode": "Broncode",
+  "forAi": "Voor AI-agents",
+  "privacy": "Privacybeleid",
+  "older": "Ouder",
+  "newer": "Nieuwer",
+  "inThisRelease": "In deze versie",
+  "aside": "De versieberichten vertellen wat er is veranderd. Wil je weten hoe Manager vandaag werkt, lees dan de {guides}. Vragen zijn welkom op het {forum}.",
+  "asideGuides": "handleidingen",
+  "asideForum": "forum",
+  "downloadLatest": "Download de nieuwste versie",
+  "changesSince": "Alle wijzigingen in de broncode sinds {version}",
+  "onGitHub": "Deze versie op GitHub",
+  "interactive": "Interactief",
+  "interactiveTitle": "Bevat een voorbeeld dat je kunt uitproberen",
+  "translated": "Deze pagina is automatisch vertaald uit het Engels.",
+  "suggest": "Stel een verbetering voor",
+  "labelHint": "Namen van knoppen, tabbladen en kolommen staan er zoals ze in deze taal in Manager verschijnen. Houd de muisaanwijzer boven een naam om die in het Engels te zien.",
+  "tagline": "Wat er in elke versie van Manager is veranderd, en waarom.",
+  "home": {
+    "description": "Wat er in elke versie van het boekhoudprogramma Manager.io is veranderd, en waarom. De nieuwste eerst.",
+    "title": "Wat er is veranderd, en waarom",
+    "intro": "Elke versie van Manager, de nieuwste eerst. Elk bericht vertelt wat er anders is nadat je hebt bijgewerkt, waarom het beter is en of je iets moet doen.",
+    "guidesHint": "Wil je weten hoe iets vandaag werkt? De {guides} worden bijgehouden voor de nieuwste versie. Deze site is de geschiedenis.",
+    "guidesWord": "handleidingen"
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "text": "Sorry, we konden de pagina die je zoekt niet vinden."
+  },
+  "boxes": {
+    "note": "Opmerking",
+    "tip": "Tip",
+    "warning": "Let op",
+    "example": "Voorbeeld",
+    "action": "Wat je moet doen"
+  },
+  "areas": {
+    "Inventory": "Voorraad",
+    "Sales orders": "Verkooporders",
+    "Purchase orders": "Inkooporders",
+    "Translations": "Vertalingen",
+    "Security": "Beveiliging",
+    "Users": "Gebruikers",
+    "Business files": "Bedrijfsbestanden",
+    "Reports": "Rapporten",
+    "Balances": "Saldi",
+    "Performance": "Prestaties"
+  }
+}

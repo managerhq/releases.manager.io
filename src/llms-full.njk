@@ -1,11 +1,16 @@
 ---
-permalink: /llms-full.txt
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}llms-full.txt"
 eleventyExcludeFromCollections: true
 ---
+{%- set language = entry.lang | language -%}
 # {{ site.name }}: all releases
 
-What changed in each published version of Manager.io accounting software, and why. Newest first. Version numbers are dates: 26.12.27 was released on 27 December 2026. Each release describes behaviour as it was when that version came out.
-{% for release in collections.releases %}
+What changed in each published version of Manager.io accounting software, and why. Newest first. Version numbers are dates: 26.12.27 was released on 27 December 2026. Each release describes behaviour as it was when that version came out. Names of buttons, tabs and columns in Manager are written in `code style`, exactly as they appear on screen in {{ language.name }}{% if entry.lang != "en" %} (releases not translated yet are included in English){% endif %}.
+{% for release in collections.releases | inLang(entry.lang) %}
 
 ---
 
@@ -16,5 +21,5 @@ Source: {{ site.url }}{{ release.url }}
 
 {{ release.data.description | safe }}
 
-{{ release.rawInput | portable | safe }}
+{{ release.rawInput | portable(release.data.lang) | safe }}
 {% endfor %}

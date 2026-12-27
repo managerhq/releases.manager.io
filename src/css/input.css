@@ -214,3 +214,23 @@ html {
 @media (prefers-reduced-motion: reduce) {
     .flash { animation: none; }
 }
+
+/* Right-to-left languages: Markdown marks number columns with text-align:right, which means "the far
+   edge". In a right-to-left table the far edge is the left. Figures themselves stay left-to-right. */
+[dir="rtl"] .release th[style*="right"],
+[dir="rtl"] .release td[style*="right"] {
+    text-align: left !important;
+}
+
+[dir="rtl"] .release td[style*="right"],
+[dir="rtl"] .widget .num {
+    direction: ltr;
+}
+
+[dir="rtl"] .widget .num {
+    text-align: left;
+}
+
+#language-menu summary::-webkit-details-marker {
+    display: none;
+}

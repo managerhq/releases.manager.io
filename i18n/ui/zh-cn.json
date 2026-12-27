@@ -1,0 +1,59 @@
+{
+  "skip": "跳到正文",
+  "releases": "版本更新",
+  "allReleases": "所有版本",
+  "guides": "指南",
+  "forum": "论坛",
+  "feed": "订阅",
+  "download": "下载",
+  "language": "语言",
+  "operatedBy": "由 {legalName} 运营",
+  "sourceCode": "源代码",
+  "forAi": "供 AI 智能体使用",
+  "privacy": "隐私政策",
+  "older": "更早",
+  "newer": "更新",
+  "inThisRelease": "本版内容",
+  "aside": "版本更新讲的是改了什么。想了解 Manager 现在如何使用，请阅读{guides}。有问题欢迎到{forum}提出。",
+  "asideGuides": "指南",
+  "asideForum": "论坛",
+  "downloadLatest": "下载最新版本",
+  "changesSince": "自 {version} 以来的所有源代码改动",
+  "onGitHub": "在 GitHub 上查看此版本",
+  "interactive": "可互动",
+  "interactiveTitle": "含有可以动手试的示例",
+  "translated": "本页由英文自动翻译而来。",
+  "suggest": "提出修改建议",
+  "labelHint": "按钮、选项卡和列的名称，按它们在 Manager 中文界面里的样子显示。把鼠标悬停在上面，可以看到英文原文。",
+  "tagline": "Manager 每个版本改了什么，以及为什么。",
+  "home": {
+    "description": "Manager.io 会计软件每个版本改了什么，以及为什么。最新的排在最前。",
+    "title": "改了什么，为什么",
+    "intro": "Manager 的每一个版本，最新的排在最前。每篇文章都会说明更新后有什么不同、为什么更好，以及您是否需要做些什么。",
+    "guidesHint": "想了解某项功能现在如何使用？{guides}会随最新版本保持更新。这个网站记录的是历史。",
+    "guidesWord": "指南"
+  },
+  "notFound": {
+    "title": "找不到页面",
+    "text": "抱歉，我们找不到您要查看的页面。"
+  },
+  "boxes": {
+    "note": "说明",
+    "tip": "提示",
+    "warning": "注意",
+    "example": "示例",
+    "action": "您需要做什么"
+  },
+  "areas": {
+    "Inventory": "库存",
+    "Sales orders": "销售订单",
+    "Purchase orders": "采购订单",
+    "Translations": "翻译",
+    "Security": "安全",
+    "Users": "用户",
+    "Business files": "企业文件",
+    "Reports": "报表",
+    "Balances": "余额",
+    "Performance": "性能"
+  }
+}

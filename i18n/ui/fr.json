@@ -1,0 +1,59 @@
+{
+  "skip": "Aller au contenu",
+  "releases": "Versions",
+  "allReleases": "Toutes les versions",
+  "guides": "Guides",
+  "forum": "Forum",
+  "feed": "Flux",
+  "download": "Télécharger",
+  "language": "Langue",
+  "operatedBy": "Exploité par {legalName}",
+  "sourceCode": "Code source",
+  "forAi": "Pour les agents IA",
+  "privacy": "Politique de confidentialité",
+  "older": "Plus anciennes",
+  "newer": "Plus récentes",
+  "inThisRelease": "Dans cette version",
+  "aside": "Les notes de version disent ce qui a changé. Pour savoir comment Manager fonctionne aujourd'hui, lisez les {guides}. Vos questions sont les bienvenues sur le {forum}.",
+  "asideGuides": "guides",
+  "asideForum": "forum",
+  "downloadLatest": "Télécharger la dernière version",
+  "changesSince": "Toutes les modifications du code source depuis {version}",
+  "onGitHub": "Cette version sur GitHub",
+  "interactive": "Interactif",
+  "interactiveTitle": "Contient un exemple à essayer",
+  "translated": "Cette page a été traduite automatiquement de l'anglais.",
+  "suggest": "Proposer une correction",
+  "labelHint": "Les noms des boutons, des onglets et des colonnes sont indiqués tels qu'ils apparaissent dans Manager dans cette langue. Survolez-en un pour le voir en anglais.",
+  "tagline": "Ce qui a changé dans chaque version de Manager, et pourquoi.",
+  "home": {
+    "description": "Ce qui a changé dans chaque version du logiciel de comptabilité Manager.io, et pourquoi. Les plus récentes d'abord.",
+    "title": "Ce qui a changé, et pourquoi",
+    "intro": "Toutes les versions de Manager, de la plus récente à la plus ancienne. Chaque article dit ce qui est différent après la mise à jour, pourquoi c'est mieux, et si vous avez quelque chose à faire.",
+    "guidesHint": "Vous cherchez comment quelque chose fonctionne aujourd'hui ? Les {guides} sont tenus à jour avec la dernière version. Ce site, lui, raconte l'historique.",
+    "guidesWord": "guides"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Désolé, nous n'avons pas trouvé la page que vous cherchez."
+  },
+  "boxes": {
+    "note": "Remarque",
+    "tip": "Astuce",
+    "warning": "Attention",
+    "example": "Exemple",
+    "action": "Ce que vous devez faire"
+  },
+  "areas": {
+    "Inventory": "Inventaire",
+    "Sales orders": "Commandes clients",
+    "Purchase orders": "Bons de commande",
+    "Translations": "Traductions",
+    "Security": "Sécurité",
+    "Users": "Utilisateurs",
+    "Business files": "Fichiers d'entreprise",
+    "Reports": "Rapports",
+    "Balances": "Soldes",
+    "Performance": "Performances"
+  }
+}

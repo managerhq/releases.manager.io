@@ -1,0 +1,59 @@
+{
+  "skip": "Preskočiť na obsah",
+  "releases": "Vydania",
+  "allReleases": "Všetky vydania",
+  "guides": "Príručky",
+  "forum": "Fórum",
+  "feed": "Kanál",
+  "download": "Stiahnuť",
+  "language": "Jazyk",
+  "operatedBy": "Prevádzkuje {legalName}",
+  "sourceCode": "Zdrojový kód",
+  "forAi": "Pre AI agentov",
+  "privacy": "Zásady ochrany osobných údajov",
+  "older": "Staršie",
+  "newer": "Novšie",
+  "inThisRelease": "V tomto vydaní",
+  "aside": "Vydania hovoria, čo sa zmenilo. Ako Manager funguje dnes, sa dočítate v {guides}. S otázkami ste vítaní na {forum}.",
+  "asideGuides": "príručkách",
+  "asideForum": "fóre",
+  "downloadLatest": "Stiahnuť najnovšiu verziu",
+  "changesSince": "Všetky zmeny v zdrojovom kóde od verzie {version}",
+  "onGitHub": "Táto verzia na GitHube",
+  "interactive": "Interaktívne",
+  "interactiveTitle": "Obsahuje príklad, ktorý si môžete vyskúšať",
+  "translated": "Táto stránka bola automaticky preložená z angličtiny.",
+  "suggest": "Navrhnúť opravu",
+  "labelHint": "Názvy tlačidiel, kariet a stĺpcov sú uvedené tak, ako sa zobrazujú v Manageri v tomto jazyku. Ukážte na niektorý z nich myšou a uvidíte ho po anglicky.",
+  "tagline": "Čo sa zmenilo v každej verzii Managera a prečo.",
+  "home": {
+    "description": "Čo sa zmenilo v každej verzii účtovného softvéru Manager.io a prečo. Od najnovšej.",
+    "title": "Čo sa zmenilo a prečo",
+    "intro": "Všetky verzie Managera, od najnovšej. Každý príspevok hovorí, čo je po aktualizácii inak, prečo je to lepšie a či musíte niečo urobiť.",
+    "guidesHint": "Hľadáte, ako niečo funguje dnes? {guides} sa priebežne aktualizujú podľa najnovšej verzie. Táto stránka je história.",
+    "guidesWord": "Príručky"
+  },
+  "notFound": {
+    "title": "Stránka sa nenašla",
+    "text": "Ľutujeme, stránku, ktorú hľadáte, sa nám nepodarilo nájsť."
+  },
+  "boxes": {
+    "note": "Poznámka",
+    "tip": "Tip",
+    "warning": "Pozor",
+    "example": "Príklad",
+    "action": "Čo musíte urobiť"
+  },
+  "areas": {
+    "Inventory": "Sklad",
+    "Sales orders": "Predajné objednávky",
+    "Purchase orders": "Nákupné objednávky",
+    "Translations": "Preklady",
+    "Security": "Bezpečnosť",
+    "Users": "Používatelia",
+    "Business files": "Súbory firiem",
+    "Reports": "Výkazy",
+    "Balances": "Zostatky",
+    "Performance": "Výkon"
+  }
+}

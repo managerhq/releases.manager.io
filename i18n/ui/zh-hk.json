@@ -1,0 +1,59 @@
+{
+  "skip": "跳至內容",
+  "releases": "版本更新",
+  "allReleases": "所有版本",
+  "guides": "指南",
+  "forum": "討論區",
+  "feed": "訂閱",
+  "download": "下載",
+  "language": "語言",
+  "operatedBy": "由 {legalName} 營運",
+  "sourceCode": "原始碼",
+  "forAi": "供 AI 代理使用",
+  "privacy": "私隱政策",
+  "older": "較舊",
+  "newer": "較新",
+  "inThisRelease": "本版內容",
+  "aside": "版本更新講的是改了甚麼。想了解 Manager 現在如何運作，請閱讀{guides}。有問題歡迎到{forum}提出。",
+  "asideGuides": "指南",
+  "asideForum": "討論區",
+  "downloadLatest": "下載最新版本",
+  "changesSince": "自 {version} 以來的所有原始碼改動",
+  "onGitHub": "在 GitHub 上查看此版本",
+  "interactive": "可互動",
+  "interactiveTitle": "附有可以親手試的示例",
+  "translated": "本頁由英文自動翻譯而成。",
+  "suggest": "提出修正建議",
+  "labelHint": "按鈕、分頁和欄位的名稱，會按它們在 Manager 中文介面裏的樣子顯示。把游標停在上面，就可以看到英文原文。",
+  "tagline": "Manager 每個版本改了甚麼，以及為甚麼。",
+  "home": {
+    "description": "Manager.io 會計軟件每個版本改了甚麼，以及為甚麼。最新的排在最前。",
+    "title": "改了甚麼，為甚麼",
+    "intro": "Manager 的每一個版本，最新的排在最前。每篇文章都會說明更新後有甚麼不同、為甚麼更好，以及你是否需要做些甚麼。",
+    "guidesHint": "想知道某項功能現在如何運作？{guides}會隨最新版本保持更新。這個網站記錄的是歷史。",
+    "guidesWord": "指南"
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "text": "抱歉，我們找不到你要查看的頁面。"
+  },
+  "boxes": {
+    "note": "備註",
+    "tip": "提示",
+    "warning": "注意",
+    "example": "例子",
+    "action": "你需要做甚麼"
+  },
+  "areas": {
+    "Inventory": "存貨",
+    "Sales orders": "銷售訂單",
+    "Purchase orders": "購貨訂單",
+    "Translations": "翻譯",
+    "Security": "安全",
+    "Users": "用戶",
+    "Business files": "業務檔案",
+    "Reports": "報告",
+    "Balances": "結餘",
+    "Performance": "效能"
+  }
+}

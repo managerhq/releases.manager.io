@@ -1,0 +1,59 @@
+{
+  "skip": "Chuyển đến nội dung",
+  "releases": "Bản phát hành",
+  "allReleases": "Tất cả bản phát hành",
+  "guides": "Hướng dẫn",
+  "forum": "Diễn đàn",
+  "feed": "Nguồn cấp tin",
+  "download": "Tải xuống",
+  "language": "Ngôn ngữ",
+  "operatedBy": "Vận hành bởi {legalName}",
+  "sourceCode": "Mã nguồn",
+  "forAi": "Dành cho tác nhân AI",
+  "privacy": "Chính sách quyền riêng tư",
+  "older": "Cũ hơn",
+  "newer": "Mới hơn",
+  "inThisRelease": "Trong bản phát hành này",
+  "aside": "Các bản phát hành cho biết điều gì đã thay đổi. Để biết Manager hiện nay hoạt động ra sao, hãy đọc {guides}. Mọi câu hỏi đều được chào đón trên {forum}.",
+  "asideGuides": "phần hướng dẫn",
+  "asideForum": "diễn đàn",
+  "downloadLatest": "Tải xuống phiên bản mới nhất",
+  "changesSince": "Mọi thay đổi trong mã nguồn kể từ {version}",
+  "onGitHub": "Phiên bản này trên GitHub",
+  "interactive": "Tương tác",
+  "interactiveTitle": "Có ví dụ để bạn thử",
+  "translated": "Trang này được dịch tự động từ tiếng Anh.",
+  "suggest": "Đề xuất chỉnh sửa",
+  "labelHint": "Tên các nút, thẻ và cột được hiển thị đúng như chúng xuất hiện trong Manager ở ngôn ngữ này. Di chuột lên một tên để xem nó bằng tiếng Anh.",
+  "tagline": "Điều gì đã thay đổi trong mỗi phiên bản Manager, và vì sao.",
+  "home": {
+    "description": "Điều gì đã thay đổi trong mỗi phiên bản của phần mềm kế toán Manager.io, và vì sao. Mới nhất ở trên cùng.",
+    "title": "Điều gì đã thay đổi, và vì sao",
+    "intro": "Mọi phiên bản của Manager, mới nhất ở trên cùng. Mỗi bài viết cho biết sau khi cập nhật có gì khác, vì sao như vậy tốt hơn, và bạn có cần làm gì không.",
+    "guidesHint": "Bạn muốn biết hiện nay một tính năng hoạt động ra sao? {guides} luôn được cập nhật theo phiên bản mới nhất. Trang này là phần lịch sử.",
+    "guidesWord": "Phần hướng dẫn"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "text": "Rất tiếc, chúng tôi không tìm thấy trang bạn đang tìm."
+  },
+  "boxes": {
+    "note": "Ghi chú",
+    "tip": "Mẹo",
+    "warning": "Cẩn thận",
+    "example": "Ví dụ",
+    "action": "Việc bạn cần làm"
+  },
+  "areas": {
+    "Inventory": "Hàng tồn kho",
+    "Sales orders": "Đơn đặt hàng bán",
+    "Purchase orders": "Đơn đặt hàng mua",
+    "Translations": "Bản dịch",
+    "Security": "Bảo mật",
+    "Users": "Người sử dụng",
+    "Business files": "Tệp doanh nghiệp",
+    "Reports": "Báo cáo",
+    "Balances": "Số dư",
+    "Performance": "Hiệu năng"
+  }
+}

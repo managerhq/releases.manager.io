@@ -22,10 +22,12 @@ npm test         # after a build: smoke test of the interactive examples, then a
 | Path | Contents |
 |---|---|
 | `src/releases/<version>.md` | One release per file. Published at `/<version>/` |
-| `src/_data/site.json` | Site name and external links |
+| `src/translations/<lang>/<version>.md` | The same release in another language. Published at `/<lang>/<version>/` |
+| `src/_data/site.json`, `src/_data/languages.json` | Site name and external links; the languages |
+| `i18n/` | Site text, example text and Manager's own terms per language. See "Languages" |
 | `src/_includes/` | Layouts and partials (`layout`, `release`, `sidebar`, `header`, `footer`) |
-| `src/index.njk` | Home page: every release, newest first, grouped by month |
-| `src/feed.njk` | Atom feed at `/feed.xml` |
+| `src/index.njk` | Home page, once per language: every release, newest first, grouped by month |
+| `src/feed.njk` | Atom feed at `/feed.xml` and `/<lang>/feed.xml` |
 | `src/llms.njk`, `src/llms-full.njk`, `src/release-markdown.njk` | Plain-text versions for AI agents: `/llms.txt`, `/llms-full.txt` and `/<version>/index.md` |
 | `src/css/input.css` | Tailwind entry point and the styles for release text and boxes |
 | `public/` | Copied as is. `public/js/widgets/` holds the interactive examples |
@@ -91,6 +93,8 @@ sees "before" beside "now". Put `<div data-widget="name"></div>` on a line of it
 - Every example has a table or worked example beside it that says the same thing, so the page works without
   JavaScript, in the feed and in the Markdown versions.
 - Keep it to one idea and a few buttons. `npm test` clicks through every example and fails on an error.
+- Every piece of text an example shows goes through `Kit.t("English sentence")`, with `{0}` for a number put
+  in later, so that it can be translated. After changing example text run `node scripts/widget-strings.mjs`.
 
 ### Conventions
 
@@ -115,3 +119,49 @@ A worked example.
 ```
 
 Also `note`, `tip` and `warning`.
+
+## Languages
+
+English is the source. The other 69 languages are listed in `src/_data/languages.json` (the same set as the
+guides and as Manager itself) and live at `/<code>/…` with the same addresses otherwise (`/de/26.12.27/`).
+A release with no translation yet is shown in English inside the translated site.
+
+| Path | Contents |
+|---|---|
+| `src/translations/<code>/<version>.md` | A translated release. Front matter: `title`, `description`, `navTitle`, `sourceHash` only |
+| `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, box titles, area names |
+| `i18n/widgets/<code>.json` | Text of the interactive examples: `{ "English": "translation" }`. The build turns it into `/js/widgets/i18n/<code>.js` |
+| `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Copied from the Manager source, never edited here |
+| `i18n/widget-strings.json` | Every English string the interactive examples use, extracted by `scripts/widget-strings.mjs` |
+| `i18n/TRANSLATING.md` | The brief for translators |
+
+**Terminology comes from Manager.** A translated release keeps on-screen names in English inside single
+backticks, exactly as the English post has them. When the page is built, each is replaced by the wording
+Manager uses in that language, and the English stays as a tooltip. So a release can never disagree with the
+screen. A label Manager has not translated yet (a brand-new column, for example) is shown in English, as it is
+in Manager.
+
+Also done by the build on a translated page: headings get the same ids as in the English post, so `#anchor`
+links work in every language; links to other releases and to `guides.manager.io` point at the same page in the
+reader's language; dates and month names are written the way the language writes them.
+
+```
+node scripts/i18n.mjs sync <path to Manager source>   # refresh Manager's terms after a Manager release
+node scripts/i18n.mjs status de                       # which releases are missing or out of date
+node scripts/i18n.mjs glossary de 26.12.27.md         # the terms a translator of that release must use
+node scripts/i18n.mjs term de "Delivery note"         # look up one term
+node scripts/i18n.mjs check de                        # translation has the same labels, links, tables… as its source
+node scripts/i18n.mjs stamp de                        # record which version of the source a new translation was made from
+node scripts/i18n.mjs strings de                      # site text and example text complete, placeholders kept
+node scripts/widget-strings.mjs                       # refresh the list of strings in the interactive examples
+```
+
+**A new release** is written in English first, then translated into every language: the post, and any new
+strings of its interactive examples (`i18n/widgets/<code>.json`) and any new area name (`areas` in
+`i18n/ui/<code>.json`). Run `sync` first, so that labels new in that version of Manager are known.
+
+When an English post changes, `status` reports its translations as out of date (the `sourceHash` in the
+translation no longer matches). Re-translate, remove the old `sourceHash` line and run `stamp`.
+
+All translations are machine translation and have not been reviewed by native speakers. Every translated page
+says so and links to its source file for corrections.

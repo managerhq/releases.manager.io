@@ -1,0 +1,59 @@
+{
+  "skip": "Liigu sisu juurde",
+  "releases": "Väljalasked",
+  "allReleases": "Kõik väljalasked",
+  "guides": "Juhendid",
+  "forum": "Foorum",
+  "feed": "Uudisvoog",
+  "download": "Laadi alla",
+  "language": "Keel",
+  "operatedBy": "Teenust haldab {legalName}",
+  "sourceCode": "Lähtekood",
+  "forAi": "Tehisaru agentidele",
+  "privacy": "Privaatsuspoliitika",
+  "older": "Vanem",
+  "newer": "Uuem",
+  "inThisRelease": "Selles väljalaskes",
+  "aside": "Väljalasked räägivad, mis muutus. Kuidas Manager praegu töötab, saate teada, kui loete {guides}. Küsimused on teretulnud {forum}.",
+  "asideGuides": "juhendeid",
+  "asideForum": "foorumis",
+  "downloadLatest": "Laadige alla uusim versioon",
+  "changesSince": "Kõik lähtekoodi muudatused alates versioonist {version}",
+  "onGitHub": "See versioon GitHubis",
+  "interactive": "Interaktiivne",
+  "interactiveTitle": "Sisaldab näidet, mida saate ise proovida",
+  "translated": "See leht on inglise keelest automaatselt tõlgitud.",
+  "suggest": "Paku parandust",
+  "labelHint": "Nuppude, vahekaartide ja veergude nimed on kirjas nii, nagu need on Manageris selles keeles. Ingliskeelse nime nägemiseks viige kursor nime kohale.",
+  "tagline": "Mis muutus Manageri igas versioonis ja miks.",
+  "home": {
+    "description": "Mis muutus raamatupidamistarkvara Manager.io igas versioonis ja miks. Uuemad eespool.",
+    "title": "Mis muutus ja miks",
+    "intro": "Kõik Manageri versioonid, uuemad eespool. Iga postitus räägib, mis on pärast uuendamist teisiti, miks see on parem ja kas peate midagi tegema.",
+    "guidesHint": "Kas otsite, kuidas miski praegu töötab? {guides} hoitakse uusima versiooniga kooskõlas. See sait on ajalugu.",
+    "guidesWord": "Juhendeid"
+  },
+  "notFound": {
+    "title": "Lehte ei leitud",
+    "text": "Kahjuks ei leidnud me lehte, mida otsite."
+  },
+  "boxes": {
+    "note": "Märkus",
+    "tip": "Nõuanne",
+    "warning": "Ettevaatust",
+    "example": "Näide",
+    "action": "Mida peate tegema"
+  },
+  "areas": {
+    "Inventory": "Ladu",
+    "Sales orders": "Müügitellimused",
+    "Purchase orders": "Ostutellimused",
+    "Translations": "Tõlked",
+    "Security": "Turvalisus",
+    "Users": "Kasutajad",
+    "Business files": "Ettevõtte failid",
+    "Reports": "Aruanded",
+    "Balances": "Saldod",
+    "Performance": "Jõudlus"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "skip": "Přeskočit na obsah",
+  "releases": "Vydání",
+  "allReleases": "Všechna vydání",
+  "guides": "Průvodce",
+  "forum": "Fórum",
+  "feed": "Kanál novinek",
+  "download": "Stáhnout",
+  "language": "Jazyk",
+  "operatedBy": "Provozuje {legalName}",
+  "sourceCode": "Zdrojový kód",
+  "forAi": "Pro AI agenty",
+  "privacy": "Zásady ochrany osobních údajů",
+  "older": "Starší",
+  "newer": "Novější",
+  "inThisRelease": "V tomto vydání",
+  "aside": "Vydání říkají, co se změnilo. O tom, jak Manager funguje dnes, se dočtete v {guides}. Dotazy jsou vítány na {forum}.",
+  "asideGuides": "průvodcích",
+  "asideForum": "fóru",
+  "downloadLatest": "Stáhnout nejnovější verzi",
+  "changesSince": "Všechny změny zdrojového kódu od verze {version}",
+  "onGitHub": "Tato verze na GitHubu",
+  "interactive": "Interaktivní",
+  "interactiveTitle": "Obsahuje příklad, který si můžete vyzkoušet",
+  "translated": "Tato stránka byla automaticky přeložena z angličtiny.",
+  "suggest": "Navrhnout opravu",
+  "labelHint": "Názvy tlačítek, karet a sloupců jsou uvedeny tak, jak se zobrazují v Manageru v tomto jazyce. Když na některý najedete myší, uvidíte ho anglicky.",
+  "tagline": "Co se v které verzi Manageru změnilo a proč.",
+  "home": {
+    "description": "Co se v které verzi účetního softwaru Manager.io změnilo a proč. Od nejnovější.",
+    "title": "Co se změnilo a proč",
+    "intro": "Všechny verze Manageru, od nejnovější. Každý příspěvek říká, co je po aktualizaci jinak, proč je to lepší a zda musíte něco udělat.",
+    "guidesHint": "Hledáte, jak něco funguje dnes? {guides} udržujeme v souladu s nejnovější verzí. Tento web je historie.",
+    "guidesWord": "Průvodce"
+  },
+  "notFound": {
+    "title": "Stránka nenalezena",
+    "text": "Omlouváme se, stránku, kterou hledáte, se nám nepodařilo najít."
+  },
+  "boxes": {
+    "note": "Poznámka",
+    "tip": "Tip",
+    "warning": "Pozor",
+    "example": "Příklad",
+    "action": "Co je třeba udělat"
+  },
+  "areas": {
+    "Inventory": "Sklad",
+    "Sales orders": "Prodejní objednávky",
+    "Purchase orders": "Nákupní objednávky",
+    "Translations": "Překlady",
+    "Security": "Zabezpečení",
+    "Users": "Uživatelé",
+    "Business files": "Soubory podniků",
+    "Reports": "Zprávy",
+    "Balances": "Zůstatky",
+    "Performance": "Výkon"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "skip": "Ugrás a tartalomra",
+  "releases": "Kiadások",
+  "allReleases": "Összes kiadás",
+  "guides": "Útmutatók",
+  "forum": "Fórum",
+  "feed": "Hírcsatorna",
+  "download": "Letöltés",
+  "language": "Nyelv",
+  "operatedBy": "Üzemeltető: {legalName}",
+  "sourceCode": "Forráskód",
+  "forAi": "MI-ügynököknek",
+  "privacy": "Adatvédelmi irányelvek",
+  "older": "Régebbi",
+  "newer": "Újabb",
+  "inThisRelease": "Ebben a kiadásban",
+  "aside": "A kiadások azt mondják el, mi változott. Arról, hogyan működik ma a Manager, az {guides} olvashat. Kérdéseit szívesen várjuk a {forum}.",
+  "asideGuides": "útmutatókban",
+  "asideForum": "fórumon",
+  "downloadLatest": "A legújabb verzió letöltése",
+  "changesSince": "A forráskód minden változása a {version} verzió óta",
+  "onGitHub": "Ez a verzió a GitHubon",
+  "interactive": "Interaktív",
+  "interactiveTitle": "Kipróbálható példát tartalmaz",
+  "translated": "Ezt az oldalt automatikusan fordítottuk angolból.",
+  "suggest": "Javítás javaslása",
+  "labelHint": "A gombok, fülek és oszlopok neve úgy jelenik meg, ahogyan a Managerben ezen a nyelven látható. Vigye fölé az egérmutatót, hogy angolul is lássa.",
+  "tagline": "Mi változott a Manager egyes verzióiban, és miért.",
+  "home": {
+    "description": "Mi változott a Manager.io könyvelőprogram egyes verzióiban, és miért. A legújabb van elöl.",
+    "title": "Mi változott, és miért",
+    "intro": "A Manager minden verziója, a legújabbal kezdve. Minden bejegyzés elmondja, mi más a frissítés után, miért jobb így, és kell-e bármit tennie.",
+    "guidesHint": "Arra kíváncsi, hogyan működik ma valami? Az {guides} mindig a legújabb verzióhoz igazodnak. Ez az oldal a történetet meséli el.",
+    "guidesWord": "útmutatók"
+  },
+  "notFound": {
+    "title": "Az oldal nem található",
+    "text": "Sajnáljuk, nem találtuk meg a keresett oldalt."
+  },
+  "boxes": {
+    "note": "Megjegyzés",
+    "tip": "Tipp",
+    "warning": "Vigyázat",
+    "example": "Példa",
+    "action": "Mi a teendője"
+  },
+  "areas": {
+    "Inventory": "Készlet",
+    "Sales orders": "Értékesítési rendelések",
+    "Purchase orders": "Beszerzési megrendelések",
+    "Translations": "Fordítások",
+    "Security": "Biztonság",
+    "Users": "Felhasználók",
+    "Business files": "Cégfájlok",
+    "Reports": "Beszámolók",
+    "Balances": "Egyenlegek",
+    "Performance": "Teljesítmény"
+  }
+}

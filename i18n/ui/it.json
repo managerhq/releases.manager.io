@@ -1,0 +1,59 @@
+{
+  "skip": "Vai al contenuto",
+  "releases": "Versioni",
+  "allReleases": "Tutte le versioni",
+  "guides": "Guide",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Scarica",
+  "language": "Lingua",
+  "operatedBy": "Gestito da {legalName}",
+  "sourceCode": "Codice sorgente",
+  "forAi": "Per gli agenti IA",
+  "privacy": "Informativa sulla privacy",
+  "older": "Precedente",
+  "newer": "Successiva",
+  "inThisRelease": "In questa versione",
+  "aside": "Le note di versione dicono che cosa è cambiato. Per sapere come funziona Manager oggi, leggi le {guides}. Le domande sono benvenute sul {forum}.",
+  "asideGuides": "guide",
+  "asideForum": "forum",
+  "downloadLatest": "Scarica l'ultima versione",
+  "changesSince": "Tutte le modifiche al codice sorgente dalla {version}",
+  "onGitHub": "Questa versione su GitHub",
+  "interactive": "Interattivo",
+  "interactiveTitle": "Contiene un esempio che puoi provare",
+  "translated": "Questa pagina è stata tradotta automaticamente dall'inglese.",
+  "suggest": "Suggerisci una correzione",
+  "labelHint": "I nomi di pulsanti, schede e colonne sono mostrati come appaiono in Manager in questa lingua. Passa il mouse su uno di essi per vederlo in inglese.",
+  "tagline": "Che cosa è cambiato in ogni versione di Manager, e perché.",
+  "home": {
+    "description": "Che cosa è cambiato in ogni versione del software di contabilità Manager.io, e perché. Dalla più recente.",
+    "title": "Che cosa è cambiato, e perché",
+    "intro": "Tutte le versioni di Manager, dalla più recente. Ogni articolo dice che cosa è diverso dopo l'aggiornamento, perché è meglio e se devi fare qualcosa.",
+    "guidesHint": "Cerchi come funziona qualcosa oggi? Le {guides} sono sempre aggiornate all'ultima versione. Questo sito è la cronologia.",
+    "guidesWord": "guide"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "text": "Spiacenti, non siamo riusciti a trovare la pagina che cerchi."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Suggerimento",
+    "warning": "Attenzione",
+    "example": "Esempio",
+    "action": "Che cosa devi fare"
+  },
+  "areas": {
+    "Inventory": "Inventario",
+    "Sales orders": "Ordini di vendita",
+    "Purchase orders": "Ordini d'acquisto",
+    "Translations": "Traduzioni",
+    "Security": "Sicurezza",
+    "Users": "Utenti",
+    "Business files": "File delle aziende",
+    "Reports": "Rendiconti",
+    "Balances": "Saldi",
+    "Performance": "Prestazioni"
+  }
+}

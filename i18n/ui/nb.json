@@ -1,0 +1,59 @@
+{
+  "skip": "Hopp til innholdet",
+  "releases": "Versjoner",
+  "allReleases": "Alle versjoner",
+  "guides": "Veiledninger",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Last ned",
+  "language": "Språk",
+  "operatedBy": "Drives av {legalName}",
+  "sourceCode": "Kildekode",
+  "forAi": "For AI-agenter",
+  "privacy": "Personvernerklæring",
+  "older": "Eldre",
+  "newer": "Nyere",
+  "inThisRelease": "I denne versjonen",
+  "aside": "Versjonsnotatene forteller hva som er endret. Vil du vite hvordan Manager fungerer i dag, kan du lese {guides}. Spørsmål er velkomne på {forum}.",
+  "asideGuides": "veiledningene",
+  "asideForum": "forumet",
+  "downloadLatest": "Last ned den nyeste versjonen",
+  "changesSince": "Alle endringer i kildekoden siden {version}",
+  "onGitHub": "Denne versjonen på GitHub",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har et eksempel du kan prøve",
+  "translated": "Denne siden er automatisk oversatt fra engelsk.",
+  "suggest": "Foreslå en rettelse",
+  "labelHint": "Navn på knapper, faner og kolonner vises slik de står i Manager på dette språket. Hold pekeren over et navn for å se det på engelsk.",
+  "tagline": "Hva som er endret i hver versjon av Manager, og hvorfor.",
+  "home": {
+    "description": "Hva som er endret i hver versjon av regnskapsprogrammet Manager.io, og hvorfor. Nyeste først.",
+    "title": "Hva som er endret, og hvorfor",
+    "intro": "Alle versjoner av Manager, nyeste først. Hvert innlegg forteller hva som er annerledes etter at du har oppdatert, hvorfor det er bedre, og om du trenger å gjøre noe.",
+    "guidesHint": "Lurer du på hvordan noe fungerer i dag? Du finner det i {guides}, som holdes oppdatert med den nyeste versjonen. Dette nettstedet er historikken.",
+    "guidesWord": "veiledningene"
+  },
+  "notFound": {
+    "title": "Fant ikke siden",
+    "text": "Beklager, vi fant ikke siden du leter etter."
+  },
+  "boxes": {
+    "note": "Merk",
+    "tip": "Tips",
+    "warning": "Vær forsiktig",
+    "example": "Eksempel",
+    "action": "Dette må du gjøre"
+  },
+  "areas": {
+    "Inventory": "Lager",
+    "Sales orders": "Ordre",
+    "Purchase orders": "Innkjøpsordrer",
+    "Translations": "Oversettelser",
+    "Security": "Sikkerhet",
+    "Users": "Brukere",
+    "Business files": "Virksomhetsfiler",
+    "Reports": "Rapporter",
+    "Balances": "Saldoer",
+    "Performance": "Ytelse"
+  }
+}

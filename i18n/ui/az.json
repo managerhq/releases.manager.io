@@ -1,0 +1,59 @@
+{
+  "skip": "Məzmuna keç",
+  "releases": "Buraxılışlar",
+  "allReleases": "Bütün buraxılışlar",
+  "guides": "Təlimatlar",
+  "forum": "Forum",
+  "feed": "Lent",
+  "download": "Yüklə",
+  "language": "Dil",
+  "operatedBy": "İdarə edən: {legalName}",
+  "sourceCode": "Mənbə kodu",
+  "forAi": "Sİ agentləri üçün",
+  "privacy": "Məxfilik siyasəti",
+  "older": "Əvvəlki",
+  "newer": "Sonrakı",
+  "inThisRelease": "Bu buraxılışda",
+  "aside": "Buraxılışlar nəyin dəyişdiyini bildirir. Manager-in bu gün necə işlədiyini öyrənmək üçün {guides} oxuyun. Suallarınızı {forum} verə bilərsiniz.",
+  "asideGuides": "təlimatları",
+  "asideForum": "forumda",
+  "downloadLatest": "Ən son versiyanı yükləyin",
+  "changesSince": "{version} versiyasından bəri mənbə kodundakı bütün dəyişikliklər",
+  "onGitHub": "Bu versiya GitHub-da",
+  "interactive": "İnteraktiv",
+  "interactiveTitle": "Sınaya biləcəyiniz nümunə var",
+  "translated": "Bu səhifə ingilis dilindən avtomatik tərcümə olunub.",
+  "suggest": "Düzəliş təklif edin",
+  "labelHint": "Düymələrin, tabların və sütunların adları Manager-də bu dildə göründüyü kimi göstərilir. İngiliscəsini görmək üçün kursoru adın üzərinə gətirin.",
+  "tagline": "Manager-in hər versiyasında nə dəyişib və nə üçün.",
+  "home": {
+    "description": "Manager.io mühasibat proqramının hər versiyasında nə dəyişib və nə üçün. Ən yenisi birinci.",
+    "title": "Nə dəyişib və nə üçün",
+    "intro": "Manager-in bütün versiyaları, ən yenisi birinci. Hər yazı yeniləmədən sonra nəyin fərqli olduğunu, bunun nə üçün daha yaxşı olduğunu və sizin nəsə etməyinizə ehtiyac olub-olmadığını bildirir.",
+    "guidesHint": "Nəyinsə bu gün necə işlədiyini axtarırsınız? Bunun üçün ən son versiyaya uyğun yenilənən {guides} var. Bu sayt isə tarixçədir.",
+    "guidesWord": "təlimatlar"
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "text": "Təəssüf ki, axtardığınız səhifəni tapa bilmədik."
+  },
+  "boxes": {
+    "note": "Qeyd",
+    "tip": "Məsləhət",
+    "warning": "Diqqət",
+    "example": "Nümunə",
+    "action": "Nə etməlisiniz"
+  },
+  "areas": {
+    "Inventory": "Mal-Material",
+    "Sales orders": "Satış Sifarişləri",
+    "Purchase orders": "Alış sifarişləri",
+    "Translations": "Tərcümələr",
+    "Security": "Təhlükəsizlik",
+    "Users": "İstifadəçilər",
+    "Business files": "Təşkilat faylları",
+    "Reports": "Hesabatlar",
+    "Balances": "Qalıqlar",
+    "Performance": "Sürət"
+  }
+}

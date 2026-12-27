@@ -1,0 +1,59 @@
+{
+  "skip": "İçeriğe geç",
+  "releases": "Sürümler",
+  "allReleases": "Tüm sürümler",
+  "guides": "Rehberler",
+  "forum": "Forum",
+  "feed": "Akış",
+  "download": "İndir",
+  "language": "Dil",
+  "operatedBy": "İşleten: {legalName}",
+  "sourceCode": "Kaynak kodu",
+  "forAi": "Yapay zekâ ajanları için",
+  "privacy": "Gizlilik Politikası",
+  "older": "Daha eski",
+  "newer": "Daha yeni",
+  "inThisRelease": "Bu sürümde",
+  "aside": "Sürüm notları neyin değiştiğini anlatır. Manager'ın bugün nasıl çalıştığını öğrenmek için {guides} okuyun. Sorularınızı {forum} bekliyoruz.",
+  "asideGuides": "rehberleri",
+  "asideForum": "forumda",
+  "downloadLatest": "En son sürümü indirin",
+  "changesSince": "{version} sürümünden bu yana tüm kaynak değişiklikleri",
+  "onGitHub": "Bu sürüm GitHub'da",
+  "interactive": "Etkileşimli",
+  "interactiveTitle": "Deneyebileceğiniz bir örnek içerir",
+  "translated": "Bu sayfa İngilizceden otomatik olarak çevrildi.",
+  "suggest": "Düzeltme önerin",
+  "labelHint": "Düğme, sekme ve sütun adları, Manager'da bu dilde göründükleri gibi gösterilir. İngilizcesini görmek için üzerine gelin.",
+  "tagline": "Manager'ın her sürümünde ne değişti ve neden.",
+  "home": {
+    "description": "Manager.io muhasebe yazılımının her sürümünde ne değişti ve neden. En yeniden eskiye.",
+    "title": "Ne değişti ve neden",
+    "intro": "Manager'ın tüm sürümleri, en yeniden eskiye. Her yazı, güncellemeden sonra neyin farklı olduğunu, neden daha iyi olduğunu ve bir şey yapmanız gerekip gerekmediğini anlatır.",
+    "guidesHint": "Bir şeyin bugün nasıl çalıştığını mı arıyorsunuz? {guides} en son sürüme göre güncel tutulur. Bu site ise geçmişi anlatır.",
+    "guidesWord": "Rehberler"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Üzgünüz, aradığınız sayfayı bulamadık."
+  },
+  "boxes": {
+    "note": "Not",
+    "tip": "İpucu",
+    "warning": "Dikkat",
+    "example": "Örnek",
+    "action": "Yapmanız gerekenler"
+  },
+  "areas": {
+    "Inventory": "Envanter",
+    "Sales orders": "Satış Siparişleri",
+    "Purchase orders": "Satın Alma Siparişleri",
+    "Translations": "Çeviriler",
+    "Security": "Güvenlik",
+    "Users": "Kullanıcılar",
+    "Business files": "Şirket dosyaları",
+    "Reports": "Raporlar",
+    "Balances": "Bakiyeler",
+    "Performance": "Performans"
+  }
+}

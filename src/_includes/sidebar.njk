@@ -1,16 +1,16 @@
 {# The menu of all releases, newest first, grouped by month. The month of the current release is open. #}
-<nav class="release-menu text-[0.95rem] lg:text-sm" aria-label="All releases">
-    {% for month in collections.releases | byMonth %}
+<nav class="release-menu text-[0.95rem] lg:text-sm" aria-label="{{ T.allReleases }}">
+    {% for month in collections.releases | inLang(lang) | byMonth(lang) %}
     {% set current = false %}
     {% for release in month.releases %}{% if release.url == page.url %}{% set current = true %}{% endif %}{% endfor %}
     <details class="group border-b border-slate-100 py-1"{% if current or loop.first %} open{% endif %}>
         <summary class="flex cursor-pointer list-none items-center justify-between rounded py-2 font-semibold text-slate-800 hover:text-indigo-700">
             <span>{{ month.label }}</span>
-            <svg class="h-3 w-3 flex-none text-slate-400 transition-transform group-open:rotate-90" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 2 4 4-4 4"/></svg>
+            <svg class="h-3 w-3 flex-none text-slate-400 transition-transform group-open:rotate-90 rtl:-scale-x-100 rtl:group-open:-rotate-90" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 2 4 4-4 4"/></svg>
         </summary>
         <ul class="mb-3 mt-1 space-y-0.5 border-s border-slate-200">
             {% for release in month.releases %}
-            <li><a href="{{ release.url }}"{% if release.url == page.url %} aria-current="page"{% endif %}><span class="version">{{ release.data.version }}</span>{{ release.data.navTitle or release.data.title }}</a></li>
+            <li><a href="{{ release.url }}"{% if release.url == page.url %} aria-current="page"{% endif %}{% if release.data.lang != lang %} lang="{{ release.data.lang }}" dir="ltr"{% endif %}><span class="version">{{ release.data.version }}</span>{{ release.data.navTitle or release.data.title }}</a></li>
             {% endfor %}
         </ul>
     </details>

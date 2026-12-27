@@ -2,8 +2,9 @@
 
 A chronological account of what changed in each published version of Manager.io accounting software, and why:
 a static site (Eleventy 3, Nunjucks, Tailwind, markdown-it), one Markdown post per release in
-`src/releases/<version>.md`, English only. The sister site `guides.manager.io` is the up-to-date reference;
-this one is the history. `README.md` describes the layout and how to write a release. Read it first.
+`src/releases/<version>.md`, in English plus 69 translations. The sister site `guides.manager.io` is the up-to-date reference;
+this one is the history. `README.md` describes the layout, how to write a release and the language set-up;
+`i18n/TRANSLATING.md` is the brief for translating. Read the relevant one first.
 
 ## Commands
 
@@ -11,6 +12,11 @@ this one is the history. `README.md` describes the layout and how to write a rel
 npm start        # local server with live reload
 npm run build    # build into _site/
 npm test         # example smoke test, then link check of _site/ (build first)
+node scripts/i18n.mjs status <lang>    # translations missing or out of date
+node scripts/i18n.mjs check <lang>     # translation has the same labels, links, tables as its source
+node scripts/i18n.mjs strings <lang>   # site text and example text complete
+node scripts/i18n.mjs term <lang> "English label"   # what Manager shows for a label in that language
+node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after changing example text
 ```
 
 ## Rules that are easy to break
@@ -27,8 +33,15 @@ npm test         # example smoke test, then link check of _site/ (build first)
 - **Show a change where that is clearer than telling it**: an interactive before/now example
   (`public/js/widgets/`, see README), always with a static table beside it that says the same thing.
 - **The file name is the version and the date.** No `date` in the front matter.
-- **On-screen names in single backticks**, spelled as in `ManagerServer/Globalization/Strings.cs`.
-  Literal text (headers, status codes) in double backticks.
+- **On-screen names in single backticks, in English, in every language**, spelled as in
+  `ManagerServer/Globalization/Strings.cs`. The build replaces each with Manager's own translation from
+  `i18n/manager/<lang>.json`. Never type a translated label by hand. Literal text in double backticks.
+- **`i18n/manager/*.json` and `i18n/labels.json` are copies of Manager's files.** Only
+  `node scripts/i18n.mjs sync <Manager source>` writes them. Run it before writing about a new version.
+- **English is the source.** A translation has only `title`, `description`, `navTitle` and `sourceHash` in its
+  front matter and keeps the structure of the English post. A new or changed English post, example string
+  (`Kit.t`) or area name is translated into all 69 languages in the same piece of work, unless told otherwise.
+- **All translations are machine translation**, not reviewed by native speakers. Do not describe them as reviewed.
 - **A published post is history.** Fix mistakes in it, but do not update it to describe later behaviour.
   That belongs in a new post and in the guides.
 - Link to guides at `https://guides.manager.io/...` only for pages that exist (check `src/guides/` in a clone
@@ -37,8 +50,11 @@ npm test         # example smoke test, then link check of _site/ (build first)
 ## Before calling work done
 
 1. `npm run build` succeeds.
-2. `npm test`: every example `ok`, `0 broken` links.
-3. For layout changes, look at the home page and a release page on a narrow screen as well.
+2. `node scripts/i18n.mjs check <lang>` (`0 with differences`), `status <lang>` (nothing missing or out of
+   date) and `strings <lang>` (`0 problems`) for each language touched.
+3. `npm test`: every example `ok`, `0 broken` links.
+4. For layout changes, look at the home page and a release page on a narrow screen and in a right-to-left
+   language (`/ar/`) as well.
 
 ## Boundaries
 

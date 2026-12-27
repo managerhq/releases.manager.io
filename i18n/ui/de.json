@@ -1,0 +1,59 @@
+{
+  "skip": "Zum Inhalt springen",
+  "releases": "Versionen",
+  "allReleases": "Alle Versionen",
+  "guides": "Anleitungen",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Download",
+  "language": "Sprache",
+  "operatedBy": "Betrieben von {legalName}",
+  "sourceCode": "Quellcode",
+  "forAi": "Für KI-Agenten",
+  "privacy": "Datenschutzerklärung",
+  "older": "Älter",
+  "newer": "Neuer",
+  "inThisRelease": "In dieser Version",
+  "aside": "Hier steht, was sich geändert hat. Wie Manager heute funktioniert, lesen Sie in den {guides}. Fragen sind im {forum} willkommen.",
+  "asideGuides": "Anleitungen",
+  "asideForum": "Forum",
+  "downloadLatest": "Neueste Version herunterladen",
+  "changesSince": "Alle Änderungen am Quellcode seit {version}",
+  "onGitHub": "Diese Version auf GitHub",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Mit einem Beispiel zum Ausprobieren",
+  "translated": "Diese Seite wurde automatisch aus dem Englischen übersetzt.",
+  "suggest": "Korrektur vorschlagen",
+  "labelHint": "Namen von Schaltflächen, Tabs und Spalten werden so angezeigt, wie sie in Manager in dieser Sprache erscheinen. Fahren Sie mit der Maus darüber, um sie auf Englisch zu sehen.",
+  "tagline": "Was sich in jeder Version von Manager geändert hat, und warum.",
+  "home": {
+    "description": "Was sich in jeder Version der Buchhaltungssoftware Manager.io geändert hat, und warum. Das Neueste zuerst.",
+    "title": "Was sich geändert hat, und warum",
+    "intro": "Jede Version von Manager, die neueste zuerst. Jeder Beitrag erklärt, was nach dem Update anders ist, warum es besser ist und ob Sie etwas tun müssen.",
+    "guidesHint": "Sie möchten wissen, wie etwas heute funktioniert? Die {guides} werden mit der neuesten Version aktuell gehalten. Diese Website ist die Chronik.",
+    "guidesWord": "Anleitungen"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite konnten wir leider nicht finden."
+  },
+  "boxes": {
+    "note": "Hinweis",
+    "tip": "Tipp",
+    "warning": "Vorsicht",
+    "example": "Beispiel",
+    "action": "Was Sie tun müssen"
+  },
+  "areas": {
+    "Inventory": "Lager",
+    "Sales orders": "Auftragsbestätigungen",
+    "Purchase orders": "Bestellungen",
+    "Translations": "Übersetzungen",
+    "Security": "Sicherheit",
+    "Users": "Benutzer",
+    "Business files": "Firmendateien",
+    "Reports": "Berichte",
+    "Balances": "Salden",
+    "Performance": "Leistung"
+  }
+}

@@ -9,6 +9,10 @@
     });
   });
 
+  // The language menu closes when the reader clicks elsewhere.
+  var menu = document.getElementById("language-menu");
+  if (menu) document.addEventListener("click", function (event) { if (!menu.contains(event.target)) menu.removeAttribute("open"); });
+
   // Marks the heading being read in the list on the right.
   var toc = document.getElementById("toc");
   if (!toc || !("IntersectionObserver" in window)) return;

@@ -1,0 +1,59 @@
+{
+  "skip": "Preskoči na sadržaj",
+  "releases": "Izdanja",
+  "allReleases": "Sva izdanja",
+  "guides": "Vodiči",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Preuzimanje",
+  "language": "Jezik",
+  "operatedBy": "Stranicom upravlja {legalName}",
+  "sourceCode": "Izvorni kod",
+  "forAi": "Za AI agente",
+  "privacy": "Pravila privatnosti",
+  "older": "Starije",
+  "newer": "Novije",
+  "inThisRelease": "U ovom izdanju",
+  "aside": "Izdanja govore što se promijenilo. Kako Manager radi danas, pročitajte u {guides}. Pitanja su dobrodošla na {forum}.",
+  "asideGuides": "vodičima",
+  "asideForum": "forumu",
+  "downloadLatest": "Preuzmite najnoviju verziju",
+  "changesSince": "Sve promjene izvornog koda od verzije {version}",
+  "onGitHub": "Ova verzija na GitHubu",
+  "interactive": "Interaktivno",
+  "interactiveTitle": "Sadrži primjer koji možete isprobati",
+  "translated": "Ova je stranica automatski prevedena s engleskog.",
+  "suggest": "Predložite ispravak",
+  "labelHint": "Nazivi gumba, kartica i stupaca prikazani su onako kako se pojavljuju u Manageru na ovom jeziku. Zadržite pokazivač na nazivu da ga vidite na engleskom.",
+  "tagline": "Što se promijenilo u svakoj verziji Managera i zašto.",
+  "home": {
+    "description": "Što se promijenilo u svakoj verziji računovodstvenog programa Manager.io i zašto. Najnovije na vrhu.",
+    "title": "Što se promijenilo i zašto",
+    "intro": "Sve verzije Managera, od najnovije. Svaka objava kaže što je drukčije nakon ažuriranja, zašto je bolje i trebate li što učiniti.",
+    "guidesHint": "Zanima vas kako nešto radi danas? {guides} se redovito usklađuju s najnovijom verzijom. Ova stranica je povijest.",
+    "guidesWord": "Vodiči"
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Nažalost, nismo uspjeli pronaći stranicu koju tražite."
+  },
+  "boxes": {
+    "note": "Napomena",
+    "tip": "Savjet",
+    "warning": "Oprez",
+    "example": "Primjer",
+    "action": "Što trebate učiniti"
+  },
+  "areas": {
+    "Inventory": "Zalihe",
+    "Sales orders": "Narudžbe kupaca",
+    "Purchase orders": "Narudžbe dobavljačima",
+    "Translations": "Prijevodi",
+    "Security": "Sigurnost",
+    "Users": "Korisnici",
+    "Business files": "Datoteke poslovanja",
+    "Reports": "Izvještaji",
+    "Balances": "Salda",
+    "Performance": "Brzina rada"
+  }
+}

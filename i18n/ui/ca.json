@@ -1,0 +1,59 @@
+{
+  "skip": "Ves al contingut",
+  "releases": "Versions",
+  "allReleases": "Totes les versions",
+  "guides": "Guies",
+  "forum": "Fòrum",
+  "feed": "Canal de novetats",
+  "download": "Descarregar",
+  "language": "Idioma",
+  "operatedBy": "Gestionat per {legalName}",
+  "sourceCode": "Codi font",
+  "forAi": "Per a agents d'IA",
+  "privacy": "Política de privadesa",
+  "older": "Anterior",
+  "newer": "Posterior",
+  "inThisRelease": "En aquesta versió",
+  "aside": "Les notes de versió expliquen què ha canviat. Per saber com funciona Manager avui, llegiu les {guides}. Les preguntes són benvingudes al {forum}.",
+  "asideGuides": "guies",
+  "asideForum": "fòrum",
+  "downloadLatest": "Descarregueu la darrera versió",
+  "changesSince": "Tots els canvis del codi font des de la versió {version}",
+  "onGitHub": "Aquesta versió a GitHub",
+  "interactive": "Interactiu",
+  "interactiveTitle": "Inclou un exemple que podeu provar",
+  "translated": "Aquesta pàgina s'ha traduït automàticament de l'anglès.",
+  "suggest": "Suggeriu una correcció",
+  "labelHint": "Els noms dels botons, les pestanyes i les columnes es mostren tal com apareixen a Manager en aquest idioma. Passeu el cursor per sobre d'un per veure'l en anglès.",
+  "tagline": "Què ha canviat a cada versió de Manager, i per què.",
+  "home": {
+    "description": "Què ha canviat a cada versió del programa de comptabilitat Manager.io, i per què. Les més recents, primer.",
+    "title": "Què ha canviat, i per què",
+    "intro": "Totes les versions de Manager, de la més recent a la més antiga. Cada entrada explica què és diferent després d'actualitzar, per què és millor i si heu de fer alguna cosa.",
+    "guidesHint": "Voleu saber com funciona alguna cosa avui? Les {guides} es mantenen al dia amb la darrera versió. Aquest lloc és l'historial.",
+    "guidesWord": "guies"
+  },
+  "notFound": {
+    "title": "No s'ha trobat la pàgina",
+    "text": "Ho sentim, no hem pogut trobar la pàgina que busqueu."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Consell",
+    "warning": "Atenció",
+    "example": "Exemple",
+    "action": "Què heu de fer"
+  },
+  "areas": {
+    "Inventory": "Inventari",
+    "Sales orders": "Ordres de vendes",
+    "Purchase orders": "Ordres de compra",
+    "Translations": "Traduccions",
+    "Security": "Seguretat",
+    "Users": "Usuaris",
+    "Business files": "Fitxers d'empresa",
+    "Reports": "Informes",
+    "Balances": "Saldos",
+    "Performance": "Rendiment"
+  }
+}

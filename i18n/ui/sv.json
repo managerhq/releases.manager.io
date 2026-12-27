@@ -1,0 +1,59 @@
+{
+  "skip": "Hoppa till innehållet",
+  "releases": "Versioner",
+  "allReleases": "Alla versioner",
+  "guides": "Guider",
+  "forum": "Forum",
+  "feed": "Flöde",
+  "download": "Ladda ned",
+  "language": "Språk",
+  "operatedBy": "Drivs av {legalName}",
+  "sourceCode": "Källkod",
+  "forAi": "För AI-agenter",
+  "privacy": "Integritetspolicy",
+  "older": "Äldre",
+  "newer": "Nyare",
+  "inThisRelease": "I den här versionen",
+  "aside": "Här berättar vi vad som har ändrats. Vill du veta hur Manager fungerar i dag läser du {guides}. Frågor är välkomna i {forum}.",
+  "asideGuides": "guiderna",
+  "asideForum": "forumet",
+  "downloadLatest": "Ladda ned den senaste versionen",
+  "changesSince": "Alla ändringar i källkoden sedan {version}",
+  "onGitHub": "Den här versionen på GitHub",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har ett exempel som du kan prova",
+  "translated": "Den här sidan har översatts automatiskt från engelska.",
+  "suggest": "Föreslå en rättelse",
+  "labelHint": "Namn på knappar, flikar och kolumner visas som de ser ut i Manager på det här språket. Håll pekaren över ett namn för att se det på engelska.",
+  "tagline": "Vad som har ändrats i varje version av Manager, och varför.",
+  "home": {
+    "description": "Vad som har ändrats i varje version av bokföringsprogrammet Manager.io, och varför. Nyast först.",
+    "title": "Vad som har ändrats, och varför",
+    "intro": "Alla versioner av Manager, med den nyaste först. Varje inlägg berättar vad som är annorlunda när du har uppdaterat, varför det är bättre och om du behöver göra något.",
+    "guidesHint": "Undrar du hur något fungerar i dag? {guides} hålls uppdaterade med den senaste versionen. Den här webbplatsen är historiken.",
+    "guidesWord": "Guiderna"
+  },
+  "notFound": {
+    "title": "Sidan hittades inte",
+    "text": "Tyvärr kunde vi inte hitta sidan du letar efter."
+  },
+  "boxes": {
+    "note": "Obs",
+    "tip": "Tips",
+    "warning": "Var försiktig",
+    "example": "Exempel",
+    "action": "Det här behöver du göra"
+  },
+  "areas": {
+    "Inventory": "Lager",
+    "Sales orders": "Kundorder",
+    "Purchase orders": "Inköpsorder",
+    "Translations": "Översättningar",
+    "Security": "Säkerhet",
+    "Users": "Användare",
+    "Business files": "Företagsfiler",
+    "Reports": "Rapporter",
+    "Balances": "Saldon",
+    "Performance": "Prestanda"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "skip": "Ale nan kontni an",
+  "releases": "Vèsyon",
+  "allReleases": "Tout vèsyon yo",
+  "guides": "Gid",
+  "forum": "Fowòm",
+  "feed": "Fil nouvèl",
+  "download": "Telechaje",
+  "language": "Lang",
+  "operatedBy": "Se {legalName} ki jere sit sa a",
+  "sourceCode": "Kòd sous",
+  "forAi": "Pou ajan IA",
+  "privacy": "Règleman sou vi prive",
+  "older": "Pi ansyen",
+  "newer": "Pi resan",
+  "inThisRelease": "Nan vèsyon sa a",
+  "aside": "Vèsyon yo di sa ki chanje. Pou konnen kijan Manager mache jodi a, li {guides}. Nou byen kontan resevwa kesyon ou sou {forum}.",
+  "asideGuides": "gid yo",
+  "asideForum": "fowòm nan",
+  "downloadLatest": "Telechaje dènye vèsyon an",
+  "changesSince": "Tout chanjman nan kòd sous la depi {version}",
+  "onGitHub": "Vèsyon sa a sou GitHub",
+  "interactive": "Entèaktif",
+  "interactiveTitle": "Gen yon egzanp ou ka eseye",
+  "translated": "Paj sa a te tradui otomatikman apati anglè.",
+  "suggest": "Pwopoze yon koreksyon",
+  "labelHint": "Non bouton, onglè ak kolòn yo parèt jan yo ye nan Manager nan lang sa a. Pase sourit la sou youn pou wè l ann anglè.",
+  "tagline": "Sa ki chanje nan chak vèsyon Manager, ak poukisa.",
+  "home": {
+    "description": "Sa ki chanje nan chak vèsyon lojisyèl kontablite Manager.io, ak poukisa. Sa ki pi resan an premye.",
+    "title": "Sa ki chanje, ak poukisa",
+    "intro": "Tout vèsyon Manager, sa ki pi resan an premye. Chak atik di sa ki diferan apre ou fin mete ajou, poukisa li pi bon, epi si ou bezwen fè yon bagay.",
+    "guidesHint": "W ap chèche kijan yon bagay mache jodi a? {guides} toujou ajou ak dènye vèsyon an. Sit sa a se istwa a.",
+    "guidesWord": "Gid yo"
+  },
+  "notFound": {
+    "title": "Nou pa jwenn paj la",
+    "text": "Eskize nou, nou pa t ka jwenn paj w ap chèche a."
+  },
+  "boxes": {
+    "note": "Nòt",
+    "tip": "Konsèy",
+    "warning": "Atansyon",
+    "example": "Egzanp",
+    "action": "Sa ou bezwen fè"
+  },
+  "areas": {
+    "Inventory": "Envantè",
+    "Sales orders": "Kòman Vant",
+    "Purchase orders": "Bon Kòmand",
+    "Translations": "Tradiksyon",
+    "Security": "Sekirite",
+    "Users": "Itilizatè",
+    "Business files": "Fichye komès",
+    "Reports": "Rapò",
+    "Balances": "Balans",
+    "Performance": "Pèfòmans"
+  }
+}

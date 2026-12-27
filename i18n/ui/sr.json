@@ -1,0 +1,59 @@
+{
+  "skip": "Pređi na sadržaj",
+  "releases": "Verzije",
+  "allReleases": "Sve verzije",
+  "guides": "Vodiči",
+  "forum": "Forum",
+  "feed": "Fid",
+  "download": "Preuzimanje",
+  "language": "Jezik",
+  "operatedBy": "Sajtom upravlja {legalName}",
+  "sourceCode": "Izvorni kod",
+  "forAi": "Za AI agente",
+  "privacy": "Politika privatnosti",
+  "older": "Starije",
+  "newer": "Novije",
+  "inThisRelease": "U ovoj verziji",
+  "aside": "Ovde piše šta se promenilo. O tome kako Manager radi danas čitajte u {guides}. Pitanja su dobrodošla na {forum}.",
+  "asideGuides": "vodičima",
+  "asideForum": "forumu",
+  "downloadLatest": "Preuzmite najnoviju verziju",
+  "changesSince": "Sve izmene izvornog koda od verzije {version}",
+  "onGitHub": "Ova verzija na GitHubu",
+  "interactive": "Interaktivno",
+  "interactiveTitle": "Sadrži primer koji možete da isprobate",
+  "translated": "Ova stranica je automatski prevedena sa engleskog.",
+  "suggest": "Predložite ispravku",
+  "labelHint": "Nazivi dugmadi, kartica i kolona prikazani su onako kako izgledaju u Manageru na ovom jeziku. Zadržite pokazivač iznad naziva da ga vidite na engleskom.",
+  "tagline": "Šta se promenilo u svakoj verziji Managera i zašto.",
+  "home": {
+    "description": "Šta se promenilo u svakoj verziji računovodstvenog programa Manager.io i zašto. Najnovije na vrhu.",
+    "title": "Šta se promenilo i zašto",
+    "intro": "Sve verzije Managera, od najnovije. Svaki tekst govori šta je drugačije posle ažuriranja, zašto je bolje i da li treba nešto da uradite.",
+    "guidesHint": "Zanima vas kako nešto radi danas? {guides} se redovno usklađuju sa najnovijom verzijom. Ovaj sajt je istorija.",
+    "guidesWord": "Vodiči"
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Nažalost, nismo uspeli da pronađemo stranicu koju tražite."
+  },
+  "boxes": {
+    "note": "Napomena",
+    "tip": "Savet",
+    "warning": "Oprez",
+    "example": "Primer",
+    "action": "Šta treba da uradite"
+  },
+  "areas": {
+    "Inventory": "Zalihe",
+    "Sales orders": "Predračuni",
+    "Purchase orders": "Narudžbenice",
+    "Translations": "Prevodi",
+    "Security": "Bezbednost",
+    "Users": "Korisnici",
+    "Business files": "Datoteke poslovnih subjekata",
+    "Reports": "Izveštaji",
+    "Balances": "Salda",
+    "Performance": "Brzina rada"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "skip": "Ir ao contido",
+  "releases": "Versións",
+  "allReleases": "Todas as versións",
+  "guides": "Guías",
+  "forum": "Foro",
+  "feed": "Fonte web",
+  "download": "Descargar",
+  "language": "Idioma",
+  "operatedBy": "Xestionado por {legalName}",
+  "sourceCode": "Código fonte",
+  "forAi": "Para axentes de IA",
+  "privacy": "Política de privacidade",
+  "older": "Máis antigas",
+  "newer": "Máis recentes",
+  "inThisRelease": "Nesta versión",
+  "aside": "As notas de versión din o que cambiou. Para saber como funciona Manager hoxe, lea as {guides}. As preguntas son benvidas no {forum}.",
+  "asideGuides": "guías",
+  "asideForum": "foro",
+  "downloadLatest": "Descargar a última versión",
+  "changesSince": "Todos os cambios no código fonte desde {version}",
+  "onGitHub": "Esta versión en GitHub",
+  "interactive": "Interactivo",
+  "interactiveTitle": "Ten un exemplo que pode probar",
+  "translated": "Esta páxina traduciuse automaticamente do inglés.",
+  "suggest": "Suxerir unha corrección",
+  "labelHint": "Os nomes dos botóns, as lapelas e as columnas móstranse tal como aparecen en Manager neste idioma. Pase o cursor por riba dun para velo en inglés.",
+  "tagline": "O que cambiou en cada versión de Manager, e por que.",
+  "home": {
+    "description": "O que cambiou en cada versión do software de contabilidade Manager.io, e por que. As máis recentes primeiro.",
+    "title": "O que cambiou, e por que",
+    "intro": "Todas as versións de Manager, as máis recentes primeiro. Cada entrada di o que é distinto despois de actualizar, por que é mellor e se ten que facer algo.",
+    "guidesHint": "Busca como funciona algo hoxe? As {guides} mantéñense ao día coa última versión. Este sitio é o historial.",
+    "guidesWord": "guías"
+  },
+  "notFound": {
+    "title": "Non se atopou a páxina",
+    "text": "Sentímolo, non demos atopado a páxina que busca."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Consello",
+    "warning": "Coidado",
+    "example": "Exemplo",
+    "action": "O que ten que facer"
+  },
+  "areas": {
+    "Inventory": "Inventario",
+    "Sales orders": "Pedidos de vendas",
+    "Purchase orders": "Ordes de compra",
+    "Translations": "Traducións",
+    "Security": "Seguridade",
+    "Users": "Usuarios",
+    "Business files": "Ficheiros de empresa",
+    "Reports": "Informes",
+    "Balances": "Saldos",
+    "Performance": "Rendemento"
+  }
+}

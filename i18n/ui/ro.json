@@ -1,0 +1,59 @@
+{
+  "skip": "Salt la conținut",
+  "releases": "Versiuni",
+  "allReleases": "Toate versiunile",
+  "guides": "Ghiduri",
+  "forum": "Forum",
+  "feed": "Flux",
+  "download": "Descărcare",
+  "language": "Limbă",
+  "operatedBy": "Administrat de {legalName}",
+  "sourceCode": "Cod sursă",
+  "forAi": "Pentru agenți AI",
+  "privacy": "Politica de confidențialitate",
+  "older": "Mai vechi",
+  "newer": "Mai noi",
+  "inThisRelease": "În această versiune",
+  "aside": "Versiunile spun ce s-a schimbat. Ca să aflați cum funcționează Manager astăzi, citiți {guides}. Întrebările sunt binevenite pe {forum}.",
+  "asideGuides": "ghidurile",
+  "asideForum": "forum",
+  "downloadLatest": "Descărcați cea mai recentă versiune",
+  "changesSince": "Toate modificările din codul sursă de la {version} încoace",
+  "onGitHub": "Această versiune pe GitHub",
+  "interactive": "Interactiv",
+  "interactiveTitle": "Are un exemplu pe care îl puteți încerca",
+  "translated": "Această pagină a fost tradusă automat din engleză.",
+  "suggest": "Propuneți o corectură",
+  "labelHint": "Numele butoanelor, filelor și coloanelor sunt afișate așa cum apar în Manager în această limbă. Țineți cursorul deasupra unuia ca să îl vedeți în engleză.",
+  "tagline": "Ce s-a schimbat în fiecare versiune de Manager și de ce.",
+  "home": {
+    "description": "Ce s-a schimbat în fiecare versiune a programului de contabilitate Manager.io și de ce. Cele mai noi primele.",
+    "title": "Ce s-a schimbat și de ce",
+    "intro": "Toate versiunile de Manager, cele mai noi primele. Fiecare articol spune ce este diferit după actualizare, de ce este mai bine și dacă trebuie să faceți ceva.",
+    "guidesHint": "Căutați cum funcționează ceva astăzi? {guides} sunt ținute la zi cu cea mai recentă versiune. Acest site este istoricul.",
+    "guidesWord": "Ghidurile"
+  },
+  "notFound": {
+    "title": "Pagina nu a fost găsită",
+    "text": "Ne pare rău, nu am găsit pagina pe care o căutați."
+  },
+  "boxes": {
+    "note": "Notă",
+    "tip": "Sfat",
+    "warning": "Atenție",
+    "example": "Exemplu",
+    "action": "Ce aveți de făcut"
+  },
+  "areas": {
+    "Inventory": "Stocuri",
+    "Sales orders": "Comenzi clienți",
+    "Purchase orders": "Comenzi de achiziție",
+    "Translations": "Traduceri",
+    "Security": "Securitate",
+    "Users": "Utilizatori",
+    "Business files": "Fișierele afacerii",
+    "Reports": "Rapoarte",
+    "Balances": "Solduri",
+    "Performance": "Performanță"
+  }
+}

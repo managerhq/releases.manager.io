@@ -1,0 +1,59 @@
+{
+  "skip": "본문으로 건너뛰기",
+  "releases": "릴리스",
+  "allReleases": "모든 릴리스",
+  "guides": "가이드",
+  "forum": "포럼",
+  "feed": "피드",
+  "download": "다운로드",
+  "language": "언어",
+  "operatedBy": "운영: {legalName}",
+  "sourceCode": "소스 코드",
+  "forAi": "AI 에이전트용",
+  "privacy": "개인정보 처리방침",
+  "older": "이전",
+  "newer": "다음",
+  "inThisRelease": "이번 릴리스에서",
+  "aside": "릴리스는 무엇이 바뀌었는지 알려 줍니다. 현재 Manager가 어떻게 작동하는지는 {guides}에서 읽어 보세요. 질문은 {forum}에서 언제든 환영합니다.",
+  "asideGuides": "가이드",
+  "asideForum": "포럼",
+  "downloadLatest": "최신 버전 다운로드",
+  "changesSince": "{version} 이후의 모든 소스 변경 사항",
+  "onGitHub": "GitHub에서 이 버전 보기",
+  "interactive": "체험형",
+  "interactiveTitle": "직접 해 볼 수 있는 예제가 있습니다",
+  "translated": "이 페이지는 영어에서 자동으로 번역되었습니다.",
+  "suggest": "수정 제안하기",
+  "labelHint": "버튼, 탭, 열의 이름은 이 언어의 Manager에 표시되는 그대로 보여 줍니다. 이름 위에 마우스를 올리면 영어로 볼 수 있습니다.",
+  "tagline": "Manager의 각 버전에서 무엇이, 왜 바뀌었는지.",
+  "home": {
+    "description": "Manager.io 회계 소프트웨어의 각 버전에서 무엇이, 왜 바뀌었는지 알려 드립니다. 최신순입니다.",
+    "title": "무엇이, 왜 바뀌었나",
+    "intro": "Manager의 모든 버전을 최신순으로 소개합니다. 각 글은 업데이트 후 무엇이 달라지는지, 왜 더 나아졌는지, 그리고 해야 할 일이 있는지를 알려 줍니다.",
+    "guidesHint": "현재 어떤 기능이 어떻게 작동하는지 찾고 계신가요? {guides}는 최신 버전에 맞게 항상 업데이트됩니다. 이 사이트는 그동안의 기록입니다.",
+    "guidesWord": "가이드"
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "text": "죄송합니다. 찾으시는 페이지를 찾을 수 없습니다."
+  },
+  "boxes": {
+    "note": "참고",
+    "tip": "팁",
+    "warning": "주의",
+    "example": "예시",
+    "action": "해야 할 일"
+  },
+  "areas": {
+    "Inventory": "재고",
+    "Sales orders": "판매주문",
+    "Purchase orders": "구매주문",
+    "Translations": "번역",
+    "Security": "보안",
+    "Users": "사용자",
+    "Business files": "비즈니스 파일",
+    "Reports": "보고서",
+    "Balances": "잔액",
+    "Performance": "성능"
+  }
+}

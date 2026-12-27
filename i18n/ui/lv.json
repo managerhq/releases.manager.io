@@ -1,0 +1,59 @@
+{
+  "skip": "Pāriet uz saturu",
+  "releases": "Laidieni",
+  "allReleases": "Visi laidieni",
+  "guides": "Rokasgrāmatas",
+  "forum": "Forums",
+  "feed": "Plūsma",
+  "download": "Lejupielādēt",
+  "language": "Valoda",
+  "operatedBy": "Vietni uztur {legalName}",
+  "sourceCode": "Pirmkods",
+  "forAi": "MI aģentiem",
+  "privacy": "Privātuma politika",
+  "older": "Vecāks",
+  "newer": "Jaunāks",
+  "inThisRelease": "Šajā laidienā",
+  "aside": "Laidienu apraksti stāsta, kas ir mainījies. Par to, kā Manager darbojas šodien, lasiet {guides}. Jautājumus laipni gaidām {forum}.",
+  "asideGuides": "rokasgrāmatās",
+  "asideForum": "forumā",
+  "downloadLatest": "Lejupielādēt jaunāko versiju",
+  "changesSince": "Visas pirmkoda izmaiņas kopš {version}",
+  "onGitHub": "Šī versija vietnē GitHub",
+  "interactive": "Interaktīvs",
+  "interactiveTitle": "Ir piemērs, ko varat izmēģināt",
+  "translated": "Šī lapa ir automātiski tulkota no angļu valodas.",
+  "suggest": "Ieteikt labojumu",
+  "labelHint": "Pogu, ciļņu un kolonnu nosaukumi ir parādīti tā, kā tie redzami Manager šajā valodā. Novietojiet kursoru virs nosaukuma, lai redzētu to angliski.",
+  "tagline": "Kas mainījies katrā Manager versijā un kāpēc.",
+  "home": {
+    "description": "Kas mainījies katrā grāmatvedības programmas Manager.io versijā un kāpēc. Jaunākās vispirms.",
+    "title": "Kas mainījies un kāpēc",
+    "intro": "Visas Manager versijas, jaunākās vispirms. Katrs ieraksts stāsta, kas pēc atjaunināšanas ir citādi, kāpēc tā ir labāk un vai jums kaut kas ir jādara.",
+    "guidesHint": "Meklējat, kā kaut kas darbojas šodien? Aktuālo informāciju par jaunāko versiju vienmēr atradīsiet {guides}. Šī vietne ir vēsture.",
+    "guidesWord": "rokasgrāmatās"
+  },
+  "notFound": {
+    "title": "Lapa nav atrasta",
+    "text": "Atvainojiet, mēs nevarējām atrast lapu, kuru meklējat."
+  },
+  "boxes": {
+    "note": "Piezīme",
+    "tip": "Padoms",
+    "warning": "Uzmanību",
+    "example": "Piemērs",
+    "action": "Kas jums jādara"
+  },
+  "areas": {
+    "Inventory": "Krājumi",
+    "Sales orders": "Pārdošanas pasūtījumi",
+    "Purchase orders": "Pirkuma pasūtījumi",
+    "Translations": "Tulkojumi",
+    "Security": "Drošība",
+    "Users": "Lietotāji",
+    "Business files": "Uzņēmumu faili",
+    "Reports": "Pārskati",
+    "Balances": "Atlikumi",
+    "Performance": "Veiktspēja"
+  }
+}

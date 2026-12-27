@@ -1,0 +1,59 @@
+{
+  "skip": "Langkau ke kandungan",
+  "releases": "Keluaran",
+  "allReleases": "Semua keluaran",
+  "guides": "Panduan",
+  "forum": "Forum",
+  "feed": "Suapan",
+  "download": "Muat turun",
+  "language": "Bahasa",
+  "operatedBy": "Dikendalikan oleh {legalName}",
+  "sourceCode": "Kod sumber",
+  "forAi": "Untuk ejen AI",
+  "privacy": "Dasar Privasi",
+  "older": "Lebih lama",
+  "newer": "Lebih baharu",
+  "inThisRelease": "Dalam keluaran ini",
+  "aside": "Keluaran menerangkan apa yang berubah. Untuk mengetahui cara Manager berfungsi hari ini, baca {guides}. Soalan dialu-alukan di {forum}.",
+  "asideGuides": "panduan",
+  "asideForum": "forum",
+  "downloadLatest": "Muat turun versi terkini",
+  "changesSince": "Setiap perubahan kod sumber sejak {version}",
+  "onGitHub": "Versi ini di GitHub",
+  "interactive": "Interaktif",
+  "interactiveTitle": "Ada contoh yang boleh anda cuba",
+  "translated": "Halaman ini diterjemahkan secara automatik daripada bahasa Inggeris.",
+  "suggest": "Cadangkan pembetulan",
+  "labelHint": "Nama butang, tab dan lajur ditunjukkan seperti yang dipaparkan dalam Manager dalam bahasa ini. Halakan penuding pada mana-mana nama untuk melihatnya dalam bahasa Inggeris.",
+  "tagline": "Apa yang berubah dalam setiap versi Manager, dan sebabnya.",
+  "home": {
+    "description": "Apa yang berubah dalam setiap versi perisian perakaunan Manager.io, dan sebabnya. Yang terbaharu dahulu.",
+    "title": "Apa yang berubah, dan sebabnya",
+    "intro": "Setiap versi Manager, yang terbaharu dahulu. Setiap catatan menerangkan apa yang berbeza selepas anda mengemas kini, mengapa ia lebih baik, dan sama ada anda perlu berbuat apa-apa.",
+    "guidesHint": "Mencari cara sesuatu berfungsi hari ini? {guides} sentiasa dikemas kini mengikut versi terkini. Laman ini pula ialah sejarahnya.",
+    "guidesWord": "Panduan"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemui",
+    "text": "Maaf, kami tidak dapat menemui halaman yang anda cari."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Petua",
+    "warning": "Awas",
+    "example": "Contoh",
+    "action": "Apa yang perlu anda lakukan"
+  },
+  "areas": {
+    "Inventory": "Inventori",
+    "Sales orders": "Pesanan Jualan",
+    "Purchase orders": "Pesanan Belian",
+    "Translations": "Terjemahan",
+    "Security": "Keselamatan",
+    "Users": "Pengguna",
+    "Business files": "Fail perniagaan",
+    "Reports": "Laporan",
+    "Balances": "Baki",
+    "Performance": "Prestasi"
+  }
+}

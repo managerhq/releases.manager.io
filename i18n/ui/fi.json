@@ -1,0 +1,59 @@
+{
+  "skip": "Siirry sisältöön",
+  "releases": "Julkaisut",
+  "allReleases": "Kaikki julkaisut",
+  "guides": "Oppaat",
+  "forum": "Foorumi",
+  "feed": "Syöte",
+  "download": "Lataa",
+  "language": "Kieli",
+  "operatedBy": "Palvelua ylläpitää {legalName}",
+  "sourceCode": "Lähdekoodi",
+  "forAi": "Tekoälyagenteille",
+  "privacy": "Tietosuojakäytäntö",
+  "older": "Vanhempi",
+  "newer": "Uudempi",
+  "inThisRelease": "Tässä julkaisussa",
+  "aside": "Julkaisut kertovat, mikä muuttui. Jos haluat tietää, miten Manager toimii nyt, lue {guides}. Kysymykset ovat tervetulleita {forum}.",
+  "asideGuides": "oppaat",
+  "asideForum": "foorumille",
+  "downloadLatest": "Lataa uusin versio",
+  "changesSince": "Kaikki lähdekoodin muutokset version {version} jälkeen",
+  "onGitHub": "Tämä versio GitHubissa",
+  "interactive": "Interaktiivinen",
+  "interactiveTitle": "Sisältää esimerkin, jota voit kokeilla",
+  "translated": "Tämä sivu on käännetty englannista automaattisesti.",
+  "suggest": "Ehdota korjausta",
+  "labelHint": "Painikkeiden, välilehtien ja sarakkeiden nimet näytetään sellaisina kuin ne ovat Managerissa tällä kielellä. Vie osoitin nimen päälle, niin näet sen englanniksi.",
+  "tagline": "Mikä muuttui kussakin Managerin versiossa ja miksi.",
+  "home": {
+    "description": "Mikä muuttui kussakin Manager.io-kirjanpito-ohjelman versiossa ja miksi. Uusin ensin.",
+    "title": "Mikä muuttui ja miksi",
+    "intro": "Kaikki Managerin versiot, uusin ensin. Jokainen kirjoitus kertoo, mikä on toisin päivityksen jälkeen, miksi se on parempi ja tarvitseeko sinun tehdä jotakin.",
+    "guidesHint": "Etsitkö tietoa siitä, miten jokin toimii nyt? {guides} pidetään ajan tasalla uusimman version kanssa. Tämä sivusto on historia.",
+    "guidesWord": "Oppaat"
+  },
+  "notFound": {
+    "title": "Sivua ei löytynyt",
+    "text": "Valitettavasti emme löytäneet etsimääsi sivua."
+  },
+  "boxes": {
+    "note": "Huomautus",
+    "tip": "Vinkki",
+    "warning": "Varo",
+    "example": "Esimerkki",
+    "action": "Mitä sinun pitää tehdä"
+  },
+  "areas": {
+    "Inventory": "Varasto",
+    "Sales orders": "Myyntitilaukset",
+    "Purchase orders": "Ostotilaukset",
+    "Translations": "Käännökset",
+    "Security": "Tietoturva",
+    "Users": "Käyttäjät",
+    "Business files": "Yritystiedostot",
+    "Reports": "Raportit",
+    "Balances": "Saldot",
+    "Performance": "Suorituskyky"
+  }
+}

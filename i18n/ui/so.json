@@ -1,0 +1,59 @@
+{
+  "skip": "U bood nuxurka",
+  "releases": "Nuqullada",
+  "allReleases": "Dhammaan nuqullada",
+  "guides": "Tilmaamaha",
+  "forum": "Madasha",
+  "feed": "Quudinta wararka",
+  "download": "Degso",
+  "language": "Luqad",
+  "operatedBy": "Waxaa maamula {legalName}",
+  "sourceCode": "Koodhka isha",
+  "forAi": "Wakiillada AI",
+  "privacy": "Siyaasadda Asturnaanta",
+  "older": "Ka hore",
+  "newer": "Ka cusub",
+  "inThisRelease": "Nuqulkan dhexdiisa",
+  "aside": "Nuqulladu waxay sheegaan waxa is beddelay. Sida Manager maanta u shaqeeyo, akhri {guides}. Su'aalaha waa lagu soo dhaweynayaa {forum}.",
+  "asideGuides": "tilmaamaha",
+  "asideForum": "madasha",
+  "downloadLatest": "Degso nuqulkii ugu dambeeyey",
+  "changesSince": "Isbeddel kasta oo koodhka isha ah tan iyo {version}",
+  "onGitHub": "Nuqulkan oo GitHub ku jira",
+  "interactive": "Is-dhexgal leh",
+  "interactiveTitle": "Wuxuu leeyahay tusaale aad tijaabin karto",
+  "translated": "Boggan si otomaatig ah ayaa looga tarjumay Ingiriisi.",
+  "suggest": "Soo jeedi sixid",
+  "labelHint": "Magacyada badhamada, tabyada iyo tiirarka waxaa loo muujiyey sida ay Manager uga muuqdaan luqaddan. Mid dul geey tilmaamaha mouse-ka si aad Ingiriisi ugu aragto.",
+  "tagline": "Waxa iska beddelay nuqul kasta oo Manager ah, iyo sababta.",
+  "home": {
+    "description": "Waxa iska beddelay nuqul kasta oo softiweerka xisaabaadka ee Manager.io ah, iyo sababta. Kan ugu cusub ayaa ugu horreeya.",
+    "title": "Waxa is beddelay, iyo sababta",
+    "intro": "Nuqul kasta oo Manager ah, kan ugu cusub ayaa ugu horreeya. Qoraal kastaa wuxuu sheegayaa waxa is beddelaya markaad casriyeyso ka dib, sababta uu u wanaagsan yahay, iyo in aad u baahan tahay inaad wax samayso iyo in kale.",
+    "guidesHint": "Ma raadinaysaa sida wax maanta u shaqeeyaan? {guides} waxaa mar kasta lala jaan qaadaa nuqulkii ugu dambeeyey. Boggani waa taariikhda.",
+    "guidesWord": "Tilmaamaha"
+  },
+  "notFound": {
+    "title": "Bogga lama helin",
+    "text": "Waan ka xunnahay, ma aannu helin bogga aad raadinayso."
+  },
+  "boxes": {
+    "note": "Xusuusin",
+    "tip": "Talo",
+    "warning": "Taxaddar",
+    "example": "Tusaale",
+    "action": "Waxa aad u baahan tahay inaad samayso"
+  },
+  "areas": {
+    "Inventory": "Kaydka",
+    "Sales orders": "Amarrada iibka",
+    "Purchase orders": "Codsiyada wax soo iibsashada",
+    "Translations": "Tarjumaadaha",
+    "Security": "Ammaanka",
+    "Users": "Isticmaalayaasha",
+    "Business files": "Faylasha ganacsiga",
+    "Reports": "Warbixino",
+    "Balances": "Haraagyada",
+    "Performance": "Waxqabadka"
+  }
+}

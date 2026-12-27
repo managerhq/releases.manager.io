@@ -1,0 +1,59 @@
+{
+  "skip": "Skip to content",
+  "releases": "Releases",
+  "allReleases": "All releases",
+  "guides": "Guides",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Download",
+  "language": "Language",
+  "operatedBy": "Operated by {legalName}",
+  "sourceCode": "Source code",
+  "forAi": "For AI agents",
+  "privacy": "Privacy Policy",
+  "older": "Older",
+  "newer": "Newer",
+  "inThisRelease": "In this release",
+  "aside": "Releases say what changed. For how Manager works today, read the {guides}. Questions are welcome on the {forum}.",
+  "asideGuides": "guides",
+  "asideForum": "forum",
+  "downloadLatest": "Download the latest version",
+  "changesSince": "Every source change since {version}",
+  "onGitHub": "This version on GitHub",
+  "interactive": "Interactive",
+  "interactiveTitle": "Has an example you can try",
+  "translated": "This page was translated automatically from English.",
+  "suggest": "Suggest a correction",
+  "labelHint": "Names of buttons, tabs and columns are shown as they appear in Manager in this language. Hover over one to see it in English.",
+  "tagline": "What changed in each version of Manager, and why.",
+  "home": {
+    "description": "What changed in each version of Manager.io accounting software, and why. Newest first.",
+    "title": "What changed, and why",
+    "intro": "Every version of Manager, newest first. Each post says what is different after you update, why it is better, and whether you need to do anything.",
+    "guidesHint": "Looking for how something works today? The {guides} are kept up to date with the latest version. This site is the history.",
+    "guidesWord": "guides"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Sorry, we couldn't find the page you're looking for."
+  },
+  "boxes": {
+    "note": "Note",
+    "tip": "Tip",
+    "warning": "Careful",
+    "example": "Example",
+    "action": "What you need to do"
+  },
+  "areas": {
+    "Inventory": "Inventory",
+    "Sales orders": "Sales orders",
+    "Purchase orders": "Purchase orders",
+    "Translations": "Translations",
+    "Security": "Security",
+    "Users": "Users",
+    "Business files": "Business files",
+    "Reports": "Reports",
+    "Balances": "Balances",
+    "Performance": "Performance"
+  }
+}

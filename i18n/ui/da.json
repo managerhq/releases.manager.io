@@ -1,0 +1,59 @@
+{
+  "skip": "Spring til indhold",
+  "releases": "Versioner",
+  "allReleases": "Alle versioner",
+  "guides": "Guider",
+  "forum": "Forum",
+  "feed": "Feed",
+  "download": "Download",
+  "language": "Sprog",
+  "operatedBy": "Drives af {legalName}",
+  "sourceCode": "Kildekode",
+  "forAi": "Til AI-agenter",
+  "privacy": "Privatlivspolitik",
+  "older": "Ældre",
+  "newer": "Nyere",
+  "inThisRelease": "I denne version",
+  "aside": "Her kan du læse, hvad der er ændret. Vil du vide, hvordan Manager virker i dag, så læs {guides}. Spørgsmål er velkomne i {forum}.",
+  "asideGuides": "guiderne",
+  "asideForum": "forummet",
+  "downloadLatest": "Download den nyeste version",
+  "changesSince": "Alle ændringer i kildekoden siden {version}",
+  "onGitHub": "Denne version på GitHub",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har et eksempel, du kan prøve",
+  "translated": "Denne side er oversat automatisk fra engelsk.",
+  "suggest": "Foreslå en rettelse",
+  "labelHint": "Navne på knapper, faner og kolonner vises, som de står i Manager på dette sprog. Hold musen over et navn for at se det på engelsk.",
+  "tagline": "Hvad der er ændret i hver version af Manager, og hvorfor.",
+  "home": {
+    "description": "Hvad der er ændret i hver version af regnskabsprogrammet Manager.io, og hvorfor. Nyeste først.",
+    "title": "Hvad der er ændret, og hvorfor",
+    "intro": "Alle versioner af Manager, nyeste først. Hvert indlæg fortæller, hvad der er anderledes efter opdateringen, hvorfor det er bedre, og om du skal gøre noget.",
+    "guidesHint": "Vil du vide, hvordan noget virker i dag? {guides} holdes opdateret med den nyeste version. Dette site er historikken.",
+    "guidesWord": "Guiderne"
+  },
+  "notFound": {
+    "title": "Siden blev ikke fundet",
+    "text": "Vi kunne desværre ikke finde den side, du leder efter."
+  },
+  "boxes": {
+    "note": "Bemærk",
+    "tip": "Tip",
+    "warning": "Pas på",
+    "example": "Eksempel",
+    "action": "Det skal du gøre"
+  },
+  "areas": {
+    "Inventory": "Lager",
+    "Sales orders": "Ordrebeholdninger",
+    "Purchase orders": "Købsordrer",
+    "Translations": "Oversættelser",
+    "Security": "Sikkerhed",
+    "Users": "Brugere",
+    "Business files": "Virksomhedsfiler",
+    "Reports": "Rapporter",
+    "Balances": "Saldi",
+    "Performance": "Ydeevne"
+  }
+}

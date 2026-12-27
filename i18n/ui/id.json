@@ -1,0 +1,59 @@
+{
+  "skip": "Langsung ke konten",
+  "releases": "Rilis",
+  "allReleases": "Semua rilis",
+  "guides": "Panduan",
+  "forum": "Forum",
+  "feed": "Umpan",
+  "download": "Unduh",
+  "language": "Bahasa",
+  "operatedBy": "Dioperasikan oleh {legalName}",
+  "sourceCode": "Kode sumber",
+  "forAi": "Untuk agen AI",
+  "privacy": "Kebijakan Privasi",
+  "older": "Lebih lama",
+  "newer": "Lebih baru",
+  "inThisRelease": "Dalam rilis ini",
+  "aside": "Rilis menjelaskan apa yang berubah. Untuk mengetahui cara kerja Manager saat ini, baca {guides}. Pertanyaan Anda kami sambut di {forum}.",
+  "asideGuides": "panduan",
+  "asideForum": "forum",
+  "downloadLatest": "Unduh versi terbaru",
+  "changesSince": "Semua perubahan kode sumber sejak {version}",
+  "onGitHub": "Versi ini di GitHub",
+  "interactive": "Interaktif",
+  "interactiveTitle": "Ada contoh yang bisa Anda coba",
+  "translated": "Halaman ini diterjemahkan secara otomatis dari bahasa Inggris.",
+  "suggest": "Usulkan koreksi",
+  "labelHint": "Nama tombol, tab, dan kolom ditampilkan seperti yang muncul di Manager dalam bahasa ini. Arahkan kursor ke salah satunya untuk melihatnya dalam bahasa Inggris.",
+  "tagline": "Apa yang berubah di setiap versi Manager, dan mengapa.",
+  "home": {
+    "description": "Apa yang berubah di setiap versi perangkat lunak akuntansi Manager.io, dan mengapa. Yang terbaru lebih dulu.",
+    "title": "Apa yang berubah, dan mengapa",
+    "intro": "Setiap versi Manager, yang terbaru lebih dulu. Setiap tulisan menjelaskan apa yang berbeda setelah Anda memperbarui, mengapa itu lebih baik, dan apakah ada yang perlu Anda lakukan.",
+    "guidesHint": "Ingin tahu cara kerja sesuatu saat ini? Halaman {guides} selalu diperbarui mengikuti versi terbaru. Situs ini adalah catatan riwayatnya.",
+    "guidesWord": "panduan"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "text": "Maaf, kami tidak dapat menemukan halaman yang Anda cari."
+  },
+  "boxes": {
+    "note": "Catatan",
+    "tip": "Kiat",
+    "warning": "Hati-hati",
+    "example": "Contoh",
+    "action": "Yang perlu Anda lakukan"
+  },
+  "areas": {
+    "Inventory": "Persediaan",
+    "Sales orders": "Pesanan Penjualan",
+    "Purchase orders": "Pesanan Pembelian",
+    "Translations": "Terjemahan",
+    "Security": "Keamanan",
+    "Users": "Pengguna",
+    "Business files": "Berkas bisnis",
+    "Reports": "Laporan",
+    "Balances": "Saldo",
+    "Performance": "Kinerja"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "skip": "Ruka hadi kwenye maudhui",
+  "releases": "Matoleo",
+  "allReleases": "Matoleo yote",
+  "guides": "Miongozo",
+  "forum": "Jukwaa",
+  "feed": "Mlisho",
+  "download": "Pakua",
+  "language": "Lugha",
+  "operatedBy": "Inaendeshwa na {legalName}",
+  "sourceCode": "Msimbo chanzo",
+  "forAi": "Kwa mawakala wa AI",
+  "privacy": "Sera ya Faragha",
+  "older": "La zamani zaidi",
+  "newer": "Jipya zaidi",
+  "inThisRelease": "Katika toleo hili",
+  "aside": "Matoleo yanaeleza kilichobadilika. Ili kujua jinsi Manager inavyofanya kazi leo, soma {guides}. Maswali yanakaribishwa kwenye {forum}.",
+  "asideGuides": "miongozo",
+  "asideForum": "jukwaa",
+  "downloadLatest": "Pakua toleo jipya zaidi",
+  "changesSince": "Kila badiliko la msimbo chanzo tangu {version}",
+  "onGitHub": "Toleo hili kwenye GitHub",
+  "interactive": "Shirikishi",
+  "interactiveTitle": "Lina mfano unaoweza kuujaribu",
+  "translated": "Ukurasa huu ulitafsiriwa kiotomatiki kutoka Kiingereza.",
+  "suggest": "Pendekeza marekebisho",
+  "labelHint": "Majina ya vitufe, vichupo na safu yanaonyeshwa jinsi yanavyoonekana ndani ya Manager katika lugha hii. Weka kielekezi juu ya jina ili kuliona kwa Kiingereza.",
+  "tagline": "Kilichobadilika katika kila toleo la Manager, na kwa nini.",
+  "home": {
+    "description": "Kilichobadilika katika kila toleo la programu ya uhasibu ya Manager.io, na kwa nini. Jipya zaidi kwanza.",
+    "title": "Kilichobadilika, na kwa nini",
+    "intro": "Kila toleo la Manager, jipya zaidi kwanza. Kila makala inaeleza kilicho tofauti baada ya kusasisha, kwa nini ni bora, na kama unahitaji kufanya chochote.",
+    "guidesHint": "Unatafuta jinsi jambo fulani linavyofanya kazi leo? {guides} husasishwa kulingana na toleo jipya zaidi. Tovuti hii ni historia.",
+    "guidesWord": "Miongozo"
+  },
+  "notFound": {
+    "title": "Ukurasa haujapatikana",
+    "text": "Samahani, hatukuweza kupata ukurasa unaoutafuta."
+  },
+  "boxes": {
+    "note": "Kumbuka",
+    "tip": "Dokezo",
+    "warning": "Tahadhari",
+    "example": "Mfano",
+    "action": "Unachohitaji kufanya"
+  },
+  "areas": {
+    "Inventory": "Bidhaa ghalani",
+    "Sales orders": "Maombi ya kuuza bidhaa",
+    "Purchase orders": "Maagizo ya manunuzi",
+    "Translations": "Tafsiri",
+    "Security": "Usalama",
+    "Users": "Watumiaji",
+    "Business files": "Mafaili ya biashara",
+    "Reports": "Ripoti",
+    "Balances": "Masalio",
+    "Performance": "Utendaji"
+  }
+}

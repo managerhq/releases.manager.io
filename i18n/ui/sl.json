@@ -1,0 +1,59 @@
+{
+  "skip": "Preskoči na vsebino",
+  "releases": "Izdaje",
+  "allReleases": "Vse izdaje",
+  "guides": "Navodila",
+  "forum": "Forum",
+  "feed": "Vir novic",
+  "download": "Prenos",
+  "language": "Jezik",
+  "operatedBy": "Upravlja {legalName}",
+  "sourceCode": "Izvorna koda",
+  "forAi": "Za agente UI",
+  "privacy": "Pravilnik o zasebnosti",
+  "older": "Starejše",
+  "newer": "Novejše",
+  "inThisRelease": "V tej izdaji",
+  "aside": "Izdaje povedo, kaj se je spremenilo. Kako Manager deluje danes, preberite v {guides}. Vprašanja so dobrodošla na {forum}.",
+  "asideGuides": "navodilih",
+  "asideForum": "forumu",
+  "downloadLatest": "Prenesite najnovejšo različico",
+  "changesSince": "Vse spremembe izvorne kode od različice {version}",
+  "onGitHub": "Ta različica na GitHubu",
+  "interactive": "Interaktivno",
+  "interactiveTitle": "Vsebuje primer, ki ga lahko preizkusite",
+  "translated": "Ta stran je bila samodejno prevedena iz angleščine.",
+  "suggest": "Predlagajte popravek",
+  "labelHint": "Imena gumbov, zavihkov in stolpcev so prikazana tako, kot so v Managerju v tem jeziku. Postavite kazalec na ime, da ga vidite v angleščini.",
+  "tagline": "Kaj se je spremenilo v vsaki različici Managerja in zakaj.",
+  "home": {
+    "description": "Kaj se je spremenilo v vsaki različici računovodskega programa Manager.io in zakaj. Najnovejše najprej.",
+    "title": "Kaj se je spremenilo in zakaj",
+    "intro": "Vse različice Managerja, najnovejše najprej. Vsaka objava pove, kaj je po posodobitvi drugače, zakaj je bolje in ali morate kaj storiti.",
+    "guidesHint": "Iščete, kako nekaj deluje danes? {guides} so vedno usklajena z najnovejšo različico. Ta stran je zgodovina.",
+    "guidesWord": "Navodila"
+  },
+  "notFound": {
+    "title": "Strani ni mogoče najti",
+    "text": "Žal strani, ki jo iščete, nismo našli."
+  },
+  "boxes": {
+    "note": "Opomba",
+    "tip": "Namig",
+    "warning": "Pozor",
+    "example": "Primer",
+    "action": "Kaj morate storiti"
+  },
+  "areas": {
+    "Inventory": "Zaloge",
+    "Sales orders": "Naročila",
+    "Purchase orders": "Naročilnice",
+    "Translations": "Prevodi",
+    "Security": "Varnost",
+    "Users": "Uporabniki",
+    "Business files": "Datoteke podjemov",
+    "Reports": "Poročila",
+    "Balances": "Saldi",
+    "Performance": "Hitrost delovanja"
+  }
+}

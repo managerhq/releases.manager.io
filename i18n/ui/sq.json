@@ -1,0 +1,59 @@
+{
+  "skip": "Kalo te përmbajtja",
+  "releases": "Versionet",
+  "allReleases": "Të gjitha versionet",
+  "guides": "Udhëzuesit",
+  "forum": "Forumi",
+  "feed": "Feed",
+  "download": "Shkarko",
+  "language": "Gjuha",
+  "operatedBy": "Administrohet nga {legalName}",
+  "sourceCode": "Kodi burimor",
+  "forAi": "Për agjentët e IA-së",
+  "privacy": "Politika e privatësisë",
+  "older": "Më të vjetra",
+  "newer": "Më të reja",
+  "inThisRelease": "Në këtë version",
+  "aside": "Këtu tregohet çfarë ka ndryshuar. Për mënyrën si funksionon Manager-i sot, lexoni {guides}. Pyetjet janë të mirëpritura në {forum}.",
+  "asideGuides": "udhëzuesit",
+  "asideForum": "forum",
+  "downloadLatest": "Shkarkoni versionin më të fundit",
+  "changesSince": "Çdo ndryshim në kodin burimor që nga {version}",
+  "onGitHub": "Ky version në GitHub",
+  "interactive": "Interaktive",
+  "interactiveTitle": "Ka një shembull që mund ta provoni",
+  "translated": "Kjo faqe është përkthyer automatikisht nga anglishtja.",
+  "suggest": "Sugjeroni një korrigjim",
+  "labelHint": "Emrat e butonave, skedave dhe kolonave shfaqen ashtu siç duken në Manager në këtë gjuhë. Mbajeni treguesin mbi njërin për ta parë në anglisht.",
+  "tagline": "Çfarë ka ndryshuar në secilin version të Manager-it dhe pse.",
+  "home": {
+    "description": "Çfarë ka ndryshuar në secilin version të programit të kontabilitetit Manager.io dhe pse. Më të rejat në fillim.",
+    "title": "Çfarë ka ndryshuar dhe pse",
+    "intro": "Të gjitha versionet e Manager-it, duke filluar nga më i riu. Çdo shkrim tregon çfarë është ndryshe pasi të përditësoni, pse është më mirë dhe nëse duhet të bëni diçka.",
+    "guidesHint": "Po kërkoni si funksionon diçka sot? {guides} mbahen të përditësuar me versionin më të fundit. Kjo faqe është historiku.",
+    "guidesWord": "Udhëzuesit"
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Na vjen keq, nuk e gjetëm dot faqen që po kërkoni."
+  },
+  "boxes": {
+    "note": "Shënim",
+    "tip": "Këshillë",
+    "warning": "Kujdes",
+    "example": "Shembull",
+    "action": "Çfarë duhet të bëni"
+  },
+  "areas": {
+    "Inventory": "Stoku",
+    "Sales orders": "Porositë e shitjeve",
+    "Purchase orders": "Porositë e furnizimit",
+    "Translations": "Përkthimet",
+    "Security": "Siguria",
+    "Users": "Përdoruesit",
+    "Business files": "Skedarët e biznesit",
+    "Reports": "Raportet",
+    "Balances": "Gjendjet",
+    "Performance": "Shpejtësia"
+  }
+}

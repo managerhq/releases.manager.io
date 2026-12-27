@@ -1,29 +1,39 @@
 ---
 layout: layout.njk
-description: "What changed in each version of Manager.io accounting software, and why. Newest first."
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}"
+eleventyComputed:
+  lang: "{{ entry.lang }}"
+  key: "/"
+  description: "{{ ui[entry.lang].home.description }}"
 ---
-{# The home page: every release, newest first, grouped by month. #}
+{# The home page, once per language in src/_data/languages.json: every release, newest first, grouped by month. #}
+{% set T = ui[lang] %}
+{% set H = T.home %}
 <div class="border-b border-slate-200 bg-gradient-to-b from-indigo-50/70 to-white">
     <div class="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
-        <h1 class="max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">What changed, and why</h1>
-        <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">Every version of Manager, newest first. Each post says what is different after you update, the reason for the change, and whether you need to do anything.</p>
-        <p class="mt-4 max-w-2xl text-sm leading-6 text-slate-500">Looking for how something works today? The <a class="font-semibold text-indigo-700 hover:underline" href="{{ site.guides }}">guides</a> are kept up to date with the latest version. This site is the history.</p>
+        <h1 class="max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">{{ H.title }}</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">{{ H.intro }}</p>
+        <p class="mt-4 max-w-2xl text-sm leading-6 text-slate-500">{{ H.guidesHint | fillLinks({ guides: [H.guidesWord, site.guides + (lang | home)] }) | safe }}</p>
     </div>
 </div>
 
 <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-    {% for month in collections.releases | byMonth %}
+    {% for month in collections.releases | inLang(lang) | byMonth(lang) %}
     <section class="{% if not loop.first %}mt-14{% endif %}">
         <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-500">{{ month.label }}</h2>
         <ol class="mt-4 border-s border-slate-200">
             {% for release in month.releases %}
-            <li class="relative ps-6 sm:ps-8 {% if not loop.first %}mt-10{% endif %}">
+            <li class="relative ps-6 sm:ps-8 {% if not loop.first %}mt-10{% endif %}"{% if release.data.lang != lang %} lang="{{ release.data.lang }}" dir="ltr"{% endif %}>
                 <span class="absolute -start-[5px] top-2 h-2.5 w-2.5 rounded-full border-2 border-white bg-indigo-500 ring-1 ring-indigo-200" aria-hidden="true"></span>
                 <p class="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-slate-500">
                     <a href="{{ release.url }}" class="rounded-md bg-slate-900 px-2 py-0.5 font-mono text-sm font-semibold text-white hover:bg-indigo-700">{{ release.data.version }}</a>
-                    <time datetime="{{ release.data.released | isoDate }}">{{ release.data.released | longDate }}</time>
-                    {% for area in release.data.areas %}<span class="chip">{{ area }}</span>{% endfor %}
-                    {% if release.data.widgets %}<span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-800" title="This release has an example you can try">Interactive</span>{% endif %}
+                    <time datetime="{{ release.data.released | isoDate }}">{{ release.data.released | longDate(lang) }}</time>
+                    {% for area in release.data.areas %}<span class="chip">{{ T.areas[area] or area }}</span>{% endfor %}
+                    {% if release.data.widgets %}<span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-800" title="{{ T.interactiveTitle }}">{{ T.interactive }}</span>{% endif %}
                 </p>
                 <h3 class="mt-3 text-2xl font-semibold tracking-tight text-slate-900"><a href="{{ release.url }}" class="hover:text-indigo-700">{{ release.data.title }}</a></h3>
                 <p class="mt-2 max-w-3xl leading-7 text-slate-600">{{ release.data.description }}</p>

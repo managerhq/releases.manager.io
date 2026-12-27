@@ -1,0 +1,59 @@
+{
+  "skip": "Pereiti prie turinio",
+  "releases": "Versijos",
+  "allReleases": "Visos versijos",
+  "guides": "Vedliai",
+  "forum": "Forumas",
+  "feed": "Sklaidos kanalas",
+  "download": "Atsisiųsti",
+  "language": "Kalba",
+  "operatedBy": "Svetainę valdo {legalName}",
+  "sourceCode": "Išeities kodas",
+  "forAi": "DI agentams",
+  "privacy": "Privatumo politika",
+  "older": "Senesnė",
+  "newer": "Naujesnė",
+  "inThisRelease": "Šioje versijoje",
+  "aside": "Versijų apžvalgose pasakojama, kas pasikeitė. Apie tai, kaip Manager veikia šiandien, skaitykite {guides}. Klausimų laukiame {forum}.",
+  "asideGuides": "vedliuose",
+  "asideForum": "forume",
+  "downloadLatest": "Atsisiųsti naujausią versiją",
+  "changesSince": "Visi išeities kodo pakeitimai nuo {version}",
+  "onGitHub": "Ši versija „GitHub“ svetainėje",
+  "interactive": "Interaktyvu",
+  "interactiveTitle": "Yra pavyzdys, kurį galite išbandyti",
+  "translated": "Šis puslapis automatiškai išverstas iš anglų kalbos.",
+  "suggest": "Pasiūlyti pataisymą",
+  "labelHint": "Mygtukų, skirtukų ir stulpelių pavadinimai rodomi taip, kaip jie atrodo Manager šia kalba. Užveskite žymeklį ant pavadinimo ir pamatysite jį angliškai.",
+  "tagline": "Kas pasikeitė kiekvienoje Manager versijoje ir kodėl.",
+  "home": {
+    "description": "Kas pasikeitė kiekvienoje apskaitos programos Manager.io versijoje ir kodėl. Naujausios viršuje.",
+    "title": "Kas pasikeitė ir kodėl",
+    "intro": "Visos Manager versijos, naujausios viršuje. Kiekviename įraše pasakojama, kas bus kitaip atnaujinus, kodėl taip geriau ir ar jums reikia ką nors daryti.",
+    "guidesHint": "Ieškote, kaip kas nors veikia šiandien? Tam skirti {guides}, kurie nuolat atnaujinami pagal naujausią versiją. Ši svetainė yra istorija.",
+    "guidesWord": "vedliai"
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "text": "Atsiprašome, nepavyko rasti puslapio, kurio ieškote."
+  },
+  "boxes": {
+    "note": "Pastaba",
+    "tip": "Patarimas",
+    "warning": "Atsargiai",
+    "example": "Pavyzdys",
+    "action": "Ką jums reikia padaryti"
+  },
+  "areas": {
+    "Inventory": "Inventorius",
+    "Sales orders": "Pardavimų užsakymai",
+    "Purchase orders": "Pirkimų užsakymai",
+    "Translations": "Vertimai",
+    "Security": "Saugumas",
+    "Users": "Naudotojai",
+    "Business files": "Įmonių failai",
+    "Reports": "Ataskaitos",
+    "Balances": "Balansai",
+    "Performance": "Sparta"
+  }
+}

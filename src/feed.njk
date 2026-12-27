@@ -1,18 +1,23 @@
 ---
-permalink: /feed.xml
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}feed.xml"
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-{#- Atom feed of the 20 newest releases, with the full text of each. #}
-<feed xmlns="http://www.w3.org/2005/Atom">
+{#- Atom feed of the 20 newest releases with the full text of each, once per language. #}
+{%- set localReleases = collections.releases | inLang(entry.lang) %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ entry.lang }}">
   <title>{{ site.name }}</title>
-  <subtitle>{{ site.tagline }}</subtitle>
-  <link href="{{ site.url }}/feed.xml" rel="self"/>
-  <link href="{{ site.url }}/"/>
-  <id>{{ site.url }}/</id>
-  <updated>{{ collections.releases[0].data.released | isoTime }}</updated>
+  <subtitle>{{ ui[entry.lang].tagline }}</subtitle>
+  <link href="{{ site.url }}{{ entry.url }}feed.xml" rel="self"/>
+  <link href="{{ site.url }}{{ entry.url }}"/>
+  <id>{{ site.url }}{{ entry.url }}</id>
+  <updated>{{ localReleases[0].data.released | isoTime }}</updated>
   <author><name>Manager.io</name></author>
-{%- for release in collections.releases.slice(0, 20) %}
+{%- for release in localReleases.slice(0, 20) %}
   <entry>
     <title>{{ release.data.version }}: {{ release.data.title }}</title>
     <link href="{{ site.url }}{{ release.url }}"/>

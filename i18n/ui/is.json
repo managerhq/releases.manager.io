@@ -1,0 +1,59 @@
+{
+  "skip": "Beint í efni",
+  "releases": "Útgáfur",
+  "allReleases": "Allar útgáfur",
+  "guides": "Leiðbeiningar",
+  "forum": "Spjallborð",
+  "feed": "Fréttaveita",
+  "download": "Sækja",
+  "language": "Tungumál",
+  "operatedBy": "Rekið af {legalName}",
+  "sourceCode": "Frumkóði",
+  "forAi": "Fyrir gervigreindarfulltrúa",
+  "privacy": "Persónuverndarstefna",
+  "older": "Eldri",
+  "newer": "Nýrri",
+  "inThisRelease": "Í þessari útgáfu",
+  "aside": "Útgáfusíðurnar segja hvað breyttist. Til að sjá hvernig Manager virkar í dag skaltu lesa {guides}. Spurningar eru velkomnar á {forum}.",
+  "asideGuides": "leiðbeiningarnar",
+  "asideForum": "spjallborðinu",
+  "downloadLatest": "Sækja nýjustu útgáfuna",
+  "changesSince": "Allar breytingar á frumkóða frá {version}",
+  "onGitHub": "Þessi útgáfa á GitHub",
+  "interactive": "Gagnvirkt",
+  "interactiveTitle": "Með dæmi sem þú getur prófað",
+  "translated": "Þessi síða var þýdd sjálfvirkt úr ensku.",
+  "suggest": "Stinga upp á leiðréttingu",
+  "labelHint": "Heiti hnappa, flipa og dálka eru sýnd eins og þau birtast í Manager á þessu tungumáli. Haltu bendlinum yfir heiti til að sjá það á ensku.",
+  "tagline": "Hvað breyttist í hverri útgáfu af Manager, og hvers vegna.",
+  "home": {
+    "description": "Hvað breyttist í hverri útgáfu af bókhaldsforritinu Manager.io, og hvers vegna. Það nýjasta fyrst.",
+    "title": "Hvað breyttist, og hvers vegna",
+    "intro": "Allar útgáfur af Manager, sú nýjasta fyrst. Hver færsla segir hvað er öðruvísi eftir að þú uppfærir, hvers vegna það er betra og hvort þú þurfir að gera eitthvað.",
+    "guidesHint": "Viltu vita hvernig eitthvað virkar í dag? Þá eru það {guides}, sem er haldið við í takt við nýjustu útgáfuna. Þessi vefur er sagan.",
+    "guidesWord": "leiðbeiningarnar"
+  },
+  "notFound": {
+    "title": "Síðan fannst ekki",
+    "text": "Því miður fundum við ekki síðuna sem þú leitar að."
+  },
+  "boxes": {
+    "note": "Athugið",
+    "tip": "Ábending",
+    "warning": "Varúð",
+    "example": "Dæmi",
+    "action": "Það sem þú þarft að gera"
+  },
+  "areas": {
+    "Inventory": "Birgðir",
+    "Sales orders": "Sölupantanir",
+    "Purchase orders": "Innkaupapantanir",
+    "Translations": "Þýðingar",
+    "Security": "Öryggi",
+    "Users": "Notendur",
+    "Business files": "Fyrirtækjaskrár",
+    "Reports": "Skýrslur",
+    "Balances": "Stöður",
+    "Performance": "Afköst"
+  }
+}

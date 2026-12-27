@@ -1,6 +1,8 @@
+{# Addresses of the sister sites in the reader's language. The guides exist in the same languages. #}
+{%- set guidesHome = site.guides + (lang | home) %}
 <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-    <div class="mx-auto flex max-w-[90rem] items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <a href="/" class="flex flex-none items-center">
+    <div class="mx-auto flex max-w-[90rem] items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6 lg:px-8">
+        <a href="{{ lang | home }}" class="flex flex-none items-center">
             <svg height="32" width="32" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <defs>
                     <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -11,14 +13,28 @@
                 <rect x="0" y="0" width="200" height="200" fill="url(#redGradient)" rx="40" ry="40"/>
                 <text x="100" y="50%" dy="0.35em" font-family="Arial" font-size="150" fill="white" text-anchor="middle">M</text>
             </svg>
-            <span class="mx-2 text-lg font-semibold text-slate-800">MANAGER <span class="font-normal text-slate-500">RELEASES</span></span>
+            <span class="mx-2 text-lg font-semibold text-slate-800" dir="ltr">MANAGER <span class="font-normal text-slate-500">RELEASES</span></span>
         </a>
 
         <nav class="ms-auto flex flex-none items-center gap-x-1">
-            <a href="{{ site.guides }}" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 sm:block">Guides</a>
-            <a href="{{ site.forum }}" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 sm:block">Forum</a>
-            <a href="/feed.xml" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 md:block">Feed</a>
-            <a href="{{ site.main }}/download/" class="rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500">Download</a>
+            <a href="{{ guidesHome }}" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 md:block">{{ T.guides }}</a>
+            <a href="{{ site.forum }}" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 md:block">{{ T.forum }}</a>
+            <a href="{{ lang | home }}feed.xml" class="hidden rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 lg:block">{{ T.feed }}</a>
+            <a href="{{ site.main }}/download/" class="hidden rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 sm:block">{{ T.download }}</a>
         </nav>
+
+        {# Language switcher: the same page in each language, or that language's home page if it is not translated yet. #}
+        {% if languages.length > 1 %}
+        <details class="relative flex-none" id="language-menu">
+            <summary class="flex cursor-pointer list-none items-center gap-1.5 rounded-md px-2 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100" aria-label="{{ T.language }}">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="hidden sm:inline">{{ language.native }}</span>
+            </summary>
+            <ul class="absolute end-0 z-10 mt-2 max-h-[70vh] w-48 overflow-y-auto rounded-lg border border-slate-200 bg-white p-1 text-sm shadow-xl sm:w-[32rem] sm:columns-3 sm:gap-1">
+                {% for alternate in (versions if versions.length else (collections.releases | alternates("/", false))) %}
+                <li class="break-inside-avoid"><a href="{{ alternate.url }}" lang="{{ alternate.code }}" dir="{{ alternate.dir }}" class="block rounded-md px-3 py-1.5 hover:bg-indigo-50{% if alternate.code == lang %} font-semibold text-indigo-700{% endif %}{% if not alternate.exists %} text-slate-400{% endif %}">{{ alternate.native }}</a></li>
+                {% endfor %}
+            </ul>
+        </details>
+        {% endif %}
     </div>
 </header>

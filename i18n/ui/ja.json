@@ -1,0 +1,59 @@
+{
+  "skip": "本文へスキップ",
+  "releases": "リリース",
+  "allReleases": "すべてのリリース",
+  "guides": "ガイド",
+  "forum": "フォーラム",
+  "feed": "フィード",
+  "download": "ダウンロード",
+  "language": "言語",
+  "operatedBy": "運営：{legalName}",
+  "sourceCode": "ソースコード",
+  "forAi": "AIエージェント向け",
+  "privacy": "プライバシーポリシー",
+  "older": "前へ",
+  "newer": "次へ",
+  "inThisRelease": "このリリースの内容",
+  "aside": "リリースでは、何が変わったかをお伝えします。現在のManagerの使い方については{guides}をご覧ください。ご質問は{forum}でお待ちしています。",
+  "asideGuides": "ガイド",
+  "asideForum": "フォーラム",
+  "downloadLatest": "最新バージョンをダウンロード",
+  "changesSince": "{version} 以降のソースコードの変更すべて",
+  "onGitHub": "GitHubでこのバージョンを見る",
+  "interactive": "体験できます",
+  "interactiveTitle": "試せるサンプルがあります",
+  "translated": "このページは英語から自動翻訳されました。",
+  "suggest": "修正を提案する",
+  "labelHint": "ボタン、タブ、列の名前は、この言語のManagerに表示されるとおりに記載しています。カーソルを合わせると英語の名前が表示されます。",
+  "tagline": "Managerの各バージョンで何が変わったのか、そしてその理由。",
+  "home": {
+    "description": "会計ソフトManager.ioの各バージョンで何が変わったのか、そしてその理由。新しい順に掲載しています。",
+    "title": "何が変わったのか、そしてその理由",
+    "intro": "Managerのすべてのバージョンを、新しい順に掲載しています。それぞれの記事で、アップデート後に何が変わるのか、なぜ良くなったのか、何かする必要があるのかをお伝えします。",
+    "guidesHint": "現在の使い方をお探しですか？{guides}は常に最新バージョンに合わせて更新されています。このサイトは、これまでの歩みの記録です。",
+    "guidesWord": "ガイド"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "text": "申し訳ありません。お探しのページは見つかりませんでした。"
+  },
+  "boxes": {
+    "note": "メモ",
+    "tip": "ヒント",
+    "warning": "ご注意",
+    "example": "例",
+    "action": "必要な対応"
+  },
+  "areas": {
+    "Inventory": "在庫",
+    "Sales orders": "販売注文",
+    "Purchase orders": "購入注文",
+    "Translations": "翻訳",
+    "Security": "セキュリティ",
+    "Users": "ユーザー",
+    "Business files": "ビジネスファイル",
+    "Reports": "レポート",
+    "Balances": "残高",
+    "Performance": "パフォーマンス"
+  }
+}

@@ -1,16 +1,27 @@
 ---
-permalink: /llms.txt
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}llms.txt"
 eleventyExcludeFromCollections: true
 ---
-# {{ site.name }}
+{%- set language = entry.lang | language -%}
+# {{ site.name }}{% if entry.lang != "en" %} ({{ language.name }}){% endif %}
 
 > A chronological account of what changed in each published version of Manager.io accounting software (desktop, server and cloud editions), and why. Newest first.
 
-Version numbers are dates: 26.12.27 was released on 27 December 2026. Each release describes behaviour as it was when that version came out. For how Manager works today, use the guides: {{ site.guides }}/llms.txt
+Version numbers are dates: 26.12.27 was released on 27 December 2026. Each release describes behaviour as it was when that version came out. For how Manager works today, use the guides: {{ site.guides }}{{ entry.url }}llms.txt
 
-Every release is also available as Markdown: add `index.md` to its address. All releases in one file: {{ site.url }}/llms-full.txt
+Every release is also available as Markdown: add `index.md` to its address. All releases in one file: {{ site.url }}{{ entry.url }}llms-full.txt
 
+Names of buttons, tabs and columns in Manager are written in `code style`, exactly as they appear on screen in {{ language.name }}.
+{% if entry.lang == "en" %}
+The releases are written in English. Translations: {% for other in languages %}{% if other.code != "en" %}[{{ other.name }}]({{ site.url }}/{{ other.code }}/llms.txt){% if not loop.last %}, {% endif %}{% endif %}{% endfor %}. In a translation, on-screen names use the wording of Manager in that language.
+{% else %}
+This is the {{ language.name }} translation. The English original is at {{ site.url }}/llms.txt. Releases not translated yet are listed in English.
+{% endif %}
 ## Releases
 
-{% for release in collections.releases %}- [{{ release.data.version }}: {{ release.data.title | safe }}]({{ site.url }}{{ release.url }}index.md) ({{ release.data.released | isoDate }}): {{ release.data.description | safe }}
+{% for release in collections.releases | inLang(entry.lang) %}- [{{ release.data.version }}: {{ release.data.title | safe }}]({{ site.url }}{{ release.url }}index.md) ({{ release.data.released | isoDate }}): {{ release.data.description | safe }}
 {% endfor %}

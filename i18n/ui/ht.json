@@ -44,6 +44,10 @@
     "example": "Egzanp",
     "action": "Sa ou bezwen fè"
   },
+  "example": {
+    "tryIt": "Eseye l",
+    "failed": "Egzanp entèaktif sa a pa t ka kòmanse."
+  },
   "areas": {
     "Inventory": "Envantè",
     "Sales orders": "Kòman Vant",

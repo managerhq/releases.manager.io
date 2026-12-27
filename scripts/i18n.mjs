@@ -7,21 +7,37 @@
 //   node scripts/i18n.mjs check <lang>                    compare the structure of each translation with its source
 //   node scripts/i18n.mjs stamp <lang>                    write sourceHash into translations that lack it
 //   node scripts/i18n.mjs strings <lang>                  site text and example text: every key there, placeholders kept
+//   node scripts/i18n.mjs examples <release>              print the English text of that release's interactive examples
+//
+// A release is a folder, src/releases/<version>/: en.md is the post, <lang>.md a translation and <name>.js an
+// interactive example. The text of the examples in a language is "strings" in the front matter of <lang>.md.
 //
 // How translation works is described in README.md under "Languages".
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import matter from "gray-matter";
 
 const root = process.cwd();
-const guidesDir = path.join(root, "src", "releases");
-const translationsDir = path.join(root, "src", "translations");
+const releasesDir = path.join(root, "src", "releases");
 const [command, ...args] = process.argv.slice(2);
 
 const read = (file) => fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
-const walk = (dir) => !fs.existsSync(dir) ? [] : fs.readdirSync(dir, { withFileTypes: true })
-  .flatMap((e) => e.isDirectory() ? walk(path.join(dir, e.name)) : e.name.endsWith(".md") ? [path.join(dir, e.name)] : []);
-const guides = () => walk(guidesDir).map((file) => path.relative(guidesDir, file).replace(/\\/g, "/")).sort();
+const releases = () => fs.readdirSync(releasesDir, { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(releasesDir, e.name, "en.md"))).map((e) => e.name).sort();
+const post = (release, lang = "en") => path.join(releasesDir, release, `${lang}.md`);
+// Every English sentence the interactive examples of a release show: the first argument of each
+// Kit.t("…") call or, after  var t = Kit.t,  of each t("…") call. Comment lines hold examples, not text that is shown.
+const literal = '"((?:[^"\\\\\\n]|\\\\.)*)"';
+function exampleStrings(release) {
+  const dir = path.join(releasesDir, release), found = new Set();
+  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".js")).sort()) {
+    const source = read(path.join(dir, file)).split("\n").filter((line) => !/^\s*\/\//.test(line)).join("\n");
+    for (const pattern of [new RegExp("\\bKit\\.t\\(\\s*" + literal, "g"), new RegExp("(?<![\\w.$])t\\(\\s*" + literal, "g")]) {
+      for (const match of source.matchAll(pattern)) found.add(JSON.parse('"' + match[1].replace(/\\'/g, "'") + '"'));
+    }
+  }
+  return [...found].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+}
 export const hash = (text) => crypto.createHash("sha1").update(text.replace(/\r\n/g, "\n")).digest("hex").slice(0, 12);
 const split = (text) => { const m = text.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/); return m ? { front: m[1], body: m[2] } : { front: "", body: text }; };
 const withoutFences = (text) => text.replace(/^```[\s\S]*?^```/gm, "");
@@ -59,9 +75,9 @@ if (command === "sync") {
 else if (command === "glossary") {
   const [lang, ...only] = args;
   const { labels, strings } = loadTerms(lang);
-  const files = only.length ? only : guides();
+  const files = only.length ? only.map((name) => name.replace(/\.md$/, "")) : releases();
   const out = {};
-  for (const file of files) for (const label of labelsIn(read(path.join(guidesDir, file)))) {
+  for (const file of files) for (const label of labelsIn(read(post(file)))) {
     const key = labels[label];
     if (key && strings[key] && strings[key] !== label) out[label] = strings[key];
   }
@@ -82,11 +98,11 @@ else if (command === "term") {
 else if (command === "status") {
   const [lang] = args;
   const missing = [], stale = [], current = [];
-  for (const file of guides()) {
-    const target = path.join(translationsDir, lang, file);
+  for (const file of releases()) {
+    const target = post(file, lang);
     if (!fs.existsSync(target)) { missing.push(file); continue; }
     const stamp = (split(read(target)).front.match(/^sourceHash:\s*"?([0-9a-f]+)"?/m) || [])[1];
-    (stamp === hash(read(path.join(guidesDir, file))) ? current : stale).push(file);
+    (stamp === hash(read(post(file))) ? current : stale).push(file);
   }
   console.log(`${lang}: ${current.length} current, ${stale.length} out of date, ${missing.length} missing`);
   for (const file of stale) console.log("  out of date  " + file);
@@ -95,13 +111,13 @@ else if (command === "status") {
 
 else if (command === "stamp") {
   const [lang] = args;
-  for (const file of guides()) {
-    const target = path.join(translationsDir, lang, file);
+  for (const file of releases()) {
+    const target = post(file, lang);
     if (!fs.existsSync(target)) continue;
     const text = read(target);
     const { front, body } = split(text);
     if (/^sourceHash:/m.test(front)) continue;
-    fs.writeFileSync(target, `---\n${front}\nsourceHash: "${hash(read(path.join(guidesDir, file)))}"\n---\n${body}`);
+    fs.writeFileSync(target, `---\n${front}\nsourceHash: "${hash(read(post(file)))}"\n---\n${body}`);
     console.log("stamped " + file);
   }
 }
@@ -126,11 +142,11 @@ else if (command === "check") {
     };
   };
   let bad = 0, checked = 0;
-  for (const file of guides()) {
-    const target = path.join(translationsDir, lang, file);
+  for (const file of releases()) {
+    const target = post(file, lang);
     if (!fs.existsSync(target)) continue;
     checked++;
-    const source = read(path.join(guidesDir, file)), translation = read(target);
+    const source = read(post(file)), translation = read(target);
     const a = shape(source), b = shape(translation);
     const problems = Object.keys(a).filter((key) => a[key] !== b[key]);
     const front = split(translation).front;
@@ -170,17 +186,26 @@ else if (command === "strings") {
     }
     for (const key of have.keys()) problems.push(`ui: "${key}" is not a key of en.json`);
   }
-  const list = load("i18n/widget-strings.json"), widgets = load(`i18n/widgets/${lang}.json`);
-  if (list && widgets) {
+  // Each release has its own example text; nothing is shared between releases.
+  for (const release of releases()) {
+    const list = exampleStrings(release);
+    if (!fs.existsSync(post(release, lang))) continue; // "status" reports a missing translation
+    let strings;
+    try { strings = matter(read(post(release, lang))).data.strings ?? {}; } catch (error) { problems.push(`${release}: front matter is not valid`); continue; }
     for (const text of list) {
-      if (!widgets[text] || !String(widgets[text]).trim()) problems.push(`widgets: no translation of "${text.slice(0, 60)}"`);
-      else if (holes(text) !== holes(widgets[text])) problems.push(`widgets: "${text.slice(0, 40)}…" must keep ${holes(text)}`);
+      if (!strings[text] || !String(strings[text]).trim()) problems.push(`${release}: no translation of "${text.slice(0, 60)}"`);
+      else if (holes(text) !== holes(strings[text])) problems.push(`${release}: "${text.slice(0, 40)}…" must keep ${holes(text)}`);
     }
-    for (const key of Object.keys(widgets)) if (!list.includes(key)) problems.push(`widgets: "${key.slice(0, 60)}" is not a string of the examples`);
+    for (const key of Object.keys(strings)) if (!list.includes(key)) problems.push(`${release}: "${key.slice(0, 60)}" is not a string of its examples`);
   }
   for (const problem of problems) console.log("  " + problem);
   console.log(`${lang}: site text and examples, ${problems.length} problems`);
   process.exitCode = problems.length ? 1 : 0;
+}
+
+else if (command === "examples") {
+  // What a translator of that release's examples has to translate: "strings" in the front matter of <lang>.md.
+  console.log(JSON.stringify(exampleStrings(String(args[0]).replace(/\.md$/, "")), null, 2));
 }
 
 else if (command) console.log("Unknown command. See the top of scripts/i18n.mjs.");

@@ -44,6 +44,10 @@
     "example": "Shembull",
     "action": "Çfarë duhet të bëni"
   },
+  "example": {
+    "tryIt": "Provojeni",
+    "failed": "Ky shembull interaktiv nuk mundi të niste."
+  },
   "areas": {
     "Inventory": "Stoku",
     "Sales orders": "Porositë e shitjeve",

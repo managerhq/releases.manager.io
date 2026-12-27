@@ -44,6 +44,10 @@
     "example": "示例",
     "action": "您需要做什么"
   },
+  "example": {
+    "tryIt": "试一试",
+    "failed": "这个互动示例无法启动。"
+  },
   "areas": {
     "Inventory": "库存",
     "Sales orders": "销售订单",

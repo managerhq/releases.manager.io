@@ -44,6 +44,10 @@
     "example": "Példa",
     "action": "Mi a teendője"
   },
+  "example": {
+    "tryIt": "Próbálja ki",
+    "failed": "Ez az interaktív példa nem tudott elindulni."
+  },
   "areas": {
     "Inventory": "Készlet",
     "Sales orders": "Értékesítési rendelések",

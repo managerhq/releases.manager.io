@@ -44,6 +44,10 @@
     "example": "Contoh",
     "action": "Yang perlu Anda lakukan"
   },
+  "example": {
+    "tryIt": "Coba",
+    "failed": "Contoh interaktif ini tidak dapat dimulai."
+  },
   "areas": {
     "Inventory": "Persediaan",
     "Sales orders": "Pesanan Penjualan",

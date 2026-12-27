@@ -44,6 +44,10 @@
     "example": "Voorbeeld",
     "action": "Wat je moet doen"
   },
+  "example": {
+    "tryIt": "Probeer het uit",
+    "failed": "Dit interactieve voorbeeld kon niet worden gestart."
+  },
   "areas": {
     "Inventory": "Voorraad",
     "Sales orders": "Verkooporders",

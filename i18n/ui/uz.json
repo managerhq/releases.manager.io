@@ -44,6 +44,10 @@
     "example": "Misol",
     "action": "Nima qilishingiz kerak"
   },
+  "example": {
+    "tryIt": "Sinab ko'ring",
+    "failed": "Bu interaktiv misolni ishga tushirib bo'lmadi."
+  },
   "areas": {
     "Inventory": "Inventar",
     "Sales orders": "Sotish buyurtmalari",

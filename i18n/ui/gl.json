@@ -44,6 +44,10 @@
     "example": "Exemplo",
     "action": "O que ten que facer"
   },
+  "example": {
+    "tryIt": "Próbeo",
+    "failed": "Este exemplo interactivo non puido iniciarse."
+  },
   "areas": {
     "Inventory": "Inventario",
     "Sales orders": "Pedidos de vendas",

@@ -7,9 +7,9 @@ A language has three things to translate:
 
 | What | English source | Translation |
 |---|---|---|
-| The release posts | `src/releases/<version>.md` | `src/translations/<lang>/<version>.md` |
+| The release posts | `src/releases/<version>/en.md` | `src/releases/<version>/<lang>.md` |
 | The text of the site itself | `i18n/ui/en.json` | `i18n/ui/<lang>.json` |
-| The text of the interactive examples | `i18n/widget-strings.json` (a list) | `i18n/widgets/<lang>.json` (`{ "English": "translation" }`) |
+| The text of a release's interactive examples | `node scripts/i18n.mjs examples <version>` (a list) | `strings` in the front matter of `src/releases/<version>/<lang>.md` |
 
 ## The voice
 
@@ -29,10 +29,13 @@ inside a value is written `\"`):
 title: "…"            translated
 description: "…"      translated
 navTitle: "…"         translated; only if the English post has navTitle
+strings:              only if the release has interactive examples; see "Interactive examples"
+  "Before": "…"
+  "{0} chairs to deliver": "…"
 ---
 ```
 
-Do not copy `areas`, `widgets` or `previous`: they are taken from the English post. `sourceHash` is added
+Do not copy `areas` or `previous`: they are taken from the English post. `sourceHash` is added
 afterwards by `node scripts/i18n.mjs stamp <lang>`; do not write it by hand.
 
 ### Rules that are checked by a script
@@ -82,11 +85,15 @@ The same keys as `i18n/ui/en.json`, every value translated. Valid JSON, UTF-8.
 - `areas`: keep the English keys, translate the values. Use Manager's own term where it has one (Inventory,
   Sales orders, Purchase orders, Users, Reports).
 - `boxes.action` is the title of the box that tells the reader what to do after updating.
+- `example.tryIt` is the small badge on every interactive example; `example.failed` is shown if one cannot start.
 
-## Interactive examples (`i18n/widgets/<lang>.json`)
+## Interactive examples (`strings` in the front matter)
 
-One entry for every string in `i18n/widget-strings.json`: the English string is the key, the translation the
-value. Valid JSON, UTF-8.
+The translation of a release that has interactive examples carries their text in its front matter, under
+`strings`: one line for every string that `node scripts/i18n.mjs examples <version>` prints, indented by two
+spaces, the English string as the key and the translation as the value. Put both in double quotes; a double
+quote inside is written `\"`. Nothing is shared between releases: a word such as "Before" is translated in every release
+that shows it, so that a later release can never change an earlier one.
 
 - `{0}`, `{1}`, `{2}` are numbers put in when the example runs. Keep each of them; they may change order.
 - These are names of things on Manager's screen and must be worded exactly as Manager words them in this

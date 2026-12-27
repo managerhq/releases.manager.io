@@ -44,6 +44,10 @@
     "example": "Dæmi",
     "action": "Það sem þú þarft að gera"
   },
+  "example": {
+    "tryIt": "Prófaðu",
+    "failed": "Ekki tókst að ræsa þetta gagnvirka dæmi."
+  },
   "areas": {
     "Inventory": "Birgðir",
     "Sales orders": "Sölupantanir",

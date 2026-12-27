@@ -44,6 +44,10 @@
     "example": "Exemplu",
     "action": "Ce aveți de făcut"
   },
+  "example": {
+    "tryIt": "Încercați",
+    "failed": "Acest exemplu interactiv nu a putut porni."
+  },
   "areas": {
     "Inventory": "Stocuri",
     "Sales orders": "Comenzi clienți",

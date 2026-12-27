@@ -44,6 +44,10 @@
     "example": "Exempel",
     "action": "Det här behöver du göra"
   },
+  "example": {
+    "tryIt": "Prova",
+    "failed": "Det här interaktiva exemplet kunde inte starta."
+  },
   "areas": {
     "Inventory": "Lager",
     "Sales orders": "Kundorder",

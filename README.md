@@ -21,21 +21,39 @@ npm test         # after a build: smoke test of the interactive examples, then a
 
 | Path | Contents |
 |---|---|
-| `src/releases/<version>.md` | One release per file. Published at `/<version>/` |
-| `src/translations/<lang>/<version>.md` | The same release in another language. Published at `/<lang>/<version>/` |
+| `src/releases/<version>/` | One release per folder, with everything that belongs to it. See "One folder per release" |
 | `src/_data/site.json`, `src/_data/languages.json` | Site name and external links; the languages |
-| `i18n/` | Site text, example text and Manager's own terms per language. See "Languages" |
+| `i18n/` | Site text and Manager's own terms per language. See "Languages" |
 | `src/_includes/` | Layouts and partials (`layout`, `release`, `sidebar`, `header`, `footer`) |
 | `src/index.njk` | Home page, once per language: every release, newest first, grouped by month |
 | `src/feed.njk` | Atom feed at `/feed.xml` and `/<lang>/feed.xml` |
 | `src/llms.njk`, `src/llms-full.njk`, `src/release-markdown.njk` | Plain-text versions for AI agents: `/llms.txt`, `/llms-full.txt` and `/<version>/index.md` |
 | `src/css/input.css` | Tailwind entry point and the styles for release text and boxes |
-| `public/` | Copied as is. `public/js/widgets/` holds the interactive examples |
+| `public/` | Copied as is. `public/js/kit.js` holds the helpers the interactive examples are built with |
 | `eleventy.config.js` | Markdown setup, the releases collection, filters, Tailwind build step |
+
+## One folder per release
+
+This is a chronological blog: a post is written once and then left alone. So a release owns everything it
+needs, and shares nothing with another release:
+
+```
+src/releases/26.12.27/
+  en.md                  the post. Published at /26.12.27/
+  de.md, fr.md, …        the same post in another language, with the text of the examples in that
+                         language in its front matter. Published at /de/26.12.27/
+  uninvoiced-goods.js    its interactive examples
+  order-status.js
+```
+
+- An example is never used by two releases, and neither is a translated sentence. If a new post needs
+  something similar to an old one, it gets its own copy. Changing a new post can then never change an old one.
+- What is shared is the site, not the posts: the layouts, the styles, the helpers in `public/js/kit.js`
+  (which have no text of their own), the site text in `i18n/ui/`, the area names, and Manager's own terms.
 
 ## Write a release
 
-Create `src/releases/<version>.md`, named after the release tag in
+Create `src/releases/<version>/en.md`, the folder named after the release tag in
 [managerhq/Manager](https://github.com/managerhq/Manager/releases):
 
 ```
@@ -44,12 +62,11 @@ title: Goods moved before the invoice get their own columns
 description: Two or three sentences. Shown on the home page, in the feed and in llms.txt.
 areas: [Inventory, Sales orders]
 navTitle: Optional shorter title for the sidebar
-widgets: [uninvoiced-goods]
 ---
 Opening paragraph, then one `##` section per change.
 ```
 
-- The file name is the version, and the version is the date: `26.12.27.md` is published at `/26.12.27/`
+- The folder name is the version, and the version is the date: `26.12.27/en.md` is published at `/26.12.27/`
   and dated 27 December 2026. There is no `date` to set.
 - `title` is a headline that says what changed, not the version number.
 - `areas` are the parts of Manager the release touches. They are shown as small labels.
@@ -84,17 +101,18 @@ change and feeling that Manager is getting better and is looked after:
 ### Interactive examples
 
 Where a change is easier to see than to read, show it: a small example in which the reader does something and
-sees "before" beside "now". Put `<div data-widget="name"></div>` on a line of its own and list the name under
-`widgets` in the front matter.
+sees "before" beside "now". Put `<div data-widget="name"></div>` on a line of its own. Every script in the
+folder of the release is loaded on its page; there is nothing to list in the front matter.
 
-- One file per example in `public/js/widgets/<name>.js`, built with the helpers in `kit.js`
-  (`Kit.widget`, `Kit.frame`, `Kit.h`). The existing ones are the pattern to copy.
+- One file per example in the folder of the release, `src/releases/<version>/<name>.js`, built with the
+  helpers in `public/js/kit.js` (`Kit.widget`, `Kit.frame`, `Kit.h`). The existing ones are the pattern to
+  copy, not to reuse: an example belongs to one release.
 - The example follows the rule Manager follows, stated in a comment at the top of the file.
 - Every example has a table or worked example beside it that says the same thing, so the page works without
   JavaScript, in the feed and in the Markdown versions.
 - Keep it to one idea and a few buttons. `npm test` clicks through every example and fails on an error.
 - Every piece of text an example shows goes through `Kit.t("English sentence")`, with `{0}` for a number put
-  in later, so that it can be translated. After changing example text run `node scripts/widget-strings.mjs`.
+  in later, so that it can be translated. `node scripts/i18n.mjs examples <version>` lists them.
 
 ### Conventions
 
@@ -128,11 +146,9 @@ A release with no translation yet is shown in English inside the translated site
 
 | Path | Contents |
 |---|---|
-| `src/translations/<code>/<version>.md` | A translated release. Front matter: `title`, `description`, `navTitle`, `sourceHash` only |
+| `src/releases/<version>/<code>.md` | A translated release: the whole release in that language, in one file. Front matter: `title`, `description`, `navTitle`, `sourceHash` and, if the release has interactive examples, `strings`: their text as `"English": "translation"`. The build writes it into the page |
 | `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, box titles, area names |
-| `i18n/widgets/<code>.json` | Text of the interactive examples: `{ "English": "translation" }`. The build turns it into `/js/widgets/i18n/<code>.js` |
 | `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Copied from the Manager source, never edited here |
-| `i18n/widget-strings.json` | Every English string the interactive examples use, extracted by `scripts/widget-strings.mjs` |
 | `i18n/TRANSLATING.md` | The brief for translators |
 
 **Terminology comes from Manager.** A translated release keeps on-screen names in English inside single
@@ -148,17 +164,17 @@ reader's language; dates and month names are written the way the language writes
 ```
 node scripts/i18n.mjs sync <path to Manager source>   # refresh Manager's terms after a Manager release
 node scripts/i18n.mjs status de                       # which releases are missing or out of date
-node scripts/i18n.mjs glossary de 26.12.27.md         # the terms a translator of that release must use
+node scripts/i18n.mjs glossary de 26.12.27            # the terms a translator of that release must use
 node scripts/i18n.mjs term de "Delivery note"         # look up one term
 node scripts/i18n.mjs check de                        # translation has the same labels, links, tables… as its source
 node scripts/i18n.mjs stamp de                        # record which version of the source a new translation was made from
 node scripts/i18n.mjs strings de                      # site text and example text complete, placeholders kept
-node scripts/widget-strings.mjs                       # refresh the list of strings in the interactive examples
+node scripts/i18n.mjs examples 26.12.27               # the English text of that release's interactive examples
 ```
 
-**A new release** is written in English first, then translated into every language: the post, and any new
-strings of its interactive examples (`i18n/widgets/<code>.json`) and any new area name (`areas` in
-`i18n/ui/<code>.json`). Run `sync` first, so that labels new in that version of Manager are known.
+**A new release** is written in English first, then translated into every language: the post
+(`<code>.md`), the text of its interactive examples (`strings` in the front matter of the same file, all of
+it, also a word an older release has translated already) and any new area name (`areas` in `i18n/ui/<code>.json`). Run `sync` first, so that labels new in that version of Manager are known.
 
 When an English post changes, `status` reports its translations as out of date (the `sourceHash` in the
 translation no longer matches). Re-translate, remove the old `sourceHash` line and run `stamp`.

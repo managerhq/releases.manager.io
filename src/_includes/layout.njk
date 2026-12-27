@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 {#
     Front matter read here:
+      strings      in a translated release: the text of its interactive examples, { "English": "translation" }
       title        shown as "<title> | Manager.io Releases"
       description  meta description, plain text
       noindex      keeps the page out of search engines and out of sitemap.xml
-      widgets      interactive examples used on the page: file names in public/js/widgets/ without ".js"
     Set by data files, not by hand:
+      widgets      interactive examples of a release: the scripts in its folder, without ".js"
       lang         language of the page ("en" unless the page is a translation)
       key          address of the page without its language, shared by all its translations
 #}
@@ -47,13 +48,13 @@
     <link rel="alternate" type="text/plain" title="All releases as plain text" href="{{ lang | home }}llms-full.txt">
     <link rel="stylesheet" href="/style.css">
     <script src="/js/site.js" defer></script>
-    {%- if widgets %}
-    {%- if lang != "en" %}
-    <script src="/js/widgets/i18n/{{ lang }}.js" defer></script>
+    {%- if widgets.length %}
+    {%- if lang != "en" and strings %}
+    <script type="application/json" id="example-strings">{{ strings | inlineJson | safe }}</script>
     {%- endif %}
-    <script src="/js/widgets/kit.js" defer></script>
+    <script src="/js/kit.js" defer data-try-it="{{ T.example.tryIt }}" data-failed="{{ T.example.failed }}"></script>
     {%- for widget in widgets %}
-    <script src="/js/widgets/{{ widget }}.js" defer></script>
+    <script src="{{ key }}{{ widget }}.js" defer></script>
     {%- endfor %}
     {%- endif %}
 </head>

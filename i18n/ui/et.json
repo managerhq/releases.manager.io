@@ -44,6 +44,10 @@
     "example": "Näide",
     "action": "Mida peate tegema"
   },
+  "example": {
+    "tryIt": "Proovige järele",
+    "failed": "Seda interaktiivset näidet ei õnnestunud käivitada."
+  },
   "areas": {
     "Inventory": "Ladu",
     "Sales orders": "Müügitellimused",

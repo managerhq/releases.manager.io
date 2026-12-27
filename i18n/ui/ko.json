@@ -44,6 +44,10 @@
     "example": "예시",
     "action": "해야 할 일"
   },
+  "example": {
+    "tryIt": "직접 해 보기",
+    "failed": "이 체험형 예제를 시작할 수 없습니다."
+  },
   "areas": {
     "Inventory": "재고",
     "Sales orders": "판매주문",

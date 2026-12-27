@@ -44,6 +44,10 @@
     "example": "Esimerkki",
     "action": "Mitä sinun pitää tehdä"
   },
+  "example": {
+    "tryIt": "Kokeile",
+    "failed": "Tätä interaktiivista esimerkkiä ei voitu käynnistää."
+  },
   "areas": {
     "Inventory": "Varasto",
     "Sales orders": "Myyntitilaukset",

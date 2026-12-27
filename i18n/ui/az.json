@@ -44,6 +44,10 @@
     "example": "Nümunə",
     "action": "Nə etməlisiniz"
   },
+  "example": {
+    "tryIt": "Sınayın",
+    "failed": "Bu interaktiv nümunəni başlatmaq mümkün olmadı."
+  },
   "areas": {
     "Inventory": "Mal-Material",
     "Sales orders": "Satış Sifarişləri",

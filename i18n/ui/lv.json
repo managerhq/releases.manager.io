@@ -44,6 +44,10 @@
     "example": "Piemērs",
     "action": "Kas jums jādara"
   },
+  "example": {
+    "tryIt": "Izmēģiniet",
+    "failed": "Šo interaktīvo piemēru neizdevās palaist."
+  },
   "areas": {
     "Inventory": "Krājumi",
     "Sales orders": "Pārdošanas pasūtījumi",

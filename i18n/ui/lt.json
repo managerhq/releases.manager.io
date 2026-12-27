@@ -44,6 +44,10 @@
     "example": "Pavyzdys",
     "action": "Ką jums reikia padaryti"
   },
+  "example": {
+    "tryIt": "Išbandykite",
+    "failed": "Šio interaktyvaus pavyzdžio paleisti nepavyko."
+  },
   "areas": {
     "Inventory": "Inventorius",
     "Sales orders": "Pardavimų užsakymai",

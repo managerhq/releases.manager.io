@@ -31,13 +31,6 @@ const boxTitle = (name, lang) => ui(lang).boxes?.[name] || boxes[name];
 // refreshed with "node scripts/i18n.mjs sync"). A label Manager has no translation for stays in English.
 const labelKeys = json("i18n/labels.json");
 const managerStrings = new Map();
-// Text of the interactive examples (i18n/widgets/<lang>.json, English to translation).
-const widgetText = new Map();
-function widgetStrings(lang) {
-  const file = `i18n/widgets/${lang}.json`;
-  if (!widgetText.has(lang)) widgetText.set(lang, fs.existsSync(file) ? json(file) : {});
-  return widgetText.get(lang);
-}
 function label(english, lang) {
   if (!lang || lang === "en") return null;
   if (!(english in labelKeys)) {
@@ -62,7 +55,7 @@ const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : sour
   .map((part, i) => (i % 2 ? part : part.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (all, text) => "`" + (label(text, lang) ?? text) + "`"))).join(""));
 
 // Which releases exist in which language, to point links at the translation when there is one.
-const translated = (lang, key) => fs.existsSync(`src/translations/${lang}${key.replace(/\/$/, "")}.md`);
+const translated = (lang, key) => fs.existsSync(`src/releases${key}${lang}.md`);
 
 // Manager's version numbers are dates: 26.12.27 is 27 December 2026. Comparing them part by part as numbers
 // puts 26.12.5 before 26.12.15, which comparing them as text would not.
@@ -94,6 +87,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ public: "/" });
   eleventyConfig.addWatchTarget("./src/css/");
   eleventyConfig.addWatchTarget("./public/js/");
+  eleventyConfig.addWatchTarget("./src/releases/");
   eleventyConfig.addWatchTarget("./tailwind.config.js");
   eleventyConfig.addWatchTarget("./i18n/");
 
@@ -128,7 +122,7 @@ export default function (eleventyConfig) {
   const englishIds = new Map();
   const headingIds = (key) => {
     if (!englishIds.has(key)) {
-      const file = `src/releases${key.replace(/\/$/, "")}.md`;
+      const file = `src/releases${key}en.md`;
       const body = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/^---[\s\S]*?\n---\r?\n/, "") : "";
       englishIds.set(key, markdown.parse(body, { lang: "en" }).filter((t) => t.type === "heading_open" && t.attrGet("id")).map((t) => t.attrGet("id")));
     }
@@ -204,6 +198,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("fillLinks", (text, links) => markdown.utils.escapeHtml(String(text ?? "")).replace(/\{(\w+)\}/g, (all, name) =>
     links?.[name] ? `<a class="font-semibold text-indigo-700 hover:underline" href="${links[name][1]}">${markdown.utils.escapeHtml(String(links[name][0]))}</a>` : all));
 
+  // Data written into a page for a script to read. "<" is escaped so that no text can end the script element.
+  eleventyConfig.addFilter("inlineJson", (value) => JSON.stringify(value ?? {}).replace(/</g, "\\u003c"));
+
   // [{ label: "December 2026", releases: [...] }], in the order of the list given.
   eleventyConfig.addFilter("byMonth", (releases, lang) => {
     const months = [];
@@ -235,11 +232,14 @@ export default function (eleventyConfig) {
 
   // Tailwind scans the generated HTML, so it runs after every Eleventy build.
   eleventyConfig.on("eleventy.after", async () => {
-    // Text of the interactive examples: one small script per language, empty when nothing is translated yet.
-    fs.mkdirSync("_site/js/widgets/i18n", { recursive: true });
-    for (const { code } of languages) {
-      if (code === "en") continue;
-      fs.writeFileSync("_site/js/widgets/i18n/" + code + ".js", "window.KitStrings = " + JSON.stringify(widgetStrings(code)) + ";\n");
+    // The interactive examples of each release are published beside it: /26.12.27/<name>.js.
+    // A release only ever loads its own. Their text is in the page itself (see layout.njk).
+    for (const version of fs.readdirSync("src/releases").filter((name) => fs.statSync(`src/releases/${name}`).isDirectory())) {
+      const from = `src/releases/${version}`;
+      const examples = fs.readdirSync(from).filter((name) => name.endsWith(".js"));
+      if (!examples.length) continue;
+      fs.mkdirSync(`_site/${version}`, { recursive: true });
+      for (const name of examples) fs.copyFileSync(`${from}/${name}`, `_site/${version}/${name}`);
     }
     await run(process.execPath, [
       "node_modules/tailwindcss/lib/cli.js",

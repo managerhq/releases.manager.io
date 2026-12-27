@@ -44,6 +44,10 @@
     "example": "例子",
     "action": "你需要做甚麼"
   },
+  "example": {
+    "tryIt": "試試看",
+    "failed": "這個互動示例無法啟動。"
+  },
   "areas": {
     "Inventory": "存貨",
     "Sales orders": "銷售訂單",

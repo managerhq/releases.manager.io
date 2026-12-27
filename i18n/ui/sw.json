@@ -44,6 +44,10 @@
     "example": "Mfano",
     "action": "Unachohitaji kufanya"
   },
+  "example": {
+    "tryIt": "Jaribu",
+    "failed": "Mfano huu shirikishi haukuweza kuanza."
+  },
   "areas": {
     "Inventory": "Bidhaa ghalani",
     "Sales orders": "Maombi ya kuuza bidhaa",

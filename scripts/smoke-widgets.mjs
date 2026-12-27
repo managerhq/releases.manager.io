@@ -1,12 +1,15 @@
-// Loads each interactive example in jsdom, uses every control a few times, and reports errors.
-//   node scripts/smoke-widgets.mjs [widgets folder, default public/js/widgets]
+// Loads each interactive example of each release (src/releases/<version>/<name>.js) in jsdom, uses every
+// control a few times, and reports errors.
+//   node scripts/smoke-widgets.mjs
 // Exits with 1 if any example fails.
 import { JSDOM } from "jsdom";
-import { readFileSync, readdirSync } from "node:fs";
-const dir = process.argv[2] || "public/js/widgets";
-const kit = readFileSync(dir + "/kit.js", "utf8");
+import { readFileSync, readdirSync, statSync } from "node:fs";
+const dir = "src/releases";
+const kit = readFileSync("public/js/kit.js", "utf8");
 let failed = 0;
-for (const file of readdirSync(dir).filter((f) => f.endsWith(".js") && f !== "kit.js")) {
+const files = readdirSync(dir).filter((release) => statSync(dir + "/" + release).isDirectory()).sort()
+  .flatMap((release) => readdirSync(dir + "/" + release).filter((f) => f.endsWith(".js")).map((f) => release + "/" + f));
+for (const file of files) {
   const source = readFileSync(dir + "/" + file, "utf8");
   const names = [...source.matchAll(/Kit\.widget\("([^"]+)"/g)].map((m) => m[1]);
   for (const name of names) {
@@ -29,7 +32,7 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith(".js") && f !== "ki
       }
       if (/NaN|undefined/.test(root.textContent)) errors.push("NaN/undefined in output: " + root.textContent.match(/.{30}(NaN|undefined).{30}/)?.[0]);
     } catch (e) { errors.push(e.stack); }
-    if (errors.length) { failed++; console.log("FAIL", name, "\n ", errors.slice(0, 3).join("\n  ")); } else console.log("ok  ", name);
+    if (errors.length) { failed++; console.log("FAIL", file, "\n ", errors.slice(0, 3).join("\n  ")); } else console.log("ok  ", file);
   }
 }
 process.exit(failed ? 1 : 0);

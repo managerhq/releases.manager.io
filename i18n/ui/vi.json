@@ -44,6 +44,10 @@
     "example": "Ví dụ",
     "action": "Việc bạn cần làm"
   },
+  "example": {
+    "tryIt": "Thử xem",
+    "failed": "Không thể khởi động ví dụ tương tác này."
+  },
   "areas": {
     "Inventory": "Hàng tồn kho",
     "Sales orders": "Đơn đặt hàng bán",

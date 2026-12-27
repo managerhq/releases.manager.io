@@ -44,6 +44,10 @@
     "example": "مثال",
     "action": "ما عليك فعله"
   },
+  "example": {
+    "tryIt": "جرّب",
+    "failed": "تعذّر تشغيل هذا المثال التفاعلي."
+  },
   "areas": {
     "Inventory": "المخزون",
     "Sales orders": "أوامر البيع",

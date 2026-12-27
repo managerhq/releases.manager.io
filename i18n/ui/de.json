@@ -44,6 +44,10 @@
     "example": "Beispiel",
     "action": "Was Sie tun müssen"
   },
+  "example": {
+    "tryIt": "Ausprobieren",
+    "failed": "Dieses interaktive Beispiel konnte nicht gestartet werden."
+  },
   "areas": {
     "Inventory": "Lager",
     "Sales orders": "Auftragsbestätigungen",

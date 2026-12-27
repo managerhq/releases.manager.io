@@ -44,6 +44,10 @@
     "example": "Příklad",
     "action": "Co je třeba udělat"
   },
+  "example": {
+    "tryIt": "Vyzkoušejte si to",
+    "failed": "Tento interaktivní příklad se nepodařilo spustit."
+  },
   "areas": {
     "Inventory": "Sklad",
     "Sales orders": "Prodejní objednávky",

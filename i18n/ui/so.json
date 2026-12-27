@@ -44,6 +44,10 @@
     "example": "Tusaale",
     "action": "Waxa aad u baahan tahay inaad samayso"
   },
+  "example": {
+    "tryIt": "Tijaabi",
+    "failed": "Tusaalahan is-dhexgalka leh wuu bilaabmi waayey."
+  },
   "areas": {
     "Inventory": "Kaydka",
     "Sales orders": "Amarrada iibka",

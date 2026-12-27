@@ -44,6 +44,10 @@
     "example": "Contoh",
     "action": "Apa yang perlu anda lakukan"
   },
+  "example": {
+    "tryIt": "Cuba",
+    "failed": "Contoh interaktif ini tidak dapat dimulakan."
+  },
   "areas": {
     "Inventory": "Inventori",
     "Sales orders": "Pesanan Jualan",

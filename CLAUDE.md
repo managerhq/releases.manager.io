@@ -1,8 +1,8 @@
 # releases.manager.io
 
 A chronological account of what changed in each published version of Manager.io accounting software, and why:
-a static site (Eleventy 3, Nunjucks, Tailwind, markdown-it), one Markdown post per release in
-`src/releases/<version>.md`, in English plus 69 translations. The sister site `guides.manager.io` is the up-to-date reference;
+a static site (Eleventy 3, Nunjucks, Tailwind, markdown-it), one folder per release in
+`src/releases/<version>/` (`en.md` plus 69 translations, its interactive examples and their text). The sister site `guides.manager.io` is the up-to-date reference;
 this one is the history. `README.md` describes the layout, how to write a release and the language set-up;
 `i18n/TRANSLATING.md` is the brief for translating. Read the relevant one first.
 
@@ -16,7 +16,7 @@ node scripts/i18n.mjs status <lang>    # translations missing or out of date
 node scripts/i18n.mjs check <lang>     # translation has the same labels, links, tables as its source
 node scripts/i18n.mjs strings <lang>   # site text and example text complete
 node scripts/i18n.mjs term <lang> "English label"   # what Manager shows for a label in that language
-node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after changing example text
+node scripts/i18n.mjs examples <version>   # the English text of that release's interactive examples
 ```
 
 ## Rules that are easy to break
@@ -31,15 +31,18 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
   Manager is improving and looked after. Honest about fixes: what went wrong, who was affected, was data safe.
   Developer-only detail goes in one short `::: note For developers` box at the end. Internal refactoring is left out.
 - **Show a change where that is clearer than telling it**: an interactive before/now example
-  (`public/js/widgets/`, see README), always with a static table beside it that says the same thing.
-- **The file name is the version and the date.** No `date` in the front matter.
+  (`src/releases/<version>/<name>.js`, see README), always with a static table beside it that says the same thing.
+- **A release shares nothing with another release.** Its post, translations, examples and example text
+  (`strings` in the front matter of each `<lang>.md`) all live in its own folder. Never load or edit an older release's example or strings
+  for a new post: copy what is needed. Shared code (`public/js/kit.js`, layouts) carries no post text.
+- **The folder name is the version and the date.** No `date` in the front matter.
 - **On-screen names in single backticks, in English, in every language**, spelled as in
   `ManagerServer/Globalization/Strings.cs`. The build replaces each with Manager's own translation from
   `i18n/manager/<lang>.json`. Never type a translated label by hand. Literal text in double backticks.
 - **`i18n/manager/*.json` and `i18n/labels.json` are copies of Manager's files.** Only
   `node scripts/i18n.mjs sync <Manager source>` writes them. Run it before writing about a new version.
-- **English is the source.** A translation has only `title`, `description`, `navTitle` and `sourceHash` in its
-  front matter and keeps the structure of the English post. A new or changed English post, example string
+- **English is the source.** A translation has only `title`, `description`, `navTitle`, `sourceHash` and (for the text
+  of the interactive examples) `strings` in its front matter and keeps the structure of the English post. A new or changed English post, example string
   (`Kit.t`) or area name is translated into all 69 languages in the same piece of work, unless told otherwise.
 - **All translations are machine translation**, not reviewed by native speakers. Do not describe them as reviewed.
 - **A published post is history.** Fix mistakes in it, but do not update it to describe later behaviour.

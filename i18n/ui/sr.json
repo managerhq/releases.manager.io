@@ -44,6 +44,10 @@
     "example": "Primer",
     "action": "Šta treba da uradite"
   },
+  "example": {
+    "tryIt": "Isprobajte",
+    "failed": "Ovaj interaktivni primer nije mogao da se pokrene."
+  },
   "areas": {
     "Inventory": "Zalihe",
     "Sales orders": "Predračuni",

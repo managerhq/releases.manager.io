@@ -44,6 +44,10 @@
     "example": "例",
     "action": "必要な対応"
   },
+  "example": {
+    "tryIt": "試してみる",
+    "failed": "このサンプルを開始できませんでした。"
+  },
   "areas": {
     "Inventory": "在庫",
     "Sales orders": "販売注文",

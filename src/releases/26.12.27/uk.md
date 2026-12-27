@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Доставляти нема чого, тому старий стовпець показував для цього замовлення Доставлено від моменту створення. Тепер воно має статус Pending, доки ви не виставите за ним рахунок."
   "What has happened": "Що сталося"
   "no column": "немає стовпця"
+labels:
+  "Qty to invoice": "Кількість до рахунку"
+  "Customers": "Клієнти"
+  "Inventory Items": "Товари складу"
+  "Suppliers": "Постачальники"
+  "Edit columns": "Редагувати стовпці"
+  "Qty to deliver": "Кількість для доставки"
+  "Qty to receive": "Кількість до отримання"
+  "Sales Orders": "Рахунки-Фактури"
+  "Purchase Orders": "Замовлення на закупівлю"
+  "Delivery Status": "Статус доставки"
+  "Status": "Статус"
+  "Completed": "Завершено"
+  "Cancelled": "Скасовано"
+  "Delivered": "Доставлено"
 ---
 У житті товари часто рухаються раніше за папери. Сьогодні ви віддаєте клієнтові стільці, а рахунок виставляєте наприкінці місяця. Постачальник привозить палету, а його рахунок надходить за тиждень.
 

@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "डिलीवर करने को कुछ नहीं है, इसलिए पुराना स्तंभ इस ऑर्डर को बनते ही “सुपुर्द किया हुआ” बता देता था। अब यह तब तक “लंबित” रहता है जब तक आप इसका इनवॉइस नहीं बनाते।"
   "What has happened": "क्या हो चुका है"
   "no column": "कोई स्तंभ नहीं"
+labels:
+  "Qty to invoice": "इनवॉइस के लिए मात्रा"
+  "Customers": "ग्राहक"
+  "Inventory Items": "इन्वेंटरी आइटम्स"
+  "Suppliers": "आपूर्तिकर्ता"
+  "Edit columns": "संपादित स्तंभ"
+  "Qty to deliver": "डिलिवर करने की मात्रा"
+  "Qty to receive": "प्राप्त करने की मात्रा"
+  "Sales Orders": "बिक्री आदेश"
+  "Purchase Orders": "क्रय आदेश"
+  "Delivery Status": "डिलीवरी की स्थिति"
+  "Status": "स्थिति"
+  "Pending": "लंबित"
+  "Completed": "पूर्ण"
+  "Cancelled": "रद्द किया गया"
+  "Delivered": "सुपुर्द किया हुआ"
 ---
 असल ज़िंदगी में माल अक्सर काग़ज़ी कार्रवाई से पहले चल पड़ता है। आप आज किसी ग्राहक को कुर्सियाँ सौंप देते हैं और महीने के अंत में इनवॉइस बनाते हैं। कोई आपूर्तिकर्ता एक पैलेट छोड़ जाता है और उसका इनवॉइस एक हफ़्ते बाद आता है।
 

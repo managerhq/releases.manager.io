@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "ডেলিভারি দেওয়ার কিছু নেই, তাই পুরোনো কলাম এই অর্ডার তৈরি হওয়ামাত্রই একে “বিতরণ করা হয়েছে” বলত। এখন আপনি চালান না করা পর্যন্ত এটি “অনিষ্পন্ন” থাকে।"
   "What has happened": "যা ঘটেছে"
   "no column": "কলাম নেই"
+labels:
+  "Qty to invoice": "চালানের পরিমাণ"
+  "Customers": "গ্রাহকগণ"
+  "Inventory Items": "ইনভেন্টরি আইটেম"
+  "Suppliers": "সরবরাহকারী"
+  "Edit columns": "কলাম এডিট করুন"
+  "Qty to deliver": "বিতরণ করার পরিমাণ"
+  "Qty to receive": "প্রাপ্ত পরিমাণ"
+  "Sales Orders": "বিক্রয় আদেশ"
+  "Purchase Orders": "ক্রয় আদেশ"
+  "Delivery Status": "ডেলিভারির অবস্থা"
+  "Status": "অবস্থা"
+  "Pending": "অনিষ্পন্ন"
+  "Completed": "সমাপ্ত"
+  "Cancelled": "বাতিল করা হয়েছে"
+  "Delivered": "বিতরণ করা হয়েছে"
 ---
 বাস্তবে মাল প্রায়ই কাগজপত্রের আগে চলে যায়। আপনি আজ একজন গ্রাহককে চেয়ার দিলেন আর চালান করলেন মাসের শেষে। একজন সরবরাহকারী একটি প্যালেট নামিয়ে দিয়ে গেলেন আর তাঁর চালান এল এক সপ্তাহ পরে।
 

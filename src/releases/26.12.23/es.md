@@ -3,6 +3,9 @@ title: "Un negocio reparado se abre de inmediato"
 navTitle: "El negocio reparado se abre de inmediato"
 description: "Después de que Manager actualizaba o reparaba el archivo de un negocio, podía seguir mostrando el error anterior hasta que usted lo reiniciaba. Ahora el negocio simplemente se abre."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Actualizar"
+  "Corrupt Database": "Base de Datos Corrupta"
 ---
 Una pequeña corrección para un momento que ya es bastante estresante de por sí.
 

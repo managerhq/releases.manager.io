@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "බාර දීමට කිසිවක් නැති බැවින්, පැරණි තීරුව මෙම ඇණවුම සෑදූ මොහොතේම එය “බාරදීම” ලෙස පෙන්වීය. දැන් එය ඔබ ඉන්වොයිස් කරන තෙක් “විභාග වෙමින්” ලෙස පවතී."
   "What has happened": "සිදු වී ඇති දේ"
   "no column": "තීරුවක් නැත"
+labels:
+  "Qty to invoice": "ඉන්වොයිසයට ප්‍රමාණය"
+  "Customers": "පාරිභෝගිකයින්"
+  "Inventory Items": "බඩු තොග අයිතම"
+  "Suppliers": "සැපයුම්කරුවන්"
+  "Edit columns": "තීරු සංස්කරණය කරන්න"
+  "Qty to deliver": "ලබා දිය යුතු ප්‍රමාණය"
+  "Qty to receive": "ලැබීමට ඇති ප්‍රමාණය"
+  "Sales Orders": "විකුණුම් ඇණවුම්"
+  "Purchase Orders": "මිලදී ගැනීමේ ඇණවුම"
+  "Delivery Status": "බාරදීමේ තත්ත්වය"
+  "Status": "තත්වය"
+  "Pending": "විභාග වෙමින්"
+  "Completed": "සම්පුර්ණ කරන ලද"
+  "Cancelled": "අවලංගු කළ"
+  "Delivered": "බාරදීම"
 ---
 සැබෑ ජීවිතයේදී, භාණ්ඩ බොහෝ විට ලියකියවිලිවලට පෙර ගමන් කරයි. ඔබ අද පාරිභෝගිකයෙකුට පුටු බාර දී, මාසය අවසානයේ ඉන්වොයිස් කරයි. සැපයුම්කරුවෙකු පැලට් එකක් ගෙනැවිත් තබා යන අතර ඔවුන්ගේ ඉන්වොයිසිය සතියකට පසු එයි.
 

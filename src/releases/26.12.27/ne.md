@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "डेलिभरी गर्नुपर्ने केही छैन, त्यसैले पुरानो स्तम्भले यो आदेश बन्नासाथ यसलाई प्रदान गरिएको भन्थ्यो। अब तपाईंले बीजक नबनाएसम्म यो बाँकी नै रहन्छ।"
   "What has happened": "के भएको छ"
   "no column": "स्तम्भ थिएन"
+labels:
+  "Qty to invoice": "बीजक बनाउनुपर्ने परिमाण"
+  "Customers": "सेवाग्राही"
+  "Inventory Items": "हातको सामान"
+  "Suppliers": "आपूर्तिकर्ता"
+  "Edit columns": "स्तम्भ सम्पादन गर्नुहोस्"
+  "Qty to deliver": "दिनुपर्ने परिमाण"
+  "Qty to receive": "प्राप्य परिमाण"
+  "Sales Orders": "विक्री आदेशहरू"
+  "Purchase Orders": "खरीद आदेश"
+  "Delivery Status": "डेलिभरी स्थिति"
+  "Status": "अवस्था"
+  "Pending": "बाँकी"
+  "Completed": "पूरा भएको"
+  "Cancelled": "रद्द गरिएको"
+  "Delivered": "प्रदान गरिएको"
 ---
 वास्तविक जीवनमा, सामान प्रायः कागजपत्रभन्दा पहिले नै ओसारपसार हुन्छ। तपाईं आज ग्राहकलाई कुर्सीहरू दिनुहुन्छ र महिनाको अन्त्यमा बीजक बनाउनुहुन्छ। आपूर्तिकर्ताले एउटा प्यालेट छोडेर जान्छ र उसको बीजक एक हप्तापछि आउँछ।
 

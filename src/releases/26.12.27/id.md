@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Tidak ada yang perlu dikirim, jadi kolom yang lama menyebut pesanan ini Terkirim sejak saat dibuat. Kini statusnya tetap Tertunda sampai Anda memfakturkannya."
   "What has happened": "Apa yang sudah terjadi"
   "no column": "tidak ada kolom"
+labels:
+  "Qty to invoice": "Jumlah ke Faktur"
+  "Customers": "Pelanggan"
+  "Inventory Items": "Persediaan Barang"
+  "Suppliers": "Pemasok"
+  "Edit columns": "Sunting kolom"
+  "Qty to deliver": "Kuantitas yang akan dikirim"
+  "Qty to receive": "Kuantitas yang akan diterima"
+  "Sales Orders": "Pesanan Penjualan"
+  "Purchase Orders": "Pesanan Pembelian"
+  "Delivery Status": "Status Pengiriman"
+  "Pending": "Tertunda"
+  "Completed": "Selesai"
+  "Cancelled": "Dibatalkan"
+  "Delivered": "Terkirim"
 ---
 Dalam kenyataan, barang sering bergerak lebih dulu daripada dokumennya. Hari ini Anda menyerahkan kursi kepada pelanggan, dan baru membuat fakturnya di akhir bulan. Pemasok menurunkan satu palet barang, dan fakturnya menyusul seminggu kemudian.
 

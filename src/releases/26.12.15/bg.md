@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Офис компютърът, на който сте направили промяната, остава с активен вход. На лаптопа и на телефона трябва да се влезе отново с новата парола. Преди те просто продължаваха."
   "What do you do?": "Какво правите?"
   "You are logged in on three devices": "Влезли сте на три устройства"
+labels:
+  "Logout": "Изход"
 ---
 Три подобрения за фирмите, които използват Manager онлайн: облачното и сървърното издание. Две от тях правят входа ви по-сигурен. Третото пази Manager бърз за хората, докато други програми са заети с него.
 

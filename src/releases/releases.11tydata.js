@@ -11,8 +11,9 @@ import matter from "gray-matter";
 const parts = (data) => data.page.filePathStem.split("/"); // ["", "releases", "26.12.27", "de"]
 const version = (data) => parts(data)[2];
 const lang = (data) => parts(data)[3];
-// A translation carries only title, description, navTitle, sourceHash and strings (the text of the
-// interactive examples in that language) in its front matter; areas and previous always come from the English post, so they cannot drift apart.
+// A translation carries only title, description, navTitle, sourceHash, labels (Manager's wording of the
+// on-screen names in that language) and strings (the text of the interactive examples in that language)
+// in its front matter; areas and previous always come from the English post, so they cannot drift apart.
 const english = (data) => {
   const file = `src/releases/${version(data)}/en.md`;
   return fs.existsSync(file) ? matter(fs.readFileSync(file, "utf8")).data : {};

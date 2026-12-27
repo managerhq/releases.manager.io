@@ -3,6 +3,9 @@ title: "Les autorisations des utilisateurs sont désormais sans faille"
 navTitle: "Autorisations des utilisateurs sans faille"
 description: "Une mise à jour de sécurité pour les entreprises qui comptent plusieurs utilisateurs. Les limites que vous fixez à chaque utilisateur sont désormais vérifiées une seconde fois, à chaque fois, quelle que soit la façon dont une requête parvient à Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Supprimer"
+  "Users": "Utilisateurs"
 ---
 Si vous partagez Manager avec votre personnel ou un comptable, c'est vous qui décidez de ce que chacun peut voir et faire. Cette version garantit que ces limites tiennent dans toutes les situations, et pas seulement sur les écrans que l'on utilise d'ordinaire.
 

@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Kombiyuutarka xafiiska, oo aad beddelka ku samaysay, wuu sii gashanaanayaa. Laabtobka iyo taleefanku waa inay mar kale ku galaan erey sireedka cusub. Markii hore, si fudud ayay u sii socon jireen."
   "What do you do?": "Maxaad samaynaysaa?"
   "You are logged in on three devices": "Waxaad ku gashan tahay saddex qalab"
+labels:
+  "Logout": "Ka Bax"
 ---
 Saddex horumar oo loogu talagalay ganacsiyada Manager ka isticmaala internetka: daabacaadda cloud-ka iyo daabacaadda server-ka. Laba ka mid ah waxay galitaankaaga ka dhigayaan mid ka ammaan badan. Midka saddexaad wuxuu Manager dadka uga dhigayaa mid degdeg ah inta barnaamijyo kale ay ku mashquulsan yihiin.
 

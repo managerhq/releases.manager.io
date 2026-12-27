@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nu este nimic de livrat, așa că în coloana veche această comandă apărea cu „Livrat” chiar din clipa în care era creată. Acum rămâne „În așteptare” până când o facturați."
   "What has happened": "Ce s-a întâmplat"
   "no column": "nicio coloană"
+labels:
+  "Qty to invoice": "Cantitate"
+  "Customers": "Clienți"
+  "Inventory Items": "Stocuri"
+  "Suppliers": "Furnizori"
+  "Edit columns": "Editează coloanele"
+  "Qty to deliver": "Cantitate livrare"
+  "Qty to receive": "Cantitate de recepționat"
+  "Sales Orders": "Comenzi clienți"
+  "Purchase Orders": "Comenzi"
+  "Delivery Status": "Starea livrării"
+  "Pending": "În așteptare"
+  "Completed": "Finalizat"
+  "Cancelled": "Anulat"
+  "Delivered": "Livrat"
 ---
 În viața reală, marfa se mișcă adesea înaintea hârtiilor. Astăzi îi dați unui client niște scaune și facturați la sfârșitul lunii. Un furnizor vă lasă un palet, iar factura lui vine după o săptămână.
 

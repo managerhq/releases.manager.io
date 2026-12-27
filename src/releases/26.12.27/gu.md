@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "ડિલિવર કરવા જેવું કંઈ નથી, એટલે જૂની કૉલમ આ ઓર્ડરને બનતાંની સાથે જ “વિતરિત” ગણાવતી હતી. હવે તમે તેનું ઇન્વોઇસ ન બનાવો ત્યાં સુધી તે “બાકી” રહે છે."
   "What has happened": "શું થઈ ચૂક્યું છે"
   "no column": "કૉલમ નથી"
+labels:
+  "Customers": "ગ્રાહકો"
+  "Inventory Items": "યાંત્રિક વસ્ત્રો"
+  "Suppliers": "પુરવઠાધારકો"
+  "Edit columns": "કૉલમ સંપાદિત કરો"
+  "Qty to deliver": "આપવાની માત્રા"
+  "Qty to receive": "અંગે મેળવવાની માત્રા"
+  "Sales Orders": "વેચાણ ઓર્ડર્સ"
+  "Purchase Orders": "ખરીદી ઓર્ડર્સ"
+  "Delivery Status": "ડેલિવરી સ્થિતિ"
+  "Status": "સ્થિતિ"
+  "Pending": "બાકી"
+  "Completed": "પૂર્ણ"
+  "Cancelled": "રદ કરવામાં આવેલ"
+  "Delivered": "વિતરિત"
 ---
 વાસ્તવિક જીવનમાં માલ ઘણી વાર કાગળિયાં કરતાં પહેલાં આગળ વધી જાય છે. તમે આજે ગ્રાહકને ખુરશીઓ સોંપો છો અને મહિનાના અંતે ઇન્વોઇસ બનાવો છો. કોઈ સપ્લાયર એક પેલેટ મૂકી જાય છે અને તેનું ઇન્વોઇસ અઠવાડિયા પછી આવે છે.
 

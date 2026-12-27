@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "L'ordinador de l'oficina, on heu fet el canvi, manté la sessió iniciada. El portàtil i el telèfon han de tornar a iniciar la sessió amb la contrasenya nova. Abans, simplement continuaven com si res."
   "What do you do?": "Què feu?"
   "You are logged in on three devices": "Teniu la sessió iniciada en tres dispositius"
+labels:
+  "Logout": "Tancar la sessió"
 ---
 Tres millores per a les empreses que fan servir Manager en línia: l'edició al núvol i l'edició de servidor. Dues fan més segur el vostre inici de sessió. L'altra manté Manager àgil per a les persones mentre altres programes hi treballen de valent.
 

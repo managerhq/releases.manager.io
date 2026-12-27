@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "మీరు మార్పు చేసిన ఆఫీసు కంప్యూటర్ లాగిన్ అయ్యే ఉంటుంది. ల్యాప్‌టాప్, ఫోన్ కొత్త పాస్‌వర్డ్‌తో మళ్లీ లాగిన్ కావాలి. ఇంతకు ముందు, అవి ఏమీ జరగనట్టే కొనసాగేవి."
   "What do you do?": "మీరు ఏం చేస్తారు?"
   "You are logged in on three devices": "మీరు మూడు పరికరాల్లో లాగిన్ అయి ఉన్నారు"
+labels:
+  "Logout": "బయటికి (or) ముగించు"
 ---
 Manager‌ను ఆన్‌లైన్‌లో వాడే వ్యాపారాల కోసం మూడు మెరుగుదలలు: క్లౌడ్ ఎడిషన్, సర్వర్ ఎడిషన్. రెండు మీ లాగిన్‌ను మరింత సురక్షితం చేస్తాయి. ఇతర ప్రోగ్రామ్‌లు Manager‌తో బిజీగా ఉన్నప్పుడు కూడా మనుషులకు అది వేగంగా ఉండేలా ఒకటి చూస్తుంది.
 

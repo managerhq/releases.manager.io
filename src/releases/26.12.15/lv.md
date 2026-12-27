@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Biroja dators, kurā veicāt maiņu, paliek pieteicies. Klēpjdatorā un tālrunī jāpiesakās no jauna ar jauno paroli. Iepriekš tie vienkārši turpināja darboties."
   "What do you do?": "Ko jūs darāt?"
   "You are logged in on three devices": "Jūs esat pieteicies trīs ierīcēs"
+labels:
+  "Logout": "Iziet"
 ---
 Trīs uzlabojumi uzņēmumiem, kas Manager lieto tiešsaistē: mākoņa versijā un servera versijā. Divi padara jūsu pieteikšanos drošāku. Trešais gādā, lai Manager cilvēkiem darbotos raiti arī tad, kad ar to rosās citas programmas.
 

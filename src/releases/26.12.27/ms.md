@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Tiada apa-apa untuk dihantar, jadi lajur lama melabelkan pesanan ini Dihantar sebaik sahaja ia dicipta. Kini ia kekal Belum selesai sehingga anda menginvoisnya."
   "What has happened": "Apa yang telah berlaku"
   "no column": "tiada lajur"
+labels:
+  "Qty to invoice": "Kuantiti untuk invois"
+  "Customers": "Pelanggan"
+  "Inventory Items": "Butiran Inventori"
+  "Suppliers": "Pembekal"
+  "Edit columns": "Sunting lajur"
+  "Qty to deliver": "Kuantiti untuk dihantar"
+  "Qty to receive": "Kuantiti untuk diterima"
+  "Sales Orders": "Pesanan Jualan"
+  "Purchase Orders": "Pesanan Belian"
+  "Delivery Status": "Status Penghantaran"
+  "Status": "Taraf"
+  "Pending": "Belum selesai"
+  "Completed": "Selesai"
+  "Cancelled": "Dibatalkan"
+  "Delivered": "Dihantar"
 ---
 Dalam kehidupan sebenar, barangan sering bergerak sebelum kertas kerjanya. Anda menyerahkan kerusi kepada pelanggan hari ini dan menginvois pada hujung bulan. Pembekal menurunkan satu palet dan invois mereka menyusul seminggu kemudian.
 

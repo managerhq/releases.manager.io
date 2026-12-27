@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Komputer pejabat, tempat anda membuat pertukaran itu, kekal log masuk. Komputer riba dan telefon mesti log masuk semula dengan kata laluan baharu. Dahulu, kedua-duanya terus berjalan seperti biasa."
   "What do you do?": "Apa yang anda lakukan?"
   "You are logged in on three devices": "Anda log masuk pada tiga peranti"
+labels:
+  "Logout": "Log keluar"
 ---
 Tiga penambahbaikan untuk perniagaan yang menggunakan Manager dalam talian, iaitu edisi awan dan edisi pelayan. Dua daripadanya menjadikan log masuk anda lebih selamat. Satu lagi memastikan Manager kekal pantas untuk orang ramai ketika program lain sedang sibuk dengannya.
 

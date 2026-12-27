@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "অফিসের কম্পিউটার, যেখানে আপনি পরিবর্তনটি করেছেন, লগইন অবস্থায় থাকে। ল্যাপটপ ও ফোনে নতুন পাসওয়ার্ড দিয়ে আবার লগইন করতে হবে। আগে সেগুলো দিব্যি চলতে থাকত।"
   "What do you do?": "আপনি কী করবেন?"
   "You are logged in on three devices": "আপনি তিনটি ডিভাইসে লগইন করে আছেন"
+labels:
+  "Logout": "লগ আউট"
 ---
 যেসব ব্যবসা Manager অনলাইনে ব্যবহার করে, অর্থাৎ ক্লাউড সংস্করণ ও সার্ভার সংস্করণে, তাদের জন্য তিনটি উন্নতি। দুটি আপনার লগইনকে আরও নিরাপদ করে। একটি অন্য প্রোগ্রাম ব্যস্ত থাকলেও মানুষের জন্য Manager-কে দ্রুত রাখে।
 

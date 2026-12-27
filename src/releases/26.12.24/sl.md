@@ -3,6 +3,9 @@ title: "Uporabniške pravice so zdaj neprebojne"
 navTitle: "Neprebojne uporabniške pravice"
 description: "Varnostna posodobitev za podjeme z več kot enim uporabnikom. Omejitve, ki jih določite za vsakega uporabnika, se zdaj vsakič preverijo dvakrat, ne glede na to, po kateri poti zahteva pride do Managerja."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Zbriši"
+  "Users": "Uporabniki"
 ---
 Če Manager delite z zaposlenimi ali računovodjo, vi odločate, kaj sme vsak od njih videti in početi. Ta izdaja poskrbi, da te omejitve držijo v vsakem primeru, ne le na zaslonih, ki jih ljudje običajno uporabljajo.
 

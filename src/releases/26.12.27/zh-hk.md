@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "沒有東西需要送貨，所以這張訂單一建立，舊欄位就把它標示為「已送貨」。現在，在你開發票之前，它會一直保持「待定」。"
   "What has happened": "發生了甚麼事"
   "no column": "沒有此欄"
+labels:
+  "Qty to invoice": "未開發票貨件數量"
+  "Customers": "客戶"
+  "Inventory Items": "存貨品項"
+  "Suppliers": "供應商"
+  "Edit columns": "編輯行列"
+  "Qty to deliver": "送貨數量"
+  "Qty to receive": "接收數量"
+  "Sales Orders": "銷售訂單"
+  "Purchase Orders": "購貨訂單"
+  "Delivery Status": "運送情況"
+  "Status": "狀況"
+  "Pending": "待定"
+  "Completed": "完成"
+  "Cancelled": "已取消"
+  "Delivered": "已送貨"
 ---
 現實中，貨物往往比文件先走一步。你今天把椅子交給客戶，月底才開發票。供應商卸下一板貨，發票一星期後才到。
 

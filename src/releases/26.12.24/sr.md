@@ -3,6 +3,9 @@ title: "Korisnička prava su sada bez ijedne pukotine"
 navTitle: "Korisnička prava bez pukotina"
 description: "Bezbednosno ažuriranje za poslovne subjekte sa više korisnika. Ograničenja koja postavite svakom korisniku sada se svaki put dodatno proveravaju, kojim god putem zahtev stigao do Managera."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Izbrisati"
+  "Users": "Korisnici"
 ---
 Ako Manager delite sa zaposlenima ili knjigovođom, vi odlučujete šta svako od njih sme da vidi i radi. Ova verzija se stara da ta ograničenja važe u svakoj situaciji, a ne samo na ekranima koje ljudi obično koriste.
 

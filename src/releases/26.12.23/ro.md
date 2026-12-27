@@ -3,6 +3,9 @@ title: "O afacere reparată se deschide imediat"
 navTitle: "Afacerea reparată se deschide imediat"
 description: "După ce Manager actualiza sau repara fișierul unei afaceri, putea continua să afișeze vechea eroare până când îl reporneați. Acum afacerea pur și simplu se deschide."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Actualizează"
+  "Corrupt Database": "Bază de date coruptă"
 ---
 O mică corecție pentru un moment care este oricum destul de stresant.
 

@@ -3,6 +3,9 @@ title: "Gebruikersrechten zijn nu waterdicht"
 navTitle: "Waterdichte gebruikersrechten"
 description: "Een beveiligingsupdate voor bedrijven met meer dan één gebruiker. De grenzen die je voor elke gebruiker instelt, worden nu elke keer dubbel gecontroleerd, hoe een verzoek Manager ook bereikt."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Verwijderen"
+  "Users": "Gebruikers"
 ---
 Als je Manager deelt met medewerkers of een boekhouder, bepaal jij wat ieder mag zien en doen. Deze versie zorgt ervoor dat die grenzen in elke situatie standhouden, en niet alleen op de schermen die mensen normaal gebruiken.
 

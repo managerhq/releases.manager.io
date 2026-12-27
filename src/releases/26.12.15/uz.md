@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "O'zgartirishni amalga oshirgan ofis kompyuteringiz tizimda qoladi. Noutbuk va telefon yangi parol bilan qaytadan kirishi kerak. Avval ular shunchaki ishlashda davom etaverardi."
   "What do you do?": "Nima qilasiz?"
   "You are logged in on three devices": "Siz uchta qurilmada tizimga kirgansiz"
+labels:
+  "Logout": "Chiqish"
 ---
 Manager'dan onlayn foydalanadigan bizneslar uchun uchta yaxshilanish: bulutli nashr va server nashri. Ikkitasi tizimga kirishingizni xavfsizroq qiladi. Bittasi boshqa dasturlar Manager bilan band bo'lgan paytda ham uni odamlar uchun tez saqlaydi.
 

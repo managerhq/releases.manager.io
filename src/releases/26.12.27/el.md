@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Δεν υπάρχει τίποτα προς παράδοση, οπότε η παλιά στήλη έγραφε Παραδόθηκε για αυτή την παραγγελία από τη στιγμή που δημιουργήθηκε. Τώρα μένει στην κατάσταση Εκκρεμεί μέχρι να την τιμολογήσετε."
   "What has happened": "Τι έχει γίνει"
   "no column": "δεν υπήρχε στήλη"
+labels:
+  "Qty to invoice": "Ποσότητα προς τιμολόγηση"
+  "Customers": "Πελάτες"
+  "Inventory Items": "Προϊόντα Αποθήκης"
+  "Suppliers": "Προμηθευτές"
+  "Edit columns": "Επεξεργασία στηλών"
+  "Qty to deliver": "Ποσότητα προς παράδοση"
+  "Qty to receive": "Ποσότητα προς παραλαβή"
+  "Sales Orders": "Παραγγελίες Πωλήσεων"
+  "Purchase Orders": "Εντολές Αγοράς"
+  "Delivery Status": "Κατάσταση παράδοσης"
+  "Status": "Κατάσταση"
+  "Pending": "Εκκρεμεί"
+  "Completed": "Εκπληρωμένο"
+  "Cancelled": "Ακυρωμένο"
+  "Delivered": "Παραδόθηκε"
 ---
 Στην πράξη, τα εμπορεύματα συχνά κινούνται πριν από τα χαρτιά. Δίνετε καρέκλες σε έναν πελάτη σήμερα και τιμολογείτε στο τέλος του μήνα. Ένας προμηθευτής αφήνει μια παλέτα και το τιμολόγιό του έρχεται μία εβδομάδα αργότερα.
 

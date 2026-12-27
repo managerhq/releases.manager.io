@@ -3,6 +3,9 @@ title: "Lagfært fyrirtæki opnast strax"
 navTitle: "Lagfært fyrirtæki opnast strax"
 description: "Eftir að Manager uppfærði eða lagfærði fyrirtækjaskrá gat gamla villan birst áfram þar til þú endurræstir forritið. Nú opnast fyrirtækið einfaldlega."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Uppfæra"
+  "Corrupt Database": "Spilltur gagnagrunnur"
 ---
 Lítil lagfæring á augnabliki sem er nógu stressandi fyrir.
 

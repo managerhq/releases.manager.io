@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Không có gì để giao, nên cột cũ gọi đơn hàng này là Giao hàng ngay lúc nó được tạo. Giờ nó vẫn là Đang xử lý cho đến khi bạn lập hóa đơn."
   "What has happened": "Điều gì đã xảy ra"
   "no column": "không có cột"
+labels:
+  "Qty to invoice": "Số lượng"
+  "Customers": "Khách hàng"
+  "Inventory Items": "Hàng tồn kho"
+  "Suppliers": "Nhà cung cấp"
+  "Edit columns": "Chỉnh sửa cột"
+  "Qty to deliver": "SL chờ giao"
+  "Qty to receive": "Số lượng nhận"
+  "Sales Orders": "Các đơn đặt hàng"
+  "Purchase Orders": "Đơn đặt hàng"
+  "Delivery Status": "Tình trạng giao hàng"
+  "Status": "Tình trạng"
+  "Pending": "Đang xử lý"
+  "Completed": "Đã hoàn thành"
+  "Cancelled": "Đã hủy"
+  "Delivered": "Giao hàng"
 ---
 Ngoài đời thực, hàng hóa thường đi trước giấy tờ. Hôm nay bạn trao ghế cho khách hàng và đến cuối tháng mới lập hóa đơn. Một nhà cung cấp thả xuống một pallet hàng và hóa đơn của họ đến sau đó một tuần.
 

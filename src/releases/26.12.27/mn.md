@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Хүргэх зүйл байхгүй тул хуучин багана энэ захиалгыг үүсгэсэн мөчид нь Хүргэгдсэн гэж нэрлэдэг байв. Одоо таныг нэхэмжлэх хүртэл Хүлээгдэж буй хэвээр байна."
   "What has happened": "Юу болсон бэ"
   "no column": "багана байхгүй"
+labels:
+  "Qty to invoice": "Нэхэмжлэхийн тоо хэмжээ"
+  "Customers": "Харилцагчид"
+  "Inventory Items": "Бараа материалын бүртгэл"
+  "Suppliers": "Ханган нийлүүлэгчид"
+  "Edit columns": "Багануудыг засах"
+  "Qty to deliver": "Хүргэх тоо хэмжээ"
+  "Qty to receive": "Хүлээн авах хэмжээ"
+  "Sales Orders": "Борлуулалтын захиалга"
+  "Purchase Orders": "Худалдан авалтын захиалгууд"
+  "Delivery Status": "Хүргэлтийн төлөв"
+  "Status": "Төлөв"
+  "Pending": "Хүлээгдэж буй"
+  "Completed": "Дууссан"
+  "Cancelled": "Цуцлагдсан"
+  "Delivered": "Хүргэгдсэн"
 ---
 Бодит амьдрал дээр бараа ихэвчлэн бичиг баримтаасаа түрүүлж хөдөлдөг. Та өнөөдөр харилцагчид сандал өгөөд, сарын эцэст нэхэмжлэнэ. Нийлүүлэгч тавиуртай бараа буулгаад, нэхэмжлэх нь долоо хоногийн дараа ирнэ.
 

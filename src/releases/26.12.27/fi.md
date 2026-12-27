@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Toimitettavaa ei ole, joten vanha sarake antoi tälle tilaukselle tilan Toimitettu heti, kun se luotiin. Nyt tilana pysyy Odottaa, kunnes laskutat sen."
   "What has happened": "Mitä on tapahtunut"
   "no column": "ei saraketta"
+labels:
+  "Qty to invoice": "Laskutettava määrä"
+  "Customers": "Asiakkaat"
+  "Inventory Items": "Varastonimikkeet"
+  "Suppliers": "Toimittajat"
+  "Edit columns": "Muuta sarakkeita"
+  "Qty to deliver": "Toimitettava määrä"
+  "Qty to receive": "Vastaanotettava määrä"
+  "Sales Orders": "Myyntitilaukset"
+  "Purchase Orders": "Ostotilaukset"
+  "Delivery Status": "Toimituksen tila"
+  "Status": "Tila"
+  "Pending": "Odottaa"
+  "Completed": "Valmis"
+  "Cancelled": "Peruutettu"
+  "Delivered": "Toimitettu"
 ---
 Tosielämässä tavarat liikkuvat usein ennen papereita. Annat tuolit asiakkaalle tänään ja laskutat kuun lopussa. Toimittaja tuo lavan, ja lasku seuraa viikkoa myöhemmin.
 

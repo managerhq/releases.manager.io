@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "د تحویلولو هېڅ شی نشته، نو زاړه ستون به دا امر له هماغې شېبې «ولې ورکړ شوی» باله چې جوړ به شو. اوس تر هغو «توقع» پاتې کېږي چې انوایس یې کړئ."
   "What has happened": "څه شوي دي"
   "no column": "ستون نشته"
+labels:
+  "Qty to invoice": "د فتورې لپاره مقدار"
+  "Customers": "مشتریان"
+  "Inventory Items": "صندوقي مواد"
+  "Suppliers": "سرکټياوکونه"
+  "Edit columns": "د ستونونو خپرونه"
+  "Qty to deliver": "د دورولو شمیر"
+  "Qty to receive": "دی ترلاسه کوونکي مقدار"
+  "Sales Orders": "د خرڅلاو امریتونه"
+  "Purchase Orders": "د خریدارۍ امریې"
+  "Delivery Status": "حالت تحویل"
+  "Status": "حالت"
+  "Pending": "توقع"
+  "Completed": "تکمیل شوی"
+  "Cancelled": "منسوخ شوی"
+  "Delivered": "ولې ورکړ شوی"
 ---
 په رښتیني ژوند کې مالونه ډېر وخت له کاغذي کار مخکې خوځېږي. نن مشتري ته څوکۍ سپارئ او د میاشتې په پای کې یې انوایس کوئ. یو عرض کوونکی یو پالټ راوړي او انوایس یې یوه اونۍ وروسته راځي.
 

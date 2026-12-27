@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Дастаўляць няма чаго, таму старая калонка паказвала для гэтага заказу «Дастаўлена» адразу пасля стварэння. Цяпер ён застаецца «У чаканні», пакуль вы не выставіце на яго рахунак-фактуру."
   "What has happened": "Што адбылося"
   "no column": "няма калонкі"
+labels:
+  "Qty to invoice": "Колькасць для рахунку"
+  "Customers": "Кліенты"
+  "Inventory Items": "Асартымент"
+  "Suppliers": "Пастаўшчыкі"
+  "Edit columns": "Рэдагаваць калонкі"
+  "Qty to deliver": "Колькасць для дастаўкі"
+  "Qty to receive": "Колькасць для атрымання"
+  "Sales Orders": "Парадкі продажу"
+  "Purchase Orders": "Заказы на закупку"
+  "Delivery Status": "Статус дастаўкі"
+  "Status": "Статус"
+  "Pending": "У чаканні"
+  "Completed": "Завершана"
+  "Cancelled": "Скасавана"
+  "Delivered": "Дастаўлена"
 ---
 У рэальным жыцці тавары часта рухаюцца раней за паперы. Сёння вы аддаяце кліенту крэслы, а рахунак-фактуру выстаўляеце ў канцы месяца. Пастаўшчык прывозіць палету, а яго рахунак-фактура прыходзіць праз тыдзень.
 

@@ -3,6 +3,9 @@ title: "Opravený podnik se otevře hned"
 navTitle: "Opravený podnik se otevře hned"
 description: "Poté, co Manager upgradoval nebo opravil soubor podniku, mohl dál zobrazovat starou chybu, dokud jste ho nerestartovali. Teď se podnik jednoduše otevře."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Upgradovat"
+  "Corrupt Database": "Neporušená databáze"
 ---
 Drobná oprava pro chvíli, která je už tak dost stresující.
 

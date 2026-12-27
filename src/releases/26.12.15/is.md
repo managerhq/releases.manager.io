@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Skrifstofutölvan, þar sem þú gerðir breytinguna, helst innskráð. Á fartölvunni og símanum þarf að skrá inn aftur með nýja lykilorðinu. Áður héldu þau einfaldlega áfram eins og ekkert hefði í skorist."
   "What do you do?": "Hvað gerir þú?"
   "You are logged in on three devices": "Innskráning þín er virk á þremur tækjum"
+labels:
+  "Logout": "Skrá út"
 ---
 Þrjár endurbætur fyrir fyrirtæki sem nota Manager á netinu: skýjaútgáfuna og þjónustuútgáfuna. Tvær gera innskráninguna þína öruggari. Sú þriðja sér til þess að Manager sé áfram snar í snúningum fyrir fólk þótt önnur forrit hafi nóg að gera í kerfinu.
 

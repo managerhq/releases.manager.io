@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "ไม่มีอะไรต้องจัดส่ง คอลัมน์เดิมจึงเรียกใบสั่งนี้ว่า ส่งแล้ว ตั้งแต่วินาทีที่สร้าง ตอนนี้จะคงเป็น รอดำเนินการ จนกว่าคุณจะออกใบแจ้งหนี้"
   "What has happened": "สิ่งที่เกิดขึ้น"
   "no column": "ไม่มีคอลัมน์"
+labels:
+  "Qty to invoice": "จำนวนที่จะออกใบแจ้งหนี้"
+  "Customers": "ลูกค้า"
+  "Inventory Items": "สินค้าคงคลัง"
+  "Suppliers": "ผู้จัดจำหน่าย"
+  "Edit columns": "แก้ไขคอลัมน์"
+  "Qty to deliver": "ปริมาณในการจัดส่ง"
+  "Qty to receive": "ปริมาณที่จะได้รับ"
+  "Sales Orders": "ใบสั่งขาย"
+  "Purchase Orders": "ใบสั่งซื้อ"
+  "Delivery Status": "สถานะการจัดส่ง"
+  "Status": "สถานะ"
+  "Pending": "รอดำเนินการ"
+  "Completed": "เสร็จสิ้น"
+  "Cancelled": "ยกเลิก"
+  "Delivered": "ส่งแล้ว"
 ---
 ในชีวิตจริง สินค้ามักเคลื่อนไหวก่อนเอกสาร วันนี้คุณส่งมอบเก้าอี้ให้ลูกค้า แล้วออกใบแจ้งหนี้ตอนสิ้นเดือน ผู้จัดจำหน่ายนำสินค้ามาส่งหนึ่งพาเลต แล้วใบแจ้งหนี้ของเขาตามมาในอีกหนึ่งสัปดาห์
 

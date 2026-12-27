@@ -3,6 +3,9 @@ title: "Kasutajaõigused on nüüd veekindlad"
 navTitle: "Veekindlad kasutajaõigused"
 description: "Turvauuendus ettevõtetele, kus on rohkem kui üks kasutaja. Igale kasutajale seatud piire kontrollitakse nüüd iga kord topelt, ükskõik mis teed pidi päring Managerini jõuab."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Kustuta"
+  "Users": "Kasutajad"
 ---
 Kui jagate Manageri töötajate või raamatupidajaga, otsustate teie, mida keegi näha ja teha tohib. See väljalase hoolitseb selle eest, et need piirid peaksid igas olukorras, mitte ainult nendes vaadetes, mida inimesed tavaliselt kasutavad.
 

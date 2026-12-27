@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Pristatyti nėra ko, todėl senasis stulpelis šį užsakymą nuo pat sukūrimo akimirkos rodė kaip „Pristatyta“. Dabar jo būsena lieka „Vykdoma“, kol išrašote sąskaitą."
   "What has happened": "Kas įvyko"
   "no column": "stulpelio nėra"
+labels:
+  "Qty to invoice": "Kiekis apmokėti"
+  "Customers": "Klientai"
+  "Inventory Items": "Inventorius"
+  "Suppliers": "Tiekėjai"
+  "Edit columns": "Redaguoti stulpelius"
+  "Qty to deliver": "Kiekis pristatyti"
+  "Qty to receive": "Reikalingas kiekis"
+  "Sales Orders": "Pardavimų užsakymai"
+  "Purchase Orders": "Pirkimų užsakymai"
+  "Delivery Status": "Pristatymo būsena"
+  "Status": "Būsena"
+  "Pending": "Vykdoma"
+  "Completed": "Užbaigtas"
+  "Cancelled": "Atšaukta"
+  "Delivered": "Pristatyta"
 ---
 Tikrame gyvenime prekės dažnai pajuda anksčiau nei dokumentai. Šiandien klientui perduodate kėdes, o sąskaitą išrašote mėnesio pabaigoje. Tiekėjas iškrauna padėklą, o jo sąskaita atkeliauja po savaitės.
 

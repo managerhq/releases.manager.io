@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "No hi ha res per lliurar, de manera que la columna antiga marcava aquesta ordre com a «Lliurat» en el moment de crear-la. Ara es queda en «Pendent» fins que la factureu."
   "What has happened": "Què ha passat"
   "no column": "sense columna"
+labels:
+  "Qty to invoice": "Quantitat a facturar"
+  "Customers": "Clients"
+  "Inventory Items": "Articles d'inventaris"
+  "Suppliers": "Proveidors"
+  "Edit columns": "Edita columnes"
+  "Qty to deliver": "Quantitat a lliurar"
+  "Qty to receive": "Quantitat a rebre"
+  "Sales Orders": "Ordres de vendes"
+  "Purchase Orders": "Comandes"
+  "Delivery Status": "Estat de lliurament"
+  "Status": "Estat"
+  "Pending": "Pendent"
+  "Completed": "Completat"
+  "Cancelled": "Cancel·lat"
+  "Delivered": "Lliurat"
 ---
 A la vida real, la mercaderia sovint es mou abans que els papers. Avui lliureu unes cadires a un client i factureu a final de mes. Un proveïdor us deixa un palet i la seva factura arriba una setmana més tard.
 

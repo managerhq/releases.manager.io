@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Il computer dell'ufficio, dove hai fatto la modifica, resta connesso. Il portatile e il telefono devono accedere di nuovo con la nuova password. Prima continuavano semplicemente come se nulla fosse."
   "What do you do?": "Che cosa fai?"
   "You are logged in on three devices": "Hai effettuato l'accesso su tre dispositivi"
+labels:
+  "Logout": "Esci"
 ---
 Tre miglioramenti per le aziende che usano Manager online: l'edizione cloud e l'edizione server. Due rendono più sicuro il tuo accesso. Il terzo mantiene Manager veloce per le persone mentre altri programmi lo tengono impegnato.
 

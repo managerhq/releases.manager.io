@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Komputer kantor, tempat Anda melakukan penggantian, tetap masuk. Laptop dan ponsel harus masuk lagi dengan kata sandi yang baru. Dulu, keduanya terus saja berjalan seperti biasa."
   "What do you do?": "Apa yang Anda lakukan?"
   "You are logged in on three devices": "Anda masuk di tiga perangkat"
+labels:
+  "Logout": "Keluar"
 ---
 Tiga perbaikan untuk bisnis yang memakai Manager secara online: edisi cloud dan edisi server. Dua di antaranya membuat login Anda lebih aman. Satu lagi menjaga Manager tetap gesit bagi orang yang memakainya selagi program lain sibuk bekerja dengannya.
 

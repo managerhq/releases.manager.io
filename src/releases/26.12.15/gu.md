@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "ઓફિસનું કમ્પ્યુટર, જ્યાં તમે ફેરફાર કર્યો, તે લોગ ઇન રહે છે. લેપટોપ અને ફોને નવા પાસવર્ડથી ફરી લોગ ઇન કરવું પડશે. પહેલાં તે બસ એમ ને એમ ચાલુ રહેતાં હતાં."
   "What do you do?": "તમે શું કરો છો?"
   "You are logged in on three devices": "તમે ત્રણ ડિવાઇસ પર લોગ ઇન છો"
+labels:
+  "Logout": "લોગ આઉટ"
 ---
 જે વ્યવસાયો Manager ઓનલાઇન વાપરે છે, એટલે કે મેઘ આવૃત્તિ અને સર્વર આવૃત્તિ, તેમના માટે ત્રણ સુધારા. બે તમારા લોગિનને વધુ સુરક્ષિત બનાવે છે. એક એ ધ્યાન રાખે છે કે બીજા પ્રોગ્રામ Manager સાથે વ્યસ્ત હોય ત્યારે પણ લોકો માટે Manager ઝડપી રહે.
 

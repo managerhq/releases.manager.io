@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "მისაწოდებელი არაფერია, ამიტომ ძველი სვეტი ამ შეკვეთას შექმნისთანავე აჩვენებდა, როგორც „მიტანილია“. ახლა ის რჩება „მილისმყოფი“, სანამ ინვოისს არ გამოწერთ."
   "What has happened": "რა მოხდა"
   "no column": "სვეტი არ იყო"
+labels:
+  "Qty to invoice": "ფაქტურის ოდენობა"
+  "Customers": "კლიენტები"
+  "Inventory Items": "ინვენტარის პუნქტები"
+  "Suppliers": "მომწოდებლები"
+  "Edit columns": "რედაქტირება სვეტები"
+  "Qty to deliver": "სატრიალო რაოდენობა"
+  "Qty to receive": "რაოდენობა რომელიც უნდა მიიღოთ"
+  "Sales Orders": "გაყიდვების შეკვეთები"
+  "Purchase Orders": "შესყიდვის ორდერი"
+  "Delivery Status": "მიწოდების სტატუსი"
+  "Status": "სტატუსი"
+  "Pending": "მილისმყოფი"
+  "Completed": "დასრულებულია"
+  "Cancelled": "გაუქმებული"
+  "Delivered": "მიტანილია"
 ---
 რეალურ ცხოვრებაში საქონელი ხშირად საბუთებზე ადრე გადაადგილდება. სკამებს კლიენტს დღეს გადასცემთ, ინვოისს კი თვის ბოლოს გამოუწერთ. მომწოდებელი პალეტს გიტოვებთ, მისი ინვოისი კი ერთი კვირის შემდეგ მოდის.
 

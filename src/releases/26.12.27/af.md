@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Daar is niks om af te lewer nie, dus het die ou kolom hierdie bestelling Afgelewer genoem die oomblik toe dit geskep is. Nou bly dit Hangende totdat jy dit faktureer."
   "What has happened": "Wat gebeur het"
   "no column": "geen kolom"
+labels:
+  "Qty to invoice": "Hoev. vir Fakturering"
+  "Customers": "Kliënte"
+  "Inventory Items": "Voorraaditems"
+  "Suppliers": "Verskaffers"
+  "Edit columns": "Wysig kolomme"
+  "Qty to deliver": "Aantal vir aflewering"
+  "Qty to receive": "Aantal vir ontvangs"
+  "Sales Orders": "Verkope Bestellings"
+  "Purchase Orders": "Aankoopsbestelling"
+  "Delivery Status": "Afleweringstatus"
+  "Pending": "Hangende"
+  "Completed": "Voltooide"
+  "Cancelled": "Gekanselleer"
+  "Delivered": "Afgelewer"
 ---
 In die regte lewe beweeg goedere dikwels voordat die papierwerk dit doen. Jy gee vandag stoele aan 'n kliënt en faktureer aan die einde van die maand. 'n Verskaffer laai 'n palet af en hul faktuur volg 'n week later.
 

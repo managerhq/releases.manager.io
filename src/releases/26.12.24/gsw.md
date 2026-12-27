@@ -3,6 +3,9 @@ title: "Benutzerberechtigungen sind jetzt wasserdicht"
 navTitle: "Wasserdichte Benutzerberechtigungen"
 description: "Ein Sicherheitsupdate für Unternehmen mit mehr als einem Benutzer. Die Grenzen, die Sie für jeden Benutzer festlegen, werden jetzt jedes Mal doppelt geprüft, ganz gleich, auf welchem Weg eine Anfrage Manager erreicht."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "löschen"
+  "Users": "Benutzer"
 ---
 Wenn Sie Manager mit Mitarbeitenden oder einem Treuhänder teilen, entscheiden Sie, was jede Person sehen und tun darf. Diese Version stellt sicher, dass diese Grenzen in jeder Situation halten, nicht nur auf den Bildschirmen, die man normalerweise benutzt.
 

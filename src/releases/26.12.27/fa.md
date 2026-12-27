@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "چیزی برای تحویل وجود ندارد، برای همین ستون قدیمی این سفارش را از همان لحظهٔ ایجاد «تحویل داده شده» می‌نامید. اکنون تا وقتی فاکتورش را صادر نکنید «در حال انتظار» می‌ماند."
   "What has happened": "چه اتفاقی افتاده است"
   "no column": "بدون ستون"
+labels:
+  "Qty to invoice": "تعداد صورتحساب"
+  "Customers": "مشتریان"
+  "Inventory Items": "موارد موجودی کالا"
+  "Suppliers": "تامین کنندگان"
+  "Edit columns": "ویرایش ستون‌ها"
+  "Qty to deliver": "تعدادی که باید تحویل داده شود"
+  "Qty to receive": "تعدادی که باید دریافت شود"
+  "Sales Orders": "سفارش‌های فروش"
+  "Purchase Orders": "سفارشهای خرید"
+  "Delivery Status": "وضعیت تحویل"
+  "Status": "وضعیت"
+  "Pending": "در حال انتظار"
+  "Completed": "تکمیل شده"
+  "Cancelled": "لغو شد"
+  "Delivered": "تحویل داده شده"
 ---
 در دنیای واقعی، کالا اغلب زودتر از کاغذبازی‌اش جابه‌جا می‌شود. امروز صندلی‌ها را به مشتری می‌دهید و آخر ماه فاکتور صادر می‌کنید. تامین‌کننده یک پالت کالا می‌آورد و فاکتورش یک هفته بعد می‌رسد.
 

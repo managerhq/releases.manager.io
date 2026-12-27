@@ -3,6 +3,9 @@ title: "Naprawiona firma otwiera się od razu"
 navTitle: "Naprawiona firma otwiera się od razu"
 description: "Po uaktualnieniu lub naprawie pliku firmy Manager mógł dalej pokazywać stary błąd, aż do ponownego uruchomienia. Teraz firma po prostu się otwiera."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Aktualizować"
+  "Corrupt Database": "Uszkodzona baza danych"
 ---
 Mała poprawka na chwilę, która i bez tego jest wystarczająco stresująca.
 

@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Det finns inget att leverera, så den gamla kolumnen kallade den här ordern Levererat i samma stund som den skapades. Nu förblir den Pågående tills du fakturerar den."
   "What has happened": "Vad som har hänt"
   "no column": "ingen kolumn"
+labels:
+  "Qty to invoice": "Mängd att fakturera"
+  "Customers": "Kunder"
+  "Inventory Items": "Lagerartiklar"
+  "Suppliers": "Leverantörer"
+  "Edit columns": "Redigera kolumner"
+  "Qty to deliver": "Mängd att leverera"
+  "Qty to receive": "Mängd att ta emot"
+  "Sales Orders": "Kundorder"
+  "Purchase Orders": "Inköpsorder"
+  "Delivery Status": "Leveransstatus"
+  "Pending": "Pågående"
+  "Completed": "Slutförd"
+  "Cancelled": "Avbruten"
+  "Delivered": "Levererat"
 ---
 I verkligheten flyttas varor ofta innan pappersarbetet hinner med. Du lämnar över stolar till en kund i dag och fakturerar i slutet av månaden. En leverantör ställer av en pall och fakturan kommer en vecka senare.
 

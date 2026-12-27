@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Počítač v kancelárii, na ktorom ste zmenu urobili, zostane prihlásený. Notebook a telefón sa musia znova prihlásiť novým heslom. Predtým jednoducho pokračovali ďalej."
   "What do you do?": "Čo urobíte?"
   "You are logged in on three devices": "Ste prihlásení na troch zariadeniach"
+labels:
+  "Logout": "Odhlásiť sa"
 ---
 Tri vylepšenia pre firmy, ktoré používajú Manager online, teda cloudovú alebo serverovú verziu. Dve z nich robia vaše prihlásenie bezpečnejším. Tretie sa stará o to, aby bol Manager pre ľudí svižný, aj keď ho práve zamestnávajú iné programy.
 

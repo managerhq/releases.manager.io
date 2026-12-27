@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nie je čo dodať, takže starý stĺpec označil túto objednávku ako Dodané hneď pri jej vytvorení. Teraz zostáva v stave Čakajúci, kým ju nevyfakturujete."
   "What has happened": "Čo sa stalo"
   "no column": "žiadny stĺpec"
+labels:
+  "Qty to invoice": "Množstvo na fakturáciu"
+  "Customers": "Zákazníci"
+  "Inventory Items": "Skladové Položky"
+  "Suppliers": "Dodávatelia"
+  "Edit columns": "Upraviť stĺpce"
+  "Qty to deliver": "Množstvo na doručenie"
+  "Qty to receive": "Množstvo na prijatie"
+  "Sales Orders": "Predajné Objednávky"
+  "Purchase Orders": "Nákupné Objednávky"
+  "Delivery Status": "Stav dodania"
+  "Status": "Stav"
+  "Pending": "Čakajúci"
+  "Completed": "Dokončený"
+  "Cancelled": "Zrušené"
+  "Delivered": "Dodané"
 ---
 V skutočnom živote sa tovar často pohne skôr než papiere. Dnes odovzdáte zákazníkovi stoličky a faktúru vystavíte na konci mesiaca. Dodávateľ vyloží paletu a jeho faktúra príde o týždeň neskôr.
 

@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "គ្មានអ្វីត្រូវបញ្ជូនទេ ដូច្នេះជួរឈរចាស់ហៅប័ណ្ណបញ្ជានេះថា «បានបញ្ជូន» ចាប់ពីពេលដែលវាត្រូវបានបង្កើត។ ឥឡូវនេះវានៅតែជា «មិនទាន់សម្រេច» រហូតដល់អ្នកចេញវិក្កយបត្រ។"
   "What has happened": "អ្វីដែលបានកើតឡើង"
   "no column": "គ្មានជួរឈរ"
+labels:
+  "Qty to invoice": "បរិមាណត្រូវធ្វើវិក្កយបត្រ"
+  "Customers": "អតិថិជន"
+  "Inventory Items": "មុខទំនិញ"
+  "Suppliers": "អ្នកផ្គត់ផ្គង់"
+  "Edit columns": "កែប្រែជួរឈរ"
+  "Qty to deliver": "បរិមាណត្រូវបញ្ជូន"
+  "Qty to receive": "បរិមាណត្រូវទទួល"
+  "Sales Orders": "ប័ណ្ណបញ្ជារលក់"
+  "Purchase Orders": "ប័ណ្ណបញ្ជាទិញ"
+  "Delivery Status": "ស្ថានភាពការដឹកជញ្ជូន"
+  "Status": "ស្ថានភាព"
+  "Pending": "មិនទាន់សម្រេច"
+  "Completed": "បានបំពេញ"
+  "Cancelled": "បោះបង់"
+  "Delivered": "បានបញ្ជូន"
 ---
 ក្នុងជីវិតពិត ទំនិញច្រើនតែចេញចូលមុនឯកសារ។ អ្នកប្រគល់កៅអីឱ្យអតិថិជនថ្ងៃនេះ ហើយចេញវិក្កយបត្រនៅចុងខែ។ អ្នកផ្គត់ផ្គង់ដាក់ទំនិញមួយប៉ាឡែតឱ្យអ្នក ហើយវិក្កយបត្ររបស់ពួកគេមកដល់មួយសប្តាហ៍ក្រោយ។
 

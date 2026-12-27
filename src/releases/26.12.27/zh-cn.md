@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "没有东西需要交货，所以这张订单一创建，旧列就把它标为“已交付”。现在，在您开发票之前，它会一直保持“未核实”。"
   "What has happened": "发生了什么"
   "no column": "没有此列"
+labels:
+  "Qty to invoice": "应发票数量"
+  "Customers": "客户"
+  "Inventory Items": "库存物品"
+  "Suppliers": "供应商"
+  "Edit columns": "编辑列"
+  "Qty to deliver": "待交货数量"
+  "Qty to receive": "待入库数量"
+  "Sales Orders": "销售订单"
+  "Purchase Orders": "采购订单"
+  "Delivery Status": "送货状态"
+  "Status": "状态"
+  "Pending": "未核实"
+  "Completed": "完成"
+  "Cancelled": "已取消"
+  "Delivered": "已交付"
 ---
 现实中，货物常常比单据先走一步。您今天把椅子交给客户，月底才开发票。供应商卸下一托盘货，发票一周后才到。
 

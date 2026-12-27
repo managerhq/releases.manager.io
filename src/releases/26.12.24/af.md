@@ -3,6 +3,9 @@ title: "Gebruikerstoestemmings is nou waterdig"
 navTitle: "Waterdigte gebruikerstoestemmings"
 description: "'n Sekuriteitsopdatering vir besighede met meer as een gebruiker. Die perke wat jy vir elke gebruiker stel, word nou elke keer dubbel nagegaan, maak nie saak hoe 'n versoek Manager bereik nie."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Skrap"
+  "Users": "Gebruikers"
 ---
 As jy Manager met personeel of 'n rekenmeester deel, besluit jy wat elke persoon mag sien en doen. Hierdie vrystelling sorg dat daardie perke in elke situasie hou, nie net op die skerms wat mense gewoonlik gebruik nie.
 

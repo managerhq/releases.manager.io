@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "لا شيء للتسليم، لذا كان العمود القديم يصف هذا الأمر بأنه «تم التوصيل» لحظة إنشائه. الآن يبقى «معلق» إلى أن تصدر فاتورته."
   "What has happened": "ما الذي حدث"
   "no column": "لا يوجد عمود"
+labels:
+  "Qty to invoice": "كميات للفوترة"
+  "Customers": "العملاء"
+  "Inventory Items": "أصناف المخزون"
+  "Suppliers": "الموردون"
+  "Edit columns": "تعديل الأعمدة"
+  "Qty to deliver": "الكمية المطلوب تسليمها"
+  "Qty to receive": "الكمية المطلوب استلامها"
+  "Sales Orders": "أوامر البيع"
+  "Purchase Orders": "أوامر الشراء"
+  "Delivery Status": "حالة التسليم"
+  "Status": "الحالة"
+  "Pending": "معلق"
+  "Completed": "مكتمل"
+  "Cancelled": "ملغى"
+  "Delivered": "تم التوصيل"
 ---
 في الواقع، كثيرًا ما تتحرّك البضائع قبل الأوراق. تسلّم كراسي لعميل اليوم وتصدر الفاتورة في نهاية الشهر. ويُنزل مورد منصّة بضائع عندك وتتبعها فاتورته بعد أسبوع.
 

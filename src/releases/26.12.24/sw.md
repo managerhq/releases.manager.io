@@ -3,6 +3,9 @@ title: "Ruhusa za watumiaji sasa hazina mwanya"
 navTitle: "Ruhusa za watumiaji zisizo na mwanya"
 description: "Sasisho la usalama kwa biashara zenye mtumiaji zaidi ya mmoja. Mipaka unayomwekea kila mtumiaji sasa inakaguliwa mara mbili kila wakati, kwa njia yoyote ile ombi linapoifikia Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Futa"
+  "Users": "Watumiaji"
 ---
 Ikiwa unatumia Manager pamoja na wafanyakazi au mhasibu, wewe ndiye unayeamua kila mtu aone nini na afanye nini. Toleo hili linahakikisha mipaka hiyo inashikiliwa katika kila hali, si kwenye skrini ambazo watu hutumia kwa kawaida tu.
 

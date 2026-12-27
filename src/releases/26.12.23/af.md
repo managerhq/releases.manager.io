@@ -3,6 +3,9 @@ title: "'n Herstelde besigheid maak dadelik oop"
 navTitle: "Herstelde besigheid maak dadelik oop"
 description: "Nadat Manager 'n besigheidslêer opgegradeer of herstel het, kon dit die ou fout bly wys totdat jy dit weer begin het. Nou maak die besigheid eenvoudig oop."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Opgradeer"
+  "Corrupt Database": "Korrupte databasis"
 ---
 'n Klein regstelling vir 'n oomblik wat reeds stresvol genoeg is.
 

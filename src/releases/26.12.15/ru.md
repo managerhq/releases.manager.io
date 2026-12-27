@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "На компьютере в офисе, где вы сменили пароль, вы остаетесь в системе. На ноутбуке и телефоне нужно войти заново с новым паролем. Раньше они просто продолжали работать."
   "What do you do?": "Что вы делаете?"
   "You are logged in on three devices": "Вы вошли в систему на трех устройствах"
+labels:
+  "Logout": "Выход"
 ---
 Три улучшения для организаций, которые работают с Manager онлайн: в облачной и серверной версиях. Два из них делают ваш вход безопаснее. Третье помогает Manager оставаться быстрым для людей, пока с ним активно работают другие программы.
 

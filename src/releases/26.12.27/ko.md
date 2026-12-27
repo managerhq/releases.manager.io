@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "배송할 것이 없어서, 예전 열은 이 주문을 만든 순간부터 배송됨이라고 표시했습니다. 이제는 송장을 발행할 때까지 보류 중으로 남습니다."
   "What has happened": "일어난 일"
   "no column": "열 없음"
+labels:
+  "Qty to invoice": "청구서에 표시할 수량"
+  "Customers": "고객"
+  "Inventory Items": "재고항목"
+  "Suppliers": "공급자"
+  "Edit columns": "열 편집"
+  "Qty to deliver": "전달할 수량"
+  "Qty to receive": "받을 수량"
+  "Sales Orders": "판매주문"
+  "Purchase Orders": "구매주문"
+  "Delivery Status": "배송 상태"
+  "Status": "상태"
+  "Pending": "보류 중"
+  "Completed": "완료"
+  "Cancelled": "취소됨"
+  "Delivered": "배송됨"
 ---
 현실에서는 서류보다 상품이 먼저 움직이는 일이 많습니다. 오늘 고객에게 의자를 건네고 송장은 월말에 발행합니다. 공급자가 팔레트 하나를 내려놓고 가고, 송장은 일주일 뒤에 따라옵니다.
 

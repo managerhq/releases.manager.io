@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "دفتر کا کمپیوٹر، جہاں آپ نے تبدیلی کی، لاگ اِن رہتا ہے۔ لیپ ٹاپ اور فون کو نئے پاس ورڈ سے دوبارہ لاگ اِن ہونا پڑتا ہے۔ پہلے وہ بس چلتے رہتے تھے۔"
   "What do you do?": "آپ کیا کرتے ہیں؟"
   "You are logged in on three devices": "آپ تین ڈیوائسز پر لاگ اِن ہیں"
+labels:
+  "Logout": "خروج"
 ---
 اُن کاروباروں کے لیے تین بہتریاں جو Manager آن لائن استعمال کرتے ہیں: کلاؤڈ ایڈیشن اور سرور ایڈیشن۔ دو آپ کے لاگ اِن کو زیادہ محفوظ بناتی ہیں۔ ایک Manager کو لوگوں کے لیے تیز رکھتی ہے جبکہ دوسرے پروگرام اس کے ساتھ مصروف ہوں۔
 

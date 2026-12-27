@@ -3,6 +3,9 @@ title: "Izin pengguna kini kukuh tanpa celah"
 navTitle: "Izin pengguna tanpa celah"
 description: "Kemas kini keselamatan untuk perniagaan yang mempunyai lebih daripada seorang pengguna. Had yang anda tetapkan bagi setiap pengguna kini disemak dua kali pada setiap masa, tidak kira bagaimana sesuatu permintaan sampai kepada Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Hapus"
+  "Users": "Pengguna"
 ---
 Jika anda berkongsi Manager dengan kakitangan atau akauntan, andalah yang menentukan apa yang boleh dilihat dan dilakukan oleh setiap orang. Keluaran ini memastikan had tersebut dipatuhi dalam setiap keadaan, bukan hanya pada skrin yang biasa digunakan orang.
 

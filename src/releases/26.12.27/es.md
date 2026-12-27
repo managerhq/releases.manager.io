@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "No hay nada que entregar, así que la columna anterior marcaba esta orden como Entregado desde el momento en que se creaba. Ahora sigue en Pendiente hasta que usted la factura."
   "What has happened": "Qué ha pasado"
   "no column": "sin columna"
+labels:
+  "Qty to invoice": "Cantidad a facturar"
+  "Customers": "Clientes"
+  "Inventory Items": "Artículos de inventario"
+  "Suppliers": "Proveedores"
+  "Edit columns": "Editar columnas"
+  "Qty to deliver": "Cantidad a entregar"
+  "Qty to receive": "Cantidad a recibir"
+  "Sales Orders": "Órdenes de Ventas"
+  "Purchase Orders": "Órdenes de compra"
+  "Delivery Status": "Estado de entrega"
+  "Status": "Estado"
+  "Pending": "Pendiente"
+  "Completed": "Terminado"
+  "Cancelled": "Cancelado"
+  "Delivered": "Entregado"
 ---
 En la vida real, la mercancía suele moverse antes que el papeleo. Usted le entrega unas sillas a un cliente hoy y factura a fin de mes. Un proveedor deja una tarima y su factura llega una semana después.
 

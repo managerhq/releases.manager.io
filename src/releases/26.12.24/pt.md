@@ -3,6 +3,9 @@ title: "As permissões dos utilizadores são agora à prova de falhas"
 navTitle: "Permissões de utilizador à prova de falhas"
 description: "Uma atualização de segurança para empresas com mais de um utilizador. Os limites que define para cada utilizador são agora verificados duas vezes, sempre, seja qual for a forma como um pedido chega ao Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Eliminar"
+  "Users": "Usuários"
 ---
 Se partilha o Manager com funcionários ou com um contabilista, é você quem decide o que cada pessoa pode ver e fazer. Esta versão garante que esses limites se mantêm em todas as situações, e não apenas nos ecrãs que as pessoas normalmente usam.
 

@@ -3,6 +3,9 @@ title: "A felhasználói jogosultságok mostantól hézagmentesek"
 navTitle: "Hézagmentes felhasználói jogosultságok"
 description: "Biztonsági frissítés a több felhasználóval dolgozó cégeknek. Az egyes felhasználóknak beállított korlátokat a Manager mostantól minden alkalommal kétszer is ellenőrzi, bármilyen úton érkezik is hozzá a kérés."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Törlés"
+  "Users": "Felhasználók"
 ---
 Ha a Managert a munkatársaival vagy a könyvelőjével közösen használja, Ön dönti el, hogy ki mit láthat és mit tehet. Ez a kiadás gondoskodik róla, hogy ezek a korlátok minden helyzetben érvényesek legyenek, ne csak azokon a képernyőkön, amelyeket az emberek általában használnak.
 

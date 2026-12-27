@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "کۆمپیوتەری نووسینگە، کە گۆڕانکارییەکەت لەسەری کرد، هەر لە ژوورەوە دەمێنێتەوە. لاپتۆپەکە و مۆبایلەکە دەبێت بە تێپەڕوشە نوێیەکە دووبارە بچنەوە ژوورەوە. پێشتر، هەر وەک خۆیان بەردەوام دەبوون."
   "What do you do?": "چی دەکەیت؟"
   "You are logged in on three devices": "لە سێ ئامێردا چوویتەتە ژوورەوە"
+labels:
+  "Logout": "چوونەدەرەوە"
 ---
 سێ باشترکردن بۆ ئەو بازرگانییانەی کە Manager بە ئۆنلاین بەکاردەهێنن: وەشانی هەوری و وەشانی سێرڤەر. دووانیان چوونەژوورەوەکەت پارێزراوتر دەکەن. یەکێکیان Manager بۆ خەڵک بە خێرایی دەهێڵێتەوە لە کاتێکدا بەرنامەکانی تر سەرقاڵی کارکردنن لەگەڵیدا.
 

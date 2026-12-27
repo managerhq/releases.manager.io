@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Dəyişikliyi etdiyiniz ofis kompüteri daxil olmuş qalır. Noutbuk və telefon yeni şifrə ilə yenidən daxil olmalıdır. Əvvəllər onlar sadəcə işləməyə davam edirdi."
   "What do you do?": "Nə edirsiniz?"
   "You are logged in on three devices": "Üç cihazda daxil olmusunuz"
+labels:
+  "Logout": "Çıxış"
 ---
 Manager-dən onlayn istifadə edən təşkilatlar üçün üç təkmilləşdirmə: bulud nəşri və server nəşri. İkisi girişinizi daha təhlükəsiz edir. Biri isə başqa proqramlar Manager ilə məşğul olanda onu insanlar üçün sürətli saxlayır.
 

@@ -35,8 +35,9 @@ strings:              only if the release has interactive examples; see "Interac
 ---
 ```
 
-Do not copy `areas` or `previous`: they are taken from the English post. `sourceHash` is added
-afterwards by `node scripts/i18n.mjs stamp <lang>`; do not write it by hand.
+Do not copy `areas` or `previous`: they are taken from the English post. `sourceHash` and `labels` are added
+afterwards by `node scripts/i18n.mjs stamp <lang>`; do not write them by hand. `labels` records the wording
+Manager uses today for each backticked name in the post, and the page keeps showing that wording from then on.
 
 ### Rules that are checked by a script
 
@@ -45,7 +46,7 @@ afterwards by `node scripts/i18n.mjs stamp <lang>`; do not write it by hand.
 1. **Backticked text.** Everything inside `` `backticks` `` stays exactly as in the English post, in English,
    character for character, the same number of times. Most of it is on-screen wording of Manager
    (`Qty to invoice`, `Sales Orders`); the website replaces it with Manager's own wording in the reader's
-   language when the page is built. So the reader sees the translated label, and you must make your sentence
+   language, as recorded by `stamp`. So the reader sees the translated label, and you must make your sentence
    fit it: run `node scripts/i18n.mjs glossary <lang>` to see what each label will become, and choose articles,
    gender, case and word order to suit the translated label, treated as a quoted name.
    Text in ``` ``double backticks`` ``` is literal and is never replaced; keep it too.

@@ -3,6 +3,9 @@ title: "Una empresa reparada s'obre de seguida"
 navTitle: "L'empresa reparada s'obre de seguida"
 description: "Després que Manager actualitzés o reparés el fitxer d'una empresa, podia continuar mostrant l'error antic fins que el reiniciàveu. Ara l'empresa simplement s'obre."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Actualitzar"
+  "Corrupt Database": "Base de dades corrupta"
 ---
 Una petita correcció per a un moment que ja és prou estressant.
 

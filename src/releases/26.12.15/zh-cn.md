@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "您进行更改的办公室电脑保持登录。笔记本电脑和手机必须用新密码重新登录。以前，它们照常使用，不受影响。"
   "What do you do?": "您要做什么？"
   "You are logged in on three devices": "您在三台设备上登录了"
+labels:
+  "Logout": "登出"
 ---
 这次为在线使用 Manager 的企业带来三项改进，适用于云端版和服务器版。其中两项让您的登录更安全，另一项让 Manager 在其他程序忙着访问它时，对使用它的人依然保持流畅。
 

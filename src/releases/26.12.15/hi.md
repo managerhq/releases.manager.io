@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "दफ़्तर का कंप्यूटर, जहाँ आपने बदलाव किया, लॉग इन रहता है। लैपटॉप और फ़ोन को नए पासवर्ड से दोबारा लॉग इन करना होगा। पहले वे बस पहले की तरह चलते रहते थे।"
   "What do you do?": "आप क्या करते हैं?"
   "You are logged in on three devices": "आप तीन डिवाइस पर लॉग इन हैं"
+labels:
+  "Logout": "लोग आउट"
 ---
 जो व्यवसाय Manager को ऑनलाइन इस्तेमाल करते हैं, यानी क्लाउड संस्करण और सर्वर संस्करण, उनके लिए तीन सुधार। दो आपके लॉगिन को ज़्यादा सुरक्षित बनाते हैं। एक यह पक्का करता है कि दूसरे प्रोग्राम Manager के साथ व्यस्त हों, तब भी लोगों के लिए Manager तेज़ बना रहे।
 

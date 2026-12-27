@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Yetkazib beriladigan hech narsa yo'q, shuning uchun eski ustun bu buyurtmani yaratilgan zahoti Yetkazildi deb atagan. Endi u siz faktura yozmaguningizcha Kutilayotgan to'lov bo'lib qoladi."
   "What has happened": "Nima bo'ldi"
   "no column": "ustun yo'q"
+labels:
+  "Qty to invoice": "Faktura uchun miqdor"
+  "Customers": "Mijozlar"
+  "Inventory Items": "Inventar buyumlari"
+  "Suppliers": "Ta'minotchilar"
+  "Edit columns": "Тўғриларни таҳрирлаш"
+  "Qty to deliver": "Yetkazib beriladigan miqdor"
+  "Qty to receive": "Qabul qilib olinadigan miqdor"
+  "Sales Orders": "Sotish buyurtmalari"
+  "Purchase Orders": "Xarid buyurtmalari"
+  "Delivery Status": "Yetkazib berish holati"
+  "Status": "Holati"
+  "Pending": "Kutilayotgan to'lov"
+  "Completed": "Tugallangan"
+  "Cancelled": "Bekor qilindi"
+  "Delivered": "Yetkazildi"
 ---
 Hayotda tovarlar ko'pincha hujjatlardan oldin harakatlanadi. Bugun mijozga stullarni topshirasiz, fakturani esa oy oxirida yozasiz. Ta'minotchi bir taglik tovar tashlab ketadi, uning fakturasi esa bir haftadan keyin keladi.
 

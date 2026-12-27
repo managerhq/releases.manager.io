@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Çatdırılası heç nə yoxdur, ona görə köhnə sütun bu sifarişi yaradıldığı andan “Çatdırılmış” adlandırırdı. İndi ona hesab-faktura yazana qədər “Gözlənilən” qalır."
   "What has happened": "Nə baş verib"
   "no column": "sütun yoxdur"
+labels:
+  "Qty to invoice": "Hesab-Fakturada yazılmalı olan Miqdar"
+  "Customers": "Alıcılar"
+  "Inventory Items": "Mal-Material"
+  "Suppliers": "Təchizatçılar"
+  "Edit columns": "Sütunları Tənzimlə"
+  "Qty to deliver": "Çatdırılası miqdar"
+  "Qty to receive": "Qəbul olunası miqdar"
+  "Sales Orders": "Satış Sifarişləri"
+  "Purchase Orders": "Alış sifarişləri"
+  "Delivery Status": "Çatdırılma statusu"
+  "Status": "Vəziyyət"
+  "Pending": "Gözlənilən"
+  "Completed": "Tamamlandı"
+  "Cancelled": "Ləğv olundu"
+  "Delivered": "Çatdırılmış"
 ---
 Real həyatda mallar çox vaxt sənədlərdən əvvəl hərəkət edir. Bu gün alıcıya stullar verirsiniz, hesab-fakturanı isə ayın sonunda yazırsınız. Təchizatçı bir palet mal gətirir, onun hesab-fakturası isə bir həftə sonra gəlir.
 

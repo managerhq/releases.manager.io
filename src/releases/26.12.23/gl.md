@@ -3,6 +3,9 @@ title: "Unha empresa reparada ábrese de inmediato"
 navTitle: "A empresa reparada ábrese de inmediato"
 description: "Despois de que Manager actualizase ou reparase o ficheiro dunha empresa, podía seguir mostrando o erro antigo ata que vostede o reiniciase. Agora a empresa simplemente ábrese."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Actualizar"
+  "Corrupt Database": "Base de datos corrompida"
 ---
 Unha pequena corrección para un momento que xa é abondo estresante.
 

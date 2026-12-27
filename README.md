@@ -23,7 +23,7 @@ npm test         # after a build: smoke test of the interactive examples, then a
 |---|---|
 | `src/releases/<version>/` | One release per folder, with everything that belongs to it. See "One folder per release" |
 | `src/_data/site.json`, `src/_data/languages.json` | Site name and external links; the languages |
-| `i18n/` | Site text and Manager's own terms per language. See "Languages" |
+| `i18n/` | Site text per language, and the brief for translators. See "Languages" |
 | `src/_includes/` | Layouts and partials (`layout`, `release`, `sidebar`, `header`, `footer`) |
 | `src/index.njk` | Home page, once per language: every release, newest first, grouped by month |
 | `src/feed.njk` | Atom feed at `/feed.xml` and `/<lang>/feed.xml` |
@@ -40,8 +40,9 @@ needs, and shares nothing with another release:
 ```
 src/releases/26.12.27/
   en.md                  the post. Published at /26.12.27/
-  de.md, fr.md, …        the same post in another language, with the text of the examples in that
-                         language in its front matter. Published at /de/26.12.27/
+  de.md, fr.md, …        the same post in another language, with Manager's wording of the on-screen names
+                         and the text of the examples in that language in its front matter.
+                         Published at /de/26.12.27/
   uninvoiced-goods.js    its interactive examples
   order-status.js
 ```
@@ -49,7 +50,9 @@ src/releases/26.12.27/
 - An example is never used by two releases, and neither is a translated sentence. If a new post needs
   something similar to an old one, it gets its own copy. Changing a new post can then never change an old one.
 - What is shared is the site, not the posts: the layouts, the styles, the helpers in `public/js/kit.js`
-  (which have no text of their own), the site text in `i18n/ui/`, the area names, and Manager's own terms.
+  (which have no text of their own), the site text in `i18n/ui/` and the area names.
+- A published post is frozen. The build reads nothing that changes over time into it: not even Manager's own
+  translations, which each translated post records for itself when it is translated.
 
 ## Write a release
 
@@ -146,38 +149,44 @@ A release with no translation yet is shown in English inside the translated site
 
 | Path | Contents |
 |---|---|
-| `src/releases/<version>/<code>.md` | A translated release: the whole release in that language, in one file. Front matter: `title`, `description`, `navTitle`, `sourceHash` and, if the release has interactive examples, `strings`: their text as `"English": "translation"`. The build writes it into the page |
+| `src/releases/<version>/<code>.md` | A translated release: the whole release in that language, in one file. Front matter: `title`, `description`, `navTitle`, `sourceHash`, `labels` (Manager's wording of each on-screen name, written by `stamp`) and, if the release has interactive examples, `strings`: their text as `"English": "translation"`. The build writes both into the page |
 | `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, box titles, area names |
-| `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Copied from the Manager source, never edited here |
 | `i18n/TRANSLATING.md` | The brief for translators |
 
 **Terminology comes from Manager.** A translated release keeps on-screen names in English inside single
-backticks, exactly as the English post has them. When the page is built, each is replaced by the wording
-Manager uses in that language, and the English stays as a tooltip. So a release can never disagree with the
-screen. A label Manager has not translated yet (a brand-new column, for example) is shown in English, as it is
-in Manager.
+backticks, exactly as the English post has them. `stamp` looks each one up in Manager's own translations (in
+a clone of the Manager source, see below) and records the wording under `labels` in the front matter of the translation. The page shows that wording, and
+the English stays as a tooltip. So a release agrees with the screen of the version it describes, and keeps
+doing so: when Manager rewords a translation later, posts already published do not change. A label Manager
+had not translated yet (a brand-new column, for example) is not recorded and is shown in English, as it was in
+Manager.
 
 Also done by the build on a translated page: headings get the same ids as in the English post, so `#anchor`
 links work in every language; links to other releases and to `guides.manager.io` point at the same page in the
 reader's language; dates and month names are written the way the language writes them.
 
+`glossary`, `term` and `stamp` read Manager's translations from a clone of
+[managerhq/Manager](https://github.com/managerhq/Manager) checked out at the version being written about.
+They look for it in `../Manager`, beside this repository; add `--manager <path>` or set `MANAGER_SOURCE` if
+it is elsewhere. Nothing is copied from it into this repository, and the build does not need it.
+
 ```
-node scripts/i18n.mjs sync <path to Manager source>   # refresh Manager's terms after a Manager release
 node scripts/i18n.mjs status de                       # which releases are missing or out of date
 node scripts/i18n.mjs glossary de 26.12.27            # the terms a translator of that release must use
 node scripts/i18n.mjs term de "Delivery note"         # look up one term
 node scripts/i18n.mjs check de                        # translation has the same labels, links, tables… as its source
-node scripts/i18n.mjs stamp de                        # record which version of the source a new translation was made from
+node scripts/i18n.mjs stamp de                        # record in a new translation which source it was made from, and Manager's wording of its labels
 node scripts/i18n.mjs strings de                      # site text and example text complete, placeholders kept
 node scripts/i18n.mjs examples 26.12.27               # the English text of that release's interactive examples
 ```
 
 **A new release** is written in English first, then translated into every language: the post
 (`<code>.md`), the text of its interactive examples (`strings` in the front matter of the same file, all of
-it, also a word an older release has translated already) and any new area name (`areas` in `i18n/ui/<code>.json`). Run `sync` first, so that labels new in that version of Manager are known.
+it, also a word an older release has translated already) and any new area name (`areas` in `i18n/ui/<code>.json`). Check the Manager clone out at that version first, so that labels new in it are known, and run `stamp` last.
 
 When an English post changes, `status` reports its translations as out of date (the `sourceHash` in the
-translation no longer matches). Re-translate, remove the old `sourceHash` line and run `stamp`.
+translation no longer matches). Re-translate, remove the old `sourceHash` line and run `stamp`. Labels already recorded are kept as they
+are; only labels new to the post are added.
 
 All translations are machine translation and have not been reviewed by native speakers. Every translated page
 says so and links to its source file for corrections.

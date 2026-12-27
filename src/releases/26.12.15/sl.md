@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Pisarniški računalnik, na katerem ste opravili spremembo, ostane prijavljen. Prenosnik in telefon se morata znova prijaviti z novim geslom. Prej sta preprosto delala naprej."
   "What do you do?": "Kaj storite?"
   "You are logged in on three devices": "Prijavljeni ste na treh napravah"
+labels:
+  "Logout": "Odjava"
 ---
 Tri izboljšave za podjeme, ki Manager uporabljajo prek spleta, torej v oblačni ali strežniški različici. Dve poskrbita za varnejšo prijavo. Tretja skrbi, da Manager za ljudi ostane hiter, medtem ko imajo z njim delo drugi programi.
 

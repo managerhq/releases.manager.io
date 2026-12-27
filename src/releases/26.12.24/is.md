@@ -3,6 +3,9 @@ title: "Aðgangsheimildir notenda eru nú vatnsheldar"
 navTitle: "Vatnsheldar aðgangsheimildir notenda"
 description: "Öryggisuppfærsla fyrir fyrirtæki með fleiri en einn notanda. Mörkin sem þú setur hverjum notanda eru nú sannreynd í hvert einasta skipti, sama hvaða leið beiðni berst til Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Eyða"
+  "Users": "Notendur"
 ---
 Ef þú deilir Manager með starfsfólki eða bókara ákveður þú hvað hver og einn má sjá og gera. Þessi útgáfa tryggir að þau mörk haldi við allar aðstæður, ekki aðeins á þeim skjám sem fólk notar venjulega.
 

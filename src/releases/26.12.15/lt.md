@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Biuro kompiuteris, kuriame pakeitėte slaptažodį, lieka prisijungęs. Nešiojamajame kompiuteryje ir telefone reikia prisijungti iš naujo su naujuoju slaptažodžiu. Anksčiau jie tiesiog veikdavo toliau."
   "What do you do?": "Ką darote?"
   "You are logged in on three devices": "Esate prisijungę trijuose įrenginiuose"
+labels:
+  "Logout": "Atsijungti"
 ---
 Trys patobulinimai įmonėms, kurios Manager naudoja internetu, tai yra debesijos ir serverio leidimams. Du iš jų daro jūsų prisijungimą saugesnį. Trečias pasirūpina, kad Manager išliktų sparti žmonėms, kol su ja intensyviai dirba kitos programos.
 

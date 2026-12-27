@@ -3,6 +3,9 @@ title: "Izin akses pengguna kini tanpa celah"
 navTitle: "Izin akses pengguna tanpa celah"
 description: "Pembaruan keamanan untuk bisnis dengan lebih dari satu pengguna. Batasan yang Anda tetapkan untuk setiap pengguna kini diperiksa ulang setiap kali, lewat jalan apa pun sebuah permintaan sampai ke Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Hapus"
+  "Users": "Pengguna"
 ---
 Jika Anda memakai Manager bersama karyawan atau akuntan, Andalah yang menentukan apa yang boleh dilihat dan dilakukan setiap orang. Rilis ini memastikan batasan itu berlaku dalam setiap situasi, bukan hanya di layar yang biasa dipakai orang.
 

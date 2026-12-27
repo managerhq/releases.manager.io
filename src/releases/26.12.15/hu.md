@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Az irodai számítógép, amelyen a változtatást elvégezte, bejelentkezve marad. A laptopon és a telefonon újra be kell jelentkezni az új jelszóval. Eddig ezek egyszerűen működtek tovább."
   "What do you do?": "Mit tesz?"
   "You are logged in on three devices": "Három eszközön van bejelentkezve"
+labels:
+  "Logout": "Kijelentkezés"
 ---
 Három fejlesztés azoknak a cégeknek, amelyek online használják a Managert: a felhőalapú és a szerver kiadásban. Kettő biztonságosabbá teszi a bejelentkezést. A harmadik gondoskodik róla, hogy a Manager az emberek számára akkor is gyors maradjon, amikor más programok is dolgoztatják.
 

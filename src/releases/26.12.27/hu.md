@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nincs mit szállítani, ezért a régi oszlop ezt a rendelést már a létrehozása pillanatában így jelölte: Szállítva. Most Függőben marad, amíg ki nem számlázza."
   "What has happened": "Mi történt"
   "no column": "nincs oszlop"
+labels:
+  "Qty to invoice": "Számlázandó mennyiség"
+  "Customers": "Ügyfelek"
+  "Inventory Items": "Készletcikkek"
+  "Suppliers": "Beszállítók"
+  "Edit columns": "Oszlopok szerkesztése"
+  "Qty to deliver": "Szállítandó mennyiség"
+  "Qty to receive": "Fogadandó mennyiség"
+  "Sales Orders": "Értékesítési rendelések"
+  "Purchase Orders": "Beszerzési megrendelések"
+  "Delivery Status": "Szállítási állapot"
+  "Status": "Állapot"
+  "Pending": "Függőben"
+  "Completed": "Befejezett"
+  "Cancelled": "Törölve"
+  "Delivered": "Szállítva"
 ---
 A való életben az áru gyakran előbb mozdul, mint a papírmunka. Ma átadja a székeket az ügyfélnek, és a hónap végén számláz. A beszállító lerak egy raklapot, a számlája pedig egy héttel később érkezik.
 

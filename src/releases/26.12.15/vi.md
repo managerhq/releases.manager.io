@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Máy tính văn phòng, nơi bạn thực hiện thay đổi, vẫn giữ trạng thái đăng nhập. Laptop và điện thoại phải đăng nhập lại bằng mật khẩu mới. Trước đây, chúng cứ thế tiếp tục."
   "What do you do?": "Bạn làm gì?"
   "You are logged in on three devices": "Bạn đang đăng nhập trên ba thiết bị"
+labels:
+  "Logout": "Thoát ra"
 ---
 Ba cải tiến dành cho các doanh nghiệp dùng Manager trực tuyến: phiên bản đám mây và phiên bản máy chủ. Hai cải tiến giúp việc đăng nhập của bạn an toàn hơn. Một cải tiến giữ cho Manager luôn nhanh với con người trong lúc các chương trình khác đang bận rộn với nó.
 

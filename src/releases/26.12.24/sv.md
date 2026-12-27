@@ -3,6 +3,9 @@ title: "Användarbehörigheterna är nu vattentäta"
 navTitle: "Vattentäta användarbehörigheter"
 description: "En säkerhetsuppdatering för företag med fler än en användare. De gränser du sätter för varje användare dubbelkollas nu varje gång, oavsett hur en förfrågan når Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Radera"
+  "Users": "Användare"
 ---
 Om du delar Manager med personal eller en redovisningskonsult bestämmer du vad var och en får se och göra. Den här versionen ser till att de gränserna håller i alla lägen, inte bara på de skärmar som människor normalt använder.
 

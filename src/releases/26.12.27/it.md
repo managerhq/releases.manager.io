@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Non c'è nulla da consegnare, quindi la vecchia colonna indicava questo ordine come Consegnato dal momento stesso della creazione. Ora resta In sospeso finché non lo fatturi."
   "What has happened": "Che cosa è successo"
   "no column": "nessuna colonna"
+labels:
+  "Qty to invoice": "Quantità da fatturare"
+  "Customers": "Clienti"
+  "Inventory Items": "Oggetti inventario"
+  "Suppliers": "Fornitori"
+  "Edit columns": "Modifica colonne"
+  "Qty to deliver": "Quantità da consegnare"
+  "Qty to receive": "Quantità da ricevere"
+  "Sales Orders": "Preventivi"
+  "Purchase Orders": "Ordini d'acquisto"
+  "Delivery Status": "Stato della consegna"
+  "Status": "Stato"
+  "Pending": "In sospeso"
+  "Completed": "Completato"
+  "Cancelled": "Annullato"
+  "Delivered": "Consegnato"
 ---
 Nella vita reale, la merce si muove spesso prima dei documenti. Oggi consegni delle sedie a un cliente e fatturi a fine mese. Un fornitore scarica un bancale e la sua fattura arriva una settimana dopo.
 

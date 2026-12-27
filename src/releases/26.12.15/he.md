@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "המחשב במשרד, שבו ביצעתם את השינוי, נשאר מחובר. במחשב הנייד ובטלפון צריך להתחבר שוב עם הסיסמה החדשה. קודם הם פשוט המשיכו כרגיל."
   "What do you do?": "מה אתם עושים?"
   "You are logged in on three devices": "אתם מחוברים בשלושה מכשירים"
+labels:
+  "Logout": "התנתק"
 ---
 שלושה שיפורים לעסקים שמשתמשים ב-Manager באינטרנט: מהדורת הענן ומהדורת השרתים. שניים הופכים את ההתחברות שלכם לבטוחה יותר. אחד שומר על Manager מהיר עבור אנשים גם כשתוכנות אחרות מעסיקות אותו.
 

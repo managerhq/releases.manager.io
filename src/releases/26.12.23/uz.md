@@ -3,6 +3,9 @@ title: "Tiklangan biznes darhol ochiladi"
 navTitle: "Tiklangan biznes darhol ochiladi"
 description: "Manager biznes faylini yangilagan yoki tiklaganidan keyin, siz uni qayta ishga tushirmaguningizcha eski xatoni ko'rsatishda davom etishi mumkin edi. Endi biznes shunchaki ochiladi."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Yangilash"
+  "Corrupt Database": "Buzilgan ma'lumotlar bazasi"
 ---
 Shusiz ham yetarlicha asabiy bo'lgan lahza uchun kichik bir tuzatish.
 

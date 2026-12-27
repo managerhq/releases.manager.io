@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Kontoriarvuti, kus te muudatuse tegite, jääb sisse logituks. Sülearvutis ja telefonis tuleb uue salasõnaga uuesti sisse logida. Varem töötasid need lihtsalt edasi."
   "What do you do?": "Mida te teete?"
   "You are logged in on three devices": "Olete sisse logitud kolmes seadmes"
+labels:
+  "Logout": "Logi välja"
 ---
 Kolm täiustust ettevõtetele, kes kasutavad Manageri võrgus: pilveversioonis ja serveriversioonis. Kaks neist teevad teie sisselogimise turvalisemaks. Kolmas hoiab Manageri inimeste jaoks kiirena ka siis, kui teised programmid sellega usinalt tööd teevad.
 

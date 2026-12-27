@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "तपाईंले परिवर्तन गरेको अफिसको कम्प्युटर लगइन नै रहन्छ। ल्यापटप र फोनले नयाँ पासवर्डले फेरि लगइन गर्नुपर्छ। पहिले ती त्यत्तिकै चलिरहन्थे।"
   "What do you do?": "तपाईं के गर्नुहुन्छ?"
   "You are logged in on three devices": "तपाईं तीन उपकरणमा लगइन हुनुहुन्छ"
+labels:
+  "Logout": "लग आउट"
 ---
 Manager अनलाइन चलाउने व्यापारहरूका लागि तीन सुधार: क्लाउड संस्करण र सर्भर संस्करण। दुईवटाले तपाईंको लगइनलाई अझ सुरक्षित बनाउँछन्। एउटाले अरू प्रोग्रामहरू Manager सँग व्यस्त हुँदा पनि मानिसहरूका लागि यसलाई छिटो राख्छ।
 

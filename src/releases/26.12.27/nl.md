@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Er valt niets te leveren, dus de oude kolom noemde deze order Geleverd zodra die was aangemaakt. Nu blijft die op Lopend staan totdat je factureert."
   "What has happened": "Wat er is gebeurd"
   "no column": "geen kolom"
+labels:
+  "Qty to invoice": "Hoeveelheid om te factureren"
+  "Customers": "Debiteuren/Klanten"
+  "Inventory Items": "Voorraad Artikelen"
+  "Suppliers": "Crediteuren/Leveranciers"
+  "Edit columns": "Wijzig kolommen"
+  "Qty to deliver": "Aantal te leveren"
+  "Qty to receive": "Te ontvangen aantal"
+  "Sales Orders": "Verkooporders"
+  "Purchase Orders": "Inkooporders"
+  "Delivery Status": "Afleverstatus"
+  "Pending": "Lopend"
+  "Completed": "Gereed"
+  "Cancelled": "Geannuleerd"
+  "Delivered": "Geleverd"
 ---
 In de praktijk gaan goederen vaak eerder de deur uit dan het papierwerk. Je geeft vandaag stoelen mee aan een klant en factureert aan het eind van de maand. Een leverancier zet een pallet neer en de factuur volgt een week later.
 

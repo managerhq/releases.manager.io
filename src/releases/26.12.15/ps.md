@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "د دفتر کمپیوټر، چې بدلون مو پرې کړی، لاګ ان پاتې کېږي. لپټاپ او ټلیفون باید په نوي پاسورډ بیا لاګ ان شي. پخوا به یې هماغسې کار ته دوام ورکاوه."
   "What do you do?": "تاسو څه کوئ؟"
   "You are logged in on three devices": "تاسو په دریو وسیلو لاګ ان یاست"
+labels:
+  "Logout": "لاگ آوټ"
 ---
 درې ښه والي د هغو کاروبارونو لپاره چې Manager آنلاین کاروي: کلاوډ نسخه او سرور نسخه. دوه یې ستاسو لاګ ان خوندي کوي. یو یې Manager د خلکو لپاره ګړندی ساتي، په داسې حال کې چې نور پروګرامونه ورسره بوخت وي.
 

@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "沒有東西需要送貨，所以這張訂單一建立，舊欄位就把它標示為「已送達」。現在，在您開帳單之前，它會一直保持「未結」。"
   "What has happened": "發生了什麼事"
   "no column": "沒有此欄"
+labels:
+  "Qty to invoice": "未開帳單貨件數量"
+  "Customers": "顧客"
+  "Inventory Items": "庫存品項"
+  "Suppliers": "供應商"
+  "Edit columns": "編輯列"
+  "Qty to deliver": "送貨數量"
+  "Qty to receive": "接收數量"
+  "Sales Orders": "銷售訂單"
+  "Purchase Orders": "採購訂單"
+  "Delivery Status": "交貨狀態"
+  "Status": "狀態"
+  "Pending": "未結"
+  "Completed": "完成"
+  "Cancelled": "已取消"
+  "Delivered": "已送達"
 ---
 現實中，貨物常常比單據先走一步。您今天把椅子交給客戶，月底才開帳單。供應商卸下一棧板的貨，帳單一週後才到。
 

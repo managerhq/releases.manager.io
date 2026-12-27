@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nema šta da se isporuči, pa je stara kolona ovaj predračun označila kao Isporučeno čim je kreiran. Sada ostaje Na čekanju dok ga ne fakturišete."
   "What has happened": "Šta se desilo"
   "no column": "nema kolone"
+labels:
+  "Qty to invoice": "Količina za Fakturisanje"
+  "Customers": "Kupci"
+  "Inventory Items": "Stavke Zaliha"
+  "Suppliers": "Dobavljači"
+  "Edit columns": "Izmeni kolone"
+  "Qty to deliver": "Količina za isporuku"
+  "Qty to receive": "Primljena količina"
+  "Sales Orders": "Predračuni"
+  "Purchase Orders": "Narudžbenice"
+  "Delivery Status": "Status isporuke"
+  "Pending": "Na čekanju"
+  "Completed": "Završeno"
+  "Cancelled": "Otkazano"
+  "Delivered": "Isporučeno"
 ---
 U stvarnom životu roba često krene pre papira. Danas kupcu predate stolice, a fakturu izdate na kraju meseca. Dobavljač istovari paletu, a njegova faktura stigne nedelju dana kasnije.
 

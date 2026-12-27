@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Die kantoorrekenaar, waar jy die verandering gemaak het, bly ingeteken. Die skootrekenaar en die foon moet weer met die nuwe wagwoord inteken. Voorheen het hulle eenvoudig aangegaan."
   "What do you do?": "Wat doen jy?"
   "You are logged in on three devices": "Jy is op drie toestelle ingeteken"
+labels:
+  "Logout": "Teken uit"
 ---
 Drie verbeterings vir besighede wat Manager aanlyn gebruik: die wolk-uitgawe en die bediener-uitgawe. Twee maak jou aanmelding veiliger. Een hou Manager vinnig vir mense terwyl ander programme druk daarmee besig is.
 

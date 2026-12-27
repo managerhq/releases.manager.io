@@ -3,6 +3,9 @@ title: "Quyền của người sử dụng giờ đây kín kẽ"
 navTitle: "Quyền người sử dụng kín kẽ"
 description: "Một bản cập nhật bảo mật cho các doanh nghiệp có nhiều hơn một người sử dụng. Những giới hạn bạn đặt cho từng người giờ đây được kiểm tra lại mỗi lần, bất kể yêu cầu đến Manager bằng cách nào."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Xóa"
+  "Users": "Người sử dụng"
 ---
 Nếu bạn dùng chung Manager với nhân viên hoặc kế toán, bạn là người quyết định mỗi người được xem gì và làm gì. Bản phát hành này bảo đảm những giới hạn đó đứng vững trong mọi tình huống, chứ không chỉ trên các màn hình mà mọi người thường dùng.
 

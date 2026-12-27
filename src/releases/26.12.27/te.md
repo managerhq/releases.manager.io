@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "డెలివరీ చేయడానికి ఏమీ లేదు, కాబట్టి ఈ ఆర్డర్‌ను సృష్టించిన క్షణంలోనే పాత నిలువు వరుస దాన్ని “పంపబడింది” అని చూపించింది. ఇప్పుడు మీరు ఇన్వాయిస్ చేసే వరకు అది “చేయవలసిన” గానే ఉంటుంది."
   "What has happened": "ఏం జరిగింది"
   "no column": "నిలువు వరుస లేదు"
+labels:
+  "Qty to invoice": "అమ్మకపుపట్టి కు పరిమాణము"
+  "Customers": "వినియోగదారులు"
+  "Inventory Items": "ఇన్వెంటరీ వస్తువులు"
+  "Suppliers": "సరఫరాదారులు"
+  "Edit columns": "నిలువు వరుసలను సవరించండి"
+  "Qty to deliver": "బట్వాడా చేయవలసిన పరిమాణం/క్వాంటిటీ"
+  "Qty to receive": "రావలసిన పరిమాణం"
+  "Sales Orders": "సేల్స్ ఆర్డర్స్"
+  "Purchase Orders": "కొనుగోలు పట్టిక"
+  "Delivery Status": "డెలివరీ స్థితి"
+  "Status": "స్థితి (or) పరిస్థితి"
+  "Pending": "చేయవలసిన"
+  "Completed": "పూర్తయింది"
+  "Cancelled": "రద్దు చేయబడింది"
+  "Delivered": "పంపబడింది"
 ---
 నిజ జీవితంలో, కాగితాల కంటే ముందే సరుకులు తరచూ కదిలిపోతాయి. ఈ రోజు ఒక వినియోగదారుకు కుర్చీలు అప్పగిస్తారు, నెల చివర్లో ఇన్వాయిస్ చేస్తారు. ఒక సరఫరాదారు సరుకు దించి వెళ్తారు, వారి ఇన్వాయిస్ వారం తర్వాత వస్తుంది.
 

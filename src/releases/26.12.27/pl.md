@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nie ma nic do dostarczenia, więc stara kolumna pokazywała przy tym zleceniu Dostarczono od chwili utworzenia. Teraz zlecenie ma status Oczekuje, dopóki nie zostanie zafakturowane."
   "What has happened": "Co się wydarzyło"
   "no column": "brak kolumny"
+labels:
+  "Qty to invoice": "Ilość do faktury"
+  "Customers": "Klienci"
+  "Inventory Items": "Asortyment"
+  "Suppliers": "Dostawcy"
+  "Edit columns": "Edytuj kolumny"
+  "Qty to deliver": "Ilość do dostarczenia"
+  "Qty to receive": "Ilość do otrzymania"
+  "Sales Orders": "Zlecenia sprzedaży"
+  "Purchase Orders": "Zamówienia"
+  "Delivery Status": "Status dostawy"
+  "Pending": "Oczekuje"
+  "Completed": "Zakończony"
+  "Cancelled": "Anulowany"
+  "Delivered": "Dostarczono"
 ---
 W prawdziwym życiu towar często rusza w drogę wcześniej niż dokumenty. Dziś wydajesz klientowi krzesła, a fakturę wystawiasz na koniec miesiąca. Dostawca zostawia paletę, a jego faktura przychodzi tydzień później.
 

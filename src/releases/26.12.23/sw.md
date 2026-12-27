@@ -3,6 +3,9 @@ title: "Biashara iliyorekebishwa inafunguka papo hapo"
 navTitle: "Biashara iliyorekebishwa inafunguka papo hapo"
 description: "Baada ya Manager kuboresha au kurekebisha faili la biashara, ingeweza kuendelea kuonyesha hitilafu ileile ya zamani hadi uiwashe upya. Sasa biashara inafunguka tu."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Boresha"
+  "Corrupt Database": "Hifadhidata Iliyoribika"
 ---
 Rekebisho dogo kwa wakati ambao tayari una wasiwasi wa kutosha.
 

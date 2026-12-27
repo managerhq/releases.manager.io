@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Ekkert er til að afhenda, svo í gamla dálkinum stóð Afhent við þessa pöntun um leið og hún var stofnuð. Nú stendur áfram Í bið þar til þú reikningsfærir hana."
   "What has happened": "Hvað hefur gerst"
   "no column": "enginn dálkur"
+labels:
+  "Qty to invoice": "Magn reikningsfæra"
+  "Customers": "Viðskiptamenn"
+  "Inventory Items": "Birgðir"
+  "Suppliers": "Birgjar"
+  "Edit columns": "Breyta dálkum"
+  "Qty to deliver": "Magn afhenda"
+  "Qty to receive": "Magn til móttöku"
+  "Sales Orders": "Sölupantanir"
+  "Purchase Orders": "Innkaupapantanir"
+  "Delivery Status": "Staða afhendingar"
+  "Status": "Staða"
+  "Pending": "Í bið"
+  "Completed": "Lokið"
+  "Cancelled": "Hætt við"
+  "Delivered": "Afhent"
 ---
 Í raunveruleikanum fara vörur oft af stað á undan pappírunum. Þú afhendir viðskiptamanni stóla í dag og reikningsfærir í lok mánaðarins. Birgir skilar af sér vörubretti og reikningurinn hans kemur viku seinna.
 

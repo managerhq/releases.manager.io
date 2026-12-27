@@ -3,6 +3,9 @@ title: "Qasjet e përdoruesve tani nuk lënë asnjë të çarë"
 navTitle: "Qasje përdoruesish pa të çara"
 description: "Një përditësim sigurie për bizneset me më shumë se një përdorues. Kufijtë që vendosni për secilin përdorues tani kontrollohen dy herë, çdo herë, sido që një kërkesë të arrijë te Manager-i."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Fshij"
+  "Users": "Përdoruesit"
 ---
 Nëse e ndani Manager-in me stafin ose me një kontabilist, ju vendosni se çfarë mund të shohë dhe të bëjë secili. Ky version siguron që ata kufij të vlejnë në çdo situatë, jo vetëm në ekranet që njerëzit përdorin zakonisht.
 

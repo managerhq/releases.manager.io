@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "אין מה למסור, ולכן העמודה הישנה סימנה את ההזמנה הזאת כ״נמסר״ ברגע שנוצרה. עכשיו היא נשארת ״ממתין״ עד שתוציאו עליה חשבונית."
   "What has happened": "מה קרה עד עכשיו"
   "no column": "אין עמודה"
+labels:
+  "Qty to invoice": "כמות לחיוב"
+  "Customers": "לקוחות"
+  "Inventory Items": "פרטי מלאי"
+  "Suppliers": "ספקים"
+  "Edit columns": "ערוך עמודות"
+  "Qty to deliver": "כמות למסירה"
+  "Qty to receive": "כמות לקבלת"
+  "Sales Orders": "הזמנות מכירות"
+  "Purchase Orders": "הזמנות"
+  "Delivery Status": "מצב משלוח"
+  "Status": "מצב"
+  "Pending": "ממתין"
+  "Completed": "השולם"
+  "Cancelled": "בוטל"
+  "Delivered": "נמסר"
 ---
 בחיים האמיתיים, סחורה זזה לעיתים קרובות לפני הניירת. אתם מוסרים כיסאות ללקוח היום ומוציאים חשבונית בסוף החודש. ספק מוריד אצלכם משטח, והחשבונית שלו מגיעה שבוע אחר כך.
 

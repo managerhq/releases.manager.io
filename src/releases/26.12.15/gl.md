@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "O ordenador da oficina, onde fixo o cambio, segue coa sesión iniciada. O portátil e o teléfono teñen que volver iniciar sesión co novo contrasinal. Antes, simplemente seguían como se nada."
   "What do you do?": "Que fai vostede?"
   "You are logged in on three devices": "Ten a sesión iniciada en tres dispositivos"
+labels:
+  "Logout": "Saír"
 ---
 Tres melloras para as empresas que usan Manager en liña: a edición Cloud e a edición Server. Dúas fan máis seguro o seu inicio de sesión. A outra mantén Manager áxil para as persoas mentres outros programas o teñen ocupado.
 

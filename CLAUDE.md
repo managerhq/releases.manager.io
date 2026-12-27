@@ -37,15 +37,17 @@ node scripts/i18n.mjs examples <version>   # the English text of that release's 
   for a new post: copy what is needed. Shared code (`public/js/kit.js`, layouts) carries no post text.
 - **The folder name is the version and the date.** No `date` in the front matter.
 - **On-screen names in single backticks, in English, in every language**, spelled as in
-  `ManagerServer/Globalization/Strings.cs`. The build replaces each with Manager's own translation from
-  `i18n/manager/<lang>.json`. Never type a translated label by hand. Literal text in double backticks.
-- **`i18n/manager/*.json` and `i18n/labels.json` are copies of Manager's files.** Only
-  `node scripts/i18n.mjs sync <Manager source>` writes them. Run it before writing about a new version.
-- **English is the source.** A translation has only `title`, `description`, `navTitle`, `sourceHash` and (for the text
-  of the interactive examples) `strings` in its front matter and keeps the structure of the English post. A new or changed English post, example string
+  `ManagerServer/Globalization/Strings.cs`. `node scripts/i18n.mjs stamp <lang>` records Manager's own
+  translation of each (read from the Manager clone) under `labels` in the front matter of a new translation,
+  and the page shows that. Never type a translated label by hand, and never change a recorded one. Literal text in double backticks.
+- **Manager's translations are not copied here.** `stamp`, `glossary` and `term` read them from the Manager
+  clone (`../Manager`, or `--manager <path>`). Check it out at the tag being written about before translating.
+- **English is the source.** A translation has only `title`, `description`, `navTitle`, `sourceHash`, `labels` (written
+  by `stamp`) and (for the text of the interactive examples) `strings` in its front matter and keeps the structure of the English post. A new or changed English post, example string
   (`Kit.t`) or area name is translated into all 69 languages in the same piece of work, unless told otherwise.
 - **All translations are machine translation**, not reviewed by native speakers. Do not describe them as reviewed.
-- **A published post is history.** Fix mistakes in it, but do not update it to describe later behaviour.
+- **A published post is history, and frozen.** The build reads nothing into it that changes over time: a
+  refreshed copy of Manager's translations does not touch published posts. Fix mistakes in it, but do not update it to describe later behaviour.
   That belongs in a new post and in the guides.
 - Link to guides at `https://guides.manager.io/...` only for pages that exist (check `src/guides/` in a clone
   of that repository beside this one).

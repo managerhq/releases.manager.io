@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Der Bürocomputer, an dem Sie die Änderung vorgenommen haben, bleibt angemeldet. Laptop und Telefon müssen sich mit dem neuen Kennwort neu anmelden. Bisher machten sie einfach weiter."
   "What do you do?": "Was tun Sie?"
   "You are logged in on three devices": "Sie sind auf drei Geräten angemeldet"
+labels:
+  "Logout": "Abmelden"
 ---
 Drei Verbesserungen für Firmen, die Manager online nutzen: in der Cloud-Edition und in der Server-Edition. Zwei machen Ihre Anmeldung sicherer. Eine sorgt dafür, dass Manager für Menschen flott bleibt, während andere Programme damit beschäftigt sind.
 

@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "変更を行ったオフィスのパソコンは、ログインしたままです。ノートパソコンとスマートフォンでは、新しいパスワードでもう一度ログインする必要があります。これまでは、そのまま使い続けられていました。"
   "What do you do?": "どの操作をしますか？"
   "You are logged in on three devices": "3台の端末でログインしています"
+labels:
+  "Logout": "ログアウト"
 ---
 Managerをオンラインでお使いのビジネス、つまりクラウド版とサーバー版に向けた改善が3つあります。2つはログインをより安全にするもの、もう1つは、ほかのプログラムがManagerを忙しく使っている間も、人が快適に使えるようにするものです。
 

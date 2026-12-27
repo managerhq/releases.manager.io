@@ -26,33 +26,14 @@ const ui = (lang) => (lang && lang !== "en" && fs.existsSync(`i18n/ui/${lang}.js
 const boxes = uiEnglish.boxes;
 const boxTitle = (name, lang) => ui(lang).boxes?.[name] || boxes[name];
 
-// Names of things on screen. The releases write them in English inside backticks; on a translated page
-// each is replaced by the wording Manager itself uses in that language (i18n/manager/<lang>.json,
-// refreshed with "node scripts/i18n.mjs sync"). A label Manager has no translation for stays in English.
-const labelKeys = json("i18n/labels.json");
-const managerStrings = new Map();
-function label(english, lang) {
-  if (!lang || lang === "en") return null;
-  if (!(english in labelKeys)) {
-    // "Days" where Manager only has "days": the same word, capitalised the way the release wrote it.
-    const lower = english[0].toLowerCase() + english.slice(1);
-    if (lower !== english && lower in labelKeys) {
-      const local = label(lower, lang);
-      return local ? local[0].toUpperCase() + local.slice(1) : null;
-    }
-    return null;
-  }
-  if (!managerStrings.has(lang)) {
-    const file = `i18n/manager/${lang}.json`;
-    managerStrings.set(lang, fs.existsSync(file) ? json(file).strings : {});
-  }
-  // Some of Manager's strings carry invisible direction marks or stray spaces; they are not part of the label.
-  const translated = managerStrings.get(lang)[labelKeys[english]]?.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").replace(/\s+/g, " ").trim();
-  if (translated && /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(translated)) return null;
-  return translated && translated !== english ? translated : null;
-}
-const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : source.split(/(^```[\s\S]*?^```)/m)
-  .map((part, i) => (i % 2 ? part : part.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (all, text) => "`" + (label(text, lang) ?? text) + "`"))).join(""));
+// Names of things on screen. The releases write them in English inside backticks. A translated release
+// records, under "labels" in its front matter, the wording Manager used for each in that language when the
+// release was translated ("node scripts/i18n.mjs stamp" writes it). The page shows that wording, so a
+// published post does not change when Manager's translations change later. A label that is not recorded
+// (Manager had no translation for it) stays in English.
+const label = (english, labels) => (labels && typeof labels[english] === "string" && labels[english] ? labels[english] : null);
+const localizeLabels = (source, labels) => (!labels ? source : source.split(/(^```[\s\S]*?^```)/m)
+  .map((part, i) => (i % 2 ? part : part.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (all, text) => "`" + (label(text, labels) ?? text) + "`"))).join(""));
 
 // Which releases exist in which language, to point links at the translation when there is one.
 const translated = (lang, key) => fs.existsSync(`src/releases${key}${lang}.md`);
@@ -113,7 +94,7 @@ export default function (eleventyConfig) {
     const token = tokens[index];
     if (token.markup !== "`") token.attrSet("class", "literal");
     // On a translated page a label is shown in Manager's wording; the English stays as a tooltip.
-    const local = token.markup === "`" ? label(token.content, env?.lang) : null;
+    const local = token.markup === "`" ? label(token.content, env?.labels) : null;
     if (local) { token.attrSet("title", token.content); token.content = local; }
     return renderCode(tokens, index, options, env, self);
   };
@@ -224,7 +205,7 @@ export default function (eleventyConfig) {
   // Links inside a feed entry have to carry the site's address.
   eleventyConfig.addFilter("absolute", (html, base) => String(html ?? "").replace(/\s(href|src)="\//g, ` $1="${base}/`));
   // Markdown source of a release with boxes turned into quotes, for index.md and llms-full.txt.
-  eleventyConfig.addFilter("portable", (source, lang) => localizeLabels(String(source ?? ""), lang)
+  eleventyConfig.addFilter("portable", (source, lang, labels) => localizeLabels(String(source ?? ""), labels)
     .replace(/<div data-widget="[^"]*"[^>]*><\/div>\n?/g, "")
     .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxTitle(name, lang)}**` : line))
     .replace(/^:::\s*$/gm, "")

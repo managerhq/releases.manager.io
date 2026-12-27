@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Tarnida pole midagi, seega andis vana veerg sellele tellimusele kohe loomise hetkel staatuse Kohale toimetatud. Nüüd jääb staatuseks Ootel, kuni esitate arve."
   "What has happened": "Mis on juhtunud"
   "no column": "veergu pole"
+labels:
+  "Qty to invoice": "Kogus arvele"
+  "Customers": "Kliendid"
+  "Inventory Items": "Laoartiklid"
+  "Suppliers": "Tarnijad"
+  "Edit columns": "Muuda veerge"
+  "Qty to deliver": "Kogus saatmiseks"
+  "Qty to receive": "Kogus saada"
+  "Sales Orders": "Müügitellimused"
+  "Purchase Orders": "Ostutellimused"
+  "Delivery Status": "Tarnestaatus"
+  "Status": "Staatus"
+  "Pending": "Ootel"
+  "Completed": "Lõpetatud"
+  "Cancelled": "Tühistatud"
+  "Delivered": "Kohale toimetatud"
 ---
 Päriselus liigub kaup sageli enne pabereid. Annate toolid kliendile üle täna ja esitate arve kuu lõpus. Tarnija toob kaubaaluse kohale ja tema arve tuleb nädal hiljem.
 

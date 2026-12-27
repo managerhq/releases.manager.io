@@ -3,6 +3,9 @@ title: "Ein repariertes Unternehmen öffnet sich sofort"
 navTitle: "Repariertes Unternehmen öffnet sich sofort"
 description: "Nachdem Manager eine Unternehmensdatei aktualisiert oder repariert hatte, konnte es weiter den alten Fehler anzeigen, bis Sie es neu starteten. Jetzt öffnet sich das Unternehmen einfach."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Aktualisiere"
+  "Corrupt Database": "Beschädigte Datenbank"
 ---
 Eine kleine Korrektur für einen Moment, der ohnehin schon stressig genug ist.
 

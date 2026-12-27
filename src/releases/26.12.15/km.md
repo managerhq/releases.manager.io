@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "កុំព្យូទ័រការិយាល័យ ដែលអ្នកបានធ្វើការប្តូរ នៅតែចូលគណនីដដែល។ កុំព្យូទ័រយួរដៃ និងទូរសព្ទត្រូវចូលគណនីម្តងទៀតដោយប្រើលេខសំងាត់ថ្មី។ កាលពីមុន ពួកវាគ្រាន់តែបន្តប្រើបានដដែល។"
   "What do you do?": "តើអ្នកធ្វើអ្វី?"
   "You are logged in on three devices": "អ្នកបានចូលគណនីលើឧបករណ៍បី"
+labels:
+  "Logout": "ចាកចេញ"
 ---
 មានការកែលម្អបីចំណុចសម្រាប់អាជីវកម្មដែលប្រើ Manager តាមអនឡាញ គឺកំណែក្លោដ និងកំណែម៉ាស៊ីនមេ។ ពីរចំណុចធ្វើឱ្យការចូលគណនីរបស់អ្នកកាន់តែមានសុវត្ថិភាព។ មួយចំណុចទៀតរក្សា Manager ឱ្យលឿនសម្រាប់មនុស្ស ខណៈដែលកម្មវិធីផ្សេងៗកំពុងប្រើវាយ៉ាងមមាញឹក។
 

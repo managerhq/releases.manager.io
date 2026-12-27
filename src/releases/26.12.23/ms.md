@@ -3,6 +3,9 @@ title: "Perniagaan yang dibaiki terus dibuka"
 navTitle: "Perniagaan yang dibaiki terus dibuka"
 description: "Selepas Manager menaik taraf atau membaiki fail perniagaan, ia mungkin terus memaparkan ralat lama sehingga anda memulakannya semula. Kini perniagaan itu terus dibuka."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Naik taraf"
+  "Corrupt Database": "Pangkalan data rosak"
 ---
 Satu pembetulan kecil untuk saat yang sudah cukup mencemaskan.
 

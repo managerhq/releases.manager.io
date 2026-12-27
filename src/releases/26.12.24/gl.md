@@ -3,6 +3,9 @@ title: "Os permisos dos usuarios son agora a proba de todo"
 navTitle: "Permisos de usuario a proba de todo"
 description: "Unha actualización de seguridade para as empresas con máis dun usuario. Os límites que vostede fixa para cada usuario compróbanse agora dúas veces, sempre, chegue como chegue unha petición a Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Borrar"
+  "Users": "Usuarios"
 ---
 Se comparte Manager co seu persoal ou cun contable, vostede decide o que pode ver e facer cada persoa. Esta versión asegura que eses límites se cumpran en todas as situacións, non só nas pantallas que a xente usa normalmente.
 

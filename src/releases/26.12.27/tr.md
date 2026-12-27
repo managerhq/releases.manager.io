@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Teslim edilecek bir şey yok, bu yüzden eski sütun bu siparişe oluşturulduğu anda Teslim edildi diyordu. Artık siz faturalayana kadar Beklemede olarak kalıyor."
   "What has happened": "Neler oldu"
   "no column": "sütun yok"
+labels:
+  "Qty to invoice": "Fatura için adet"
+  "Customers": "Müşteriler"
+  "Inventory Items": "Envanter Ürünleri"
+  "Suppliers": "Satıcılar"
+  "Edit columns": "Sütunları düzenle"
+  "Qty to deliver": "Teslim Edilecek Miktar"
+  "Qty to receive": "Alınacak Miktar"
+  "Sales Orders": "Satış Siparişleri"
+  "Purchase Orders": "Satın Alma Siparişleri"
+  "Delivery Status": "Gönderim Durumu"
+  "Status": "Durum"
+  "Pending": "Beklemede"
+  "Completed": "Tamamlandı"
+  "Cancelled": "İptal Edildi"
+  "Delivered": "Teslim edildi"
 ---
 Gerçek hayatta mallar çoğu zaman evraktan önce hareket eder. Sandalyeleri bugün müşteriye verir, faturayı ay sonunda kesersiniz. Bir satıcı bir palet bırakır, faturası bir hafta sonra gelir.
 

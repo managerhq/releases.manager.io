@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Komputer w biurze, na którym zmieniasz hasło, pozostaje zalogowany. Na laptopie i telefonie trzeba zalogować się ponownie nowym hasłem. Wcześniej po prostu działały dalej."
   "What do you do?": "Co robisz?"
   "You are logged in on three devices": "Trwa Twoja sesja na trzech urządzeniach"
+labels:
+  "Logout": "Wyloguj"
 ---
 Trzy usprawnienia dla firm, które korzystają z Managera online, czyli z wersji w chmurze i wersji serwerowej. Dwa z nich zwiększają bezpieczeństwo logowania. Trzecie sprawia, że Manager działa szybko dla ludzi także wtedy, gdy intensywnie korzystają z niego inne programy.
 

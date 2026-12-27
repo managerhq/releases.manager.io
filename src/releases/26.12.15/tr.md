@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Değişikliği yaptığınız ofis bilgisayarında oturum açık kalır. Dizüstü bilgisayarda ve telefonda yeni parolayla yeniden oturum açılması gerekir. Önceden hiçbir şey olmamış gibi devam ediyorlardı."
   "What do you do?": "Ne yapıyorsunuz?"
   "You are logged in on three devices": "Üç cihazda oturumunuz açık"
+labels:
+  "Logout": "Çıkış"
 ---
 Manager'ı çevrimiçi kullanan şirketler için üç iyileştirme: bulut sürümü ve sunucu sürümü. İkisi oturumunuzu daha güvenli hale getiriyor. Biri de, başka programlar Manager'la meşgulken onu insanlar için hızlı tutuyor.
 

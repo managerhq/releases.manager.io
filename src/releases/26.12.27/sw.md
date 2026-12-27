@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Hakuna cha kupeleka, kwa hiyo safu ya zamani iliita agizo hili “Iliyotolewa” mara tu lilipoundwa. Sasa linabaki “Bado haijashughulikiwa” hadi uliandalie ankara."
   "What has happened": "Kilichotokea"
   "no column": "hakuna safu"
+labels:
+  "Qty to invoice": "Idadi ya kuandaliwa ankara"
+  "Customers": "Wateja / Wahusika"
+  "Inventory Items": "Bidhaa ghalani"
+  "Suppliers": "Wasambazaji / Wahusika"
+  "Edit columns": "Hariri safu"
+  "Qty to deliver": "Idadi ya bidhaa za kupelekwa"
+  "Qty to receive": "Idadi ya bidhaa za kupokea"
+  "Sales Orders": "Maombi ya kuuza bidhaa"
+  "Purchase Orders": "Maagizo ya manunuzi"
+  "Delivery Status": "Hali ya Utoaji"
+  "Status": "Hali"
+  "Pending": "Bado haijashughulikiwa"
+  "Completed": "Imekamilika"
+  "Cancelled": "Imeghairishwa"
+  "Delivered": "Iliyotolewa"
 ---
 Katika maisha halisi, mara nyingi bidhaa husafiri kabla ya makaratasi. Unamkabidhi mteja viti leo na unaandaa ankara mwishoni mwa mwezi. Msambazaji anashusha mzigo na ankara yake inafuata wiki moja baadaye.
 

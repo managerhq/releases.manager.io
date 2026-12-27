@@ -3,6 +3,9 @@ title: "Un'azienda riparata si apre subito"
 navTitle: "L'azienda riparata si apre subito"
 description: "Dopo aver aggiornato o riparato il file di un'azienda, Manager poteva continuare a mostrare il vecchio errore finché non lo riavviavi. Ora l'azienda si apre e basta."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Aggiornare"
+  "Corrupt Database": "Database corrotta"
 ---
 Una piccola correzione per un momento che è già abbastanza stressante di suo.
 

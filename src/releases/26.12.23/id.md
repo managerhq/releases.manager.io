@@ -3,6 +3,9 @@ title: "Bisnis yang sudah diperbaiki langsung terbuka"
 navTitle: "Bisnis yang diperbaiki langsung terbuka"
 description: "Setelah Manager meningkatkan atau memperbaiki berkas bisnis, kadang pesan galat yang lama tetap tampil sampai Anda memulai ulang Manager. Kini bisnis itu langsung terbuka."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Tingkatkan"
+  "Corrupt Database": "Basis Data Rusak"
 ---
 Perbaikan kecil untuk saat yang sudah cukup menegangkan.
 

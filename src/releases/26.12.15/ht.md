@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Òdinatè biwo a, kote ou fè chanjman an, rete konekte. Laptop la ak telefòn nan dwe konekte ankò ak nouvo modpas la. Anvan, yo te tou senpleman kontinye."
   "What do you do?": "Kisa ou fè?"
   "You are logged in on three devices": "Ou konekte sou twa aparèy"
+labels:
+  "Logout": "Soti sou kont ou"
 ---
 Twa amelyorasyon pou komès ki sèvi ak Manager sou entènèt: edisyon cloud la ak edisyon sèvè a. De ladan yo fè koneksyon ou pi an sekirite. Youn kenbe Manager rapid pou moun pandan lòt pwogram ap okipe l.
 

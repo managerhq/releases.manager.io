@@ -3,6 +3,9 @@ title: "Los permisos de usuario ahora son a toda prueba"
 navTitle: "Permisos de usuario a toda prueba"
 description: "Una actualización de seguridad para negocios con más de un usuario. Los límites que usted fija para cada usuario ahora se verifican dos veces, siempre, sin importar cómo llegue una solicitud a Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Eliminar"
+  "Users": "Usuarios"
 ---
 Si usted comparte Manager con su personal o con un contador, usted decide qué puede ver y hacer cada persona. Esta versión se asegura de que esos límites se cumplan en todas las situaciones, no solo en las pantallas que la gente usa normalmente.
 

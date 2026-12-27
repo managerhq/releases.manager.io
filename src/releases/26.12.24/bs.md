@@ -3,6 +3,9 @@ title: "Korisničke dozvole sada su nepropusne"
 navTitle: "Nepropusne korisničke dozvole"
 description: "Sigurnosno ažuriranje za firme s više od jednog korisnika. Ograničenja koja postavite svakom korisniku sada se svaki put dodatno provjeravaju, kojim god putem zahtjev stigao do Managera."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Izbriši"
+  "Users": "Korisnici"
 ---
 Ako Manager dijelite sa zaposlenicima ili računovođom, vi odlučujete šta svaka osoba smije vidjeti i raditi. Ovo izdanje osigurava da ta ograničenja vrijede u svakoj situaciji, a ne samo na ekranima koje ljudi inače koriste.
 

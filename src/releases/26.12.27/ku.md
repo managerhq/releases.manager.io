@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "هیچ شتێک نییە بۆ گەیاندن، بۆیە ستوونە کۆنەکە هەر لەو ساتەوەی ئەم ڕاسپاردەیە دروست کرا ناوی نابوو «گه یه ێدرا». ئێستا بە «هەڵپەسێردراوە» دەمێنێتەوە تا پسووڵەی بۆ دەکەیت."
   "What has happened": "چی ڕوویداوە"
   "no column": "ستوون نییە"
+labels:
+  "Qty to invoice": "بڕی دیاریکراو بۆ پسووڵە"
+  "Customers": "کڕیارەکان"
+  "Inventory Items": "کاڵاکانی کۆگا"
+  "Suppliers": "دابینکارەکان"
+  "Edit columns": "دەستکاری ستوون"
+  "Qty to deliver": "بڕ بۆ ناردن"
+  "Qty to receive": "بڕ بۆ وەرگرتن"
+  "Sales Orders": "ڕاسپاردەی فرۆشتن"
+  "Purchase Orders": "ڕاسپاردەکانی کڕین"
+  "Delivery Status": "دۆخی گەیاندن"
+  "Status": "دۆخ"
+  "Pending": "هەڵپەسێردراوە"
+  "Completed": "تەواوبووە"
+  "Cancelled": "هەڵوەشاوەتەوە"
+  "Delivered": "گه یه ێدرا"
 ---
 لە ژیانی ڕاستەقینەدا، کاڵا زۆر جار پێش کاغەزەکان دەجووڵێت. ئەمڕۆ کورسی دەدەیتە دەست کڕیارێک و لە کۆتایی مانگدا پسووڵەی بۆ دەکەیت. دابینکارێک پاڵێتێک دادەنێت و پسووڵەکەی هەفتەیەک دواتر دەگات.
 

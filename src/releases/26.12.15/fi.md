@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Toimiston tietokone, jolla teit muutoksen, pysyy kirjautuneena. Kannettavalla ja puhelimella on kirjauduttava uudelleen uudella salasanalla. Ennen ne vain jatkoivat entiseen tapaan."
   "What do you do?": "Mitä teet?"
   "You are logged in on three devices": "Olet kirjautuneena kolmella laitteella"
+labels:
+  "Logout": "Kirjaudu ulos"
 ---
 Kolme parannusta yrityksille, jotka käyttävät Manageria verkossa: pilviversiota ja palvelinversiota. Kaksi niistä tekee kirjautumisestasi turvallisempaa. Kolmas pitää Managerin nopeana ihmisille silloinkin, kun muut ohjelmat kuormittavat sitä.
 

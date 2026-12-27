@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Wax la gaarsiiyo ma jiraan, sidaas darteed tiirkii hore wuxuu amarkan ugu yeeray Gaanacsiyey isla markii la abuuray. Hadda wuxuu ahaanayaa Sugaya ilaa aad qaansheeg ka samayso."
   "What has happened": "Waxa dhacay"
   "no column": "tiir ma jiro"
+labels:
+  "Qty to invoice": "Tirada ee la xisaabtamayo"
+  "Customers": "Macaamiisha"
+  "Inventory Items": "Liiska Alaabada"
+  "Suppliers": "Laga Soo Iibsadeyaal"
+  "Edit columns": "Tafatir tiirarka"
+  "Qty to deliver": "Tirada in la gaarsiiyo"
+  "Qty to receive": "Tirada la rabo in la qaatay"
+  "Sales Orders": "Amarrada iibka"
+  "Purchase Orders": "Codsi Wax Soo iibsasho"
+  "Delivery Status": "Xaaladda Gaadiidka"
+  "Status": "Xogta"
+  "Pending": "Sugaya"
+  "Completed": "Dhammaystiran"
+  "Cancelled": "La xiray"
+  "Delivered": "Gaanacsiyey"
 ---
 Nolosha dhabta ah, alaabtu inta badan way dhaqaaqdaa ka hor waraaqaha. Maanta ayaad macmiil kuraas u dhiibaysaa, qaansheegtana waxaad samaynaysaa dhammaadka bisha. Iibiye ayaa baalad kuu soo dejinaya, qaansheegtiisuna toddobaad ka dib ayay soo raacaysaa.
 

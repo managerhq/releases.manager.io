@@ -21,5 +21,5 @@ Source: {{ site.url }}{{ release.url }}
 
 {{ release.data.description | safe }}
 
-{{ release.rawInput | portable(release.data.lang) | safe }}
+{{ release.rawInput | portable(release.data.lang, release.data.labels) | safe }}
 {% endfor %}

@@ -3,6 +3,9 @@ title: "Yon komès ki fin repare louvri menm kote a"
 navTitle: "Komès ki repare louvri menm kote a"
 description: "Apre Manager te fin mete ajou oswa repare yon fichye komès, li te ka kontinye montre ansyen erè a jiskaske ou relanse l. Kounye a komès la tou senpleman louvri."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Monte nivo"
+  "Corrupt Database": "Baz done ki fèb"
 ---
 Yon ti koreksyon pou yon moman ki deja ase estresan.
 

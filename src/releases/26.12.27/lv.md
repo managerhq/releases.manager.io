@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nav nekā piegādājama, tāpēc vecā kolonna šim pasūtījumam rādīja „Piegādāts“ jau izveides brīdī. Tagad tam paliek statuss „Gaidāms“, līdz izrakstāt par to rēķinu."
   "What has happened": "Kas ir noticis"
   "no column": "kolonnas nav"
+labels:
+  "Qty to invoice": "Rēķina daudzums"
+  "Customers": "Klienti"
+  "Inventory Items": "Inventāra Preces"
+  "Suppliers": "Piegādātāji"
+  "Edit columns": "Rediģēt kolonnas"
+  "Qty to deliver": "Piegādājamo daudzumu"
+  "Qty to receive": "Saņemamo daudzumu"
+  "Sales Orders": "Pārdošanas pasūtījumi"
+  "Purchase Orders": "Pirkuma Pasūtījumi"
+  "Delivery Status": "Piegādes statuss"
+  "Status": "Statuss"
+  "Pending": "Gaidāms"
+  "Completed": "Pabeigts"
+  "Cancelled": "Atcelts"
+  "Delivered": "Piegādāts"
 ---
 Dzīvē preces bieži izkustas ātrāk nekā dokumenti. Šodien jūs nododat klientam krēslus, bet rēķinu izrakstāt mēneša beigās. Piegādātājs atved paleti, un viņa rēķins pienāk nedēļu vēlāk.
 

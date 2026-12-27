@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "암호를 변경한 사무실 컴퓨터는 로그인된 상태로 유지됩니다. 노트북과 휴대폰은 새 암호로 다시 로그인해야 합니다. 이전에는 그냥 그대로 계속 사용되었습니다."
   "What do you do?": "무엇을 하시겠어요?"
   "You are logged in on three devices": "세 대의 기기에 로그인되어 있습니다"
+labels:
+  "Logout": "로그아웃"
 ---
 Manager를 온라인으로 사용하는 비즈니스, 즉 클라우드 에디션과 서버 에디션을 위한 세 가지 개선 사항입니다. 두 가지는 로그인을 더 안전하게 해 줍니다. 나머지 하나는 다른 프로그램이 Manager를 바쁘게 사용하는 동안에도 사람들이 Manager를 빠르게 쓸 수 있게 해 줍니다.
 

@@ -3,6 +3,9 @@ title: "Brugerrettigheder er nu vandtætte"
 navTitle: "Vandtætte brugerrettigheder"
 description: "En sikkerhedsopdatering til virksomheder med mere end én bruger. De grænser, du sætter for hver bruger, bliver nu dobbelttjekket hver gang, uanset hvordan en forespørgsel når frem til Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Slet"
+  "Users": "Brugere"
 ---
 Hvis du deler Manager med medarbejdere eller en revisor, bestemmer du, hvad hver person må se og gøre. Denne version sørger for, at de grænser holder i enhver situation, ikke kun på de skærmbilleder, folk normalt bruger.
 

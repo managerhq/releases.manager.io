@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Nuk ka asgjë për të dorëzuar, prandaj kolona e vjetër e quante këtë porosi Dorëzuar që në çastin kur krijohej. Tani mbetet Në pritje derisa ta faturoni."
   "What has happened": "Çfarë ka ndodhur"
   "no column": "nuk ka kolonë"
+labels:
+  "Qty to invoice": "Sasia për tu faturuar"
+  "Customers": "Klientët"
+  "Inventory Items": "Artikujt e stoku"
+  "Suppliers": "Furnitorët"
+  "Edit columns": "Ndrysho kolonen"
+  "Qty to deliver": "Sasia për dergim"
+  "Qty to receive": "Sasia për furnizim"
+  "Sales Orders": "Porositë e Shitjeve"
+  "Purchase Orders": "Porositë e Furnizimit"
+  "Delivery Status": "Statusi i dergeses"
+  "Status": "Statusi"
+  "Pending": "Në pritje"
+  "Completed": "Përfunduar"
+  "Cancelled": "Anuluar"
+  "Delivered": "Dorëzuar"
 ---
 Në jetën reale, mallrat shpesh lëvizin para dokumenteve. Sot i dorëzoni karrige një klienti dhe faturoni në fund të muajit. Një furnitor shkarkon një paletë dhe fatura e tij vjen një javë më vonë.
 

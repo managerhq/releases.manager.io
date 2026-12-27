@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "ඔබ වෙනස සිදු කළ කාර්යාල පරිගණකය ඇතුළු වී පවතී. ලැප්ටොප් එකෙන් සහ දුරකථනයෙන් නව මුර පදයෙන් නැවත ඇතුළු විය යුතුය. පෙර, ඒවා කිසිවක් නොවූවාක් මෙන් දිගටම ක්‍රියා කළේය."
   "What do you do?": "ඔබ කරන්නේ කුමක්ද?"
   "You are logged in on three devices": "ඔබ උපාංග තුනකින් ඇතුළු වී සිටියි"
+labels:
+  "Logout": "ඉවත් වන්න"
 ---
 Manager මාර්ගගතව භාවිත කරන ව්‍යාපාර සඳහා, එනම් වලාකුළු සංස්කරණය සහ සේවාදායක සංස්කරණය සඳහා, වැඩිදියුණු කිරීම් තුනක්. දෙකක් ඔබේ ඇතුළු වීම වඩා ආරක්ෂිත කරයි. අනෙක, වෙනත් වැඩසටහන් Manager සමඟ කාර්යබහුලව සිටින අතරතුරත් මිනිසුන්ට එය වේගවත්ව තබා දෙයි.
 

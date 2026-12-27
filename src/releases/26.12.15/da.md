@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Kontorcomputeren, hvor du lavede ændringen, forbliver logget ind. Den bærbare og telefonen skal logge ind igen med det nye password. Før fortsatte de bare."
   "What do you do?": "Hvad gør du?"
   "You are logged in on three devices": "Du er logget ind på tre enheder"
+labels:
+  "Logout": "Log ud"
 ---
 Tre forbedringer til virksomheder, der bruger Manager online: cloud-udgaven og serverudgaven. To gør dit login sikrere. Én holder Manager hurtig for mennesker, mens andre programmer har travlt med den.
 

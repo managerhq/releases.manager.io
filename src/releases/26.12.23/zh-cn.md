@@ -3,6 +3,9 @@ title: "修复后的企业，马上就能打开"
 navTitle: "修复后的企业马上打开"
 description: "Manager 升级或修复企业文件之后，可能仍然显示原来的错误，直到您重新启动它为止。现在，企业会直接打开。"
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "升级"
+  "Corrupt Database": "数据库损坏"
 ---
 一个小修复，针对的是一个本来就够让人紧张的时刻。
 

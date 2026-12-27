@@ -3,6 +3,9 @@ title: "A megjavított cég azonnal megnyílik"
 navTitle: "A megjavított cég azonnal megnyílik"
 description: "Miután a Manager frissített vagy megjavított egy cégfájlt, előfordult, hogy továbbra is a régi hibát mutatta, amíg újra nem indította. Mostantól a cég egyszerűen megnyílik."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Frissítés"
+  "Corrupt Database": "Sérült adatbázis"
 ---
 Apró javítás egy olyan pillanatra, amely már önmagában is elég stresszes.
 

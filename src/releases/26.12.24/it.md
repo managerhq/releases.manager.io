@@ -3,6 +3,9 @@ title: "I permessi degli utenti ora sono a tenuta stagna"
 navTitle: "Permessi utente a tenuta stagna"
 description: "Un aggiornamento di sicurezza per le aziende con più di un utente. I limiti che imposti a ciascun utente ora vengono ricontrollati ogni volta, in qualunque modo una richiesta arrivi a Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Elimina"
+  "Users": "Utenti"
 ---
 Se condividi Manager con i collaboratori o con un commercialista, sei tu a decidere che cosa ciascuno può vedere e fare. Questa versione garantisce che quei limiti reggano in ogni situazione, non solo nelle schermate che le persone usano normalmente.
 

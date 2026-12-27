@@ -3,6 +3,9 @@ title: "修復後的業務，馬上就能開啟"
 navTitle: "修復後的業務馬上開啟"
 description: "Manager 升級或修復業務檔案之後，可能仍然顯示原來的錯誤，直到您重新啟動它為止。現在，業務會直接開啟。"
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "升級"
+  "Corrupt Database": "資料庫損壞"
 ---
 一項小修正，針對的是一個本來就夠讓人緊張的時刻。
 

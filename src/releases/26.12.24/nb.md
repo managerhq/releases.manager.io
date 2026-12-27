@@ -3,6 +3,9 @@ title: "Brukertillatelsene er nå vanntette"
 navTitle: "Vanntette brukertillatelser"
 description: "En sikkerhetsoppdatering for virksomheter med mer enn én bruker. Grensene du setter for hver bruker, blir nå dobbeltsjekket hver gang, uansett hvordan en forespørsel når Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Slett"
+  "Users": "Brukere"
 ---
 Hvis du deler Manager med ansatte eller en regnskapsfører, bestemmer du hva hver enkelt får se og gjøre. Denne versjonen sørger for at disse grensene holder i alle situasjoner, ikke bare på de skjermbildene folk vanligvis bruker.
 

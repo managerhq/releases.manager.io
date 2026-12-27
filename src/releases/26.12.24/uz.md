@@ -3,6 +3,9 @@ title: "Foydalanuvchi ruxsatlari endi mustahkam"
 navTitle: "Mustahkam foydalanuvchi ruxsatlari"
 description: "Bir nechta foydalanuvchisi bor bizneslar uchun xavfsizlik yangilanishi. Har bir foydalanuvchiga qo'ygan cheklovlaringiz endi, so'rov Manager'ga qanday yo'l bilan yetib kelmasin, har safar qayta tekshiriladi."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "O'chirish"
+  "Users": "Foydalanuvchilar"
 ---
 Agar Manager'dan xodimlaringiz yoki buxgalteringiz bilan birga foydalansangiz, har bir kishi nimani ko'rishi va nima qilishi mumkinligini o'zingiz hal qilasiz. Bu reliz o'sha cheklovlar faqat odamlar odatda ishlatadigan ekranlarda emas, balki har qanday vaziyatda amal qilishini ta'minlaydi.
 

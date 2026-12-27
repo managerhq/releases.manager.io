@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "حاسوب المكتب، الذي أجريت منه التغيير، يبقى مسجَّل الدخول. أما الحاسوب المحمول والهاتف فعليهما تسجيل الدخول من جديد بكلمة المرور الجديدة. في السابق كانا يواصلان العمل ببساطة."
   "What do you do?": "ماذا تفعل؟"
   "You are logged in on three devices": "أنت مسجَّل الدخول على ثلاثة أجهزة"
+labels:
+  "Logout": "تسجيل الخروج"
 ---
 ثلاثة تحسينات للأعمال التجارية التي تستخدم Manager عبر الإنترنت: النسخة السحابية ونسخة الخادم. اثنان منها يجعلان تسجيل دخولك أكثر أمانًا، والثالث يُبقي Manager سريعًا للناس حين تكون برامج أخرى منشغلة به.
 

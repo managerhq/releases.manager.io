@@ -3,6 +3,9 @@ title: "Bərpa edilmiş təşkilat dərhal açılır"
 navTitle: "Bərpa edilmiş təşkilat dərhal açılır"
 description: "Manager təşkilat faylını yenilədikdən və ya bərpa etdikdən sonra, siz onu yenidən işə salana qədər köhnə xətanı göstərməyə davam edə bilərdi. İndi təşkilat sadəcə açılır."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Yeniləyin"
+  "Corrupt Database": "Xətalı verilənlər bazası"
 ---
 Onsuz da kifayət qədər gərgin olan bir an üçün kiçik düzəliş.
 

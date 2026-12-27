@@ -3,6 +3,9 @@ title: "Používateľské povolenia sú teraz nepriestrelné"
 navTitle: "Nepriestrelné používateľské povolenia"
 description: "Bezpečnostná aktualizácia pre firmy s viac než jedným používateľom. Obmedzenia, ktoré nastavíte každému používateľovi, sa teraz zakaždým overujú dvakrát, nech sa požiadavka dostane do Managera akoukoľvek cestou."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Vymazať"
+  "Users": "Používatelia"
 ---
 Ak Manager zdieľate so zamestnancami alebo s účtovníkom, vy rozhodujete, čo smie každý z nich vidieť a robiť. Toto vydanie zaručuje, že tieto obmedzenia platia v každej situácii, nielen na obrazovkách, ktoré ľudia bežne používajú.
 

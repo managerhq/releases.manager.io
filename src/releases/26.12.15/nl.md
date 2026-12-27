@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "De kantoorcomputer, waarop je de wijziging hebt gedaan, blijft ingelogd. De laptop en de telefoon moeten opnieuw inloggen met het nieuwe wachtwoord. Vroeger gingen ze gewoon door."
   "What do you do?": "Wat doe je?"
   "You are logged in on three devices": "Je bent ingelogd op drie apparaten"
+labels:
+  "Logout": "Uitloggen"
 ---
 Drie verbeteringen voor bedrijven die Manager online gebruiken: de cloudeditie en de servereditie. Twee maken het inloggen veiliger. De derde houdt Manager snel voor mensen terwijl andere programma's er druk mee bezig zijn.
 

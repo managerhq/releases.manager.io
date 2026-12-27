@@ -3,6 +3,9 @@ title: "Kullanıcı yetkileri artık açık kapı bırakmıyor"
 navTitle: "Açık kapı bırakmayan kullanıcı yetkileri"
 description: "Birden fazla kullanıcısı olan şirketler için bir güvenlik güncellemesi. Her kullanıcı için belirlediğiniz sınırlar, istek Manager'a hangi yoldan ulaşırsa ulaşsın artık her seferinde yeniden kontrol ediliyor."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Sil"
+  "Users": "Kullanıcılar"
 ---
 Manager'ı çalışanlarınızla veya muhasebecinizle paylaşıyorsanız, her kişinin neyi görebileceğine ve neyi yapabileceğine siz karar verirsiniz. Bu sürüm, bu sınırların yalnızca insanların normalde kullandığı ekranlarda değil, her durumda geçerli olmasını sağlıyor.
 

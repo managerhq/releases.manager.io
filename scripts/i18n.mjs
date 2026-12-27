@@ -1,16 +1,22 @@
 // Tools for the translated releases. Run from the repository root:
 //
-//   node scripts/i18n.mjs sync <path to Manager source>   refresh i18n/labels.json and i18n/manager/*.json
 //   node scripts/i18n.mjs glossary <lang> [release ...]   print the Manager terms a translator must use
 //   node scripts/i18n.mjs term <lang> "English" ...       look up single terms (exact, then containing the words)
 //   node scripts/i18n.mjs status <lang>                   list releases that are missing or out of date
 //   node scripts/i18n.mjs check <lang>                    compare the structure of each translation with its source
-//   node scripts/i18n.mjs stamp <lang>                    write sourceHash into translations that lack it
+//   node scripts/i18n.mjs stamp <lang>                    write sourceHash into translations that lack it, and the
+//                                                         wording Manager uses for their labels ("labels")
 //   node scripts/i18n.mjs strings <lang>                  site text and example text: every key there, placeholders kept
 //   node scripts/i18n.mjs examples <release>              print the English text of that release's interactive examples
 //
 // A release is a folder, src/releases/<version>/: en.md is the post, <lang>.md a translation and <name>.js an
 // interactive example. The text of the examples in a language is "strings" in the front matter of <lang>.md.
+//
+// glossary, term and stamp read Manager's own translations straight from a clone of the Manager source
+// (https://github.com/managerhq/Manager), checked out at the version being written about. It is looked for
+// in ../Manager, beside this repository; say where it is otherwise with  --manager <path>  or the
+// environment variable MANAGER_SOURCE. Nothing of it is copied here, and the build does not need it:
+// a published release keeps the wording that "stamp" recorded in it.
 //
 // How translation works is described in README.md under "Languages".
 import fs from "node:fs";
@@ -20,7 +26,11 @@ import matter from "gray-matter";
 
 const root = process.cwd();
 const releasesDir = path.join(root, "src", "releases");
-const [command, ...args] = process.argv.slice(2);
+// "--manager <path>" may stand anywhere on the command line; the rest are the command and what it works on.
+const argv = process.argv.slice(2);
+const option = (name) => { const i = argv.indexOf(name); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
+const managerOption = option("--manager");
+const [command, ...args] = argv;
 
 const read = (file) => fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
 const releases = () => fs.readdirSync(releasesDir, { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(releasesDir, e.name, "en.md"))).map((e) => e.name).sort();
@@ -46,33 +56,50 @@ const codeIn = (text) => [...withoutFences(text).matchAll(/(`+)([^`\n]+)\1/g)].m
 const labelsIn = (text) => codeIn(text).filter((code) => !code.startsWith("``")).map((code) => code.slice(1));
 
 function loadTerms(lang) {
-  const labels = JSON.parse(read(path.join(root, "i18n", "labels.json")));
-  const file = path.join(root, "i18n", "manager", `${lang}.json`);
-  if (!fs.existsSync(file)) throw new Error(`No Manager translation for "${lang}" in i18n/manager/`);
-  return { labels, strings: JSON.parse(read(file)).strings };
-}
-
-if (command === "sync") {
-  const manager = args[0];
-  if (!manager) throw new Error("Give the path to the Manager source.");
-  const source = read(path.join(manager, "ManagerServer", "Globalization", "Strings.cs"));
+  const manager = path.resolve(root, managerOption ?? process.env.MANAGER_SOURCE ?? "../Manager");
+  const source = path.join(manager, "ManagerServer", "Globalization", "Strings.cs");
+  if (!fs.existsSync(source)) throw new Error(`No Manager source in ${manager}. Clone https://github.com/managerhq/Manager there, or give its place with --manager <path>.`);
+  // English label -> the name Manager's translation files know it by.
   const labels = {};
-  for (const m of source.matchAll(/public static string (\w+) => Get\(nameof\(\w+\)\) \?\? "((?:[^"\\]|\\.)*)"/g)) {
+  for (const m of read(source).matchAll(/public static string (\w+) => Get\(nameof\(\w+\)\) \?\? "((?:[^"\\]|\\.)*)"/g)) {
     const english = m[2].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
     if (!(english in labels)) labels[english] = m[1];
   }
-  fs.mkdirSync(path.join(root, "i18n", "manager"), { recursive: true });
-  fs.writeFileSync(path.join(root, "i18n", "labels.json"), JSON.stringify(labels, null, 1) + "\n");
-  const dir = path.join(manager, "ManagerServer", "Assets", "Translations");
-  let count = 0;
-  for (const name of fs.readdirSync(dir).filter((n) => n.endsWith(".json"))) {
-    fs.writeFileSync(path.join(root, "i18n", "manager", name), JSON.stringify(JSON.parse(read(path.join(dir, name))), null, 1) + "\n");
-    count++;
-  }
-  console.log(`${Object.keys(labels).length} labels, ${count} languages.`);
+  const file = path.join(manager, "ManagerServer", "Assets", "Translations", `${lang}.json`);
+  if (!fs.existsSync(file)) throw new Error(`Manager has no translation for "${lang}" (${file})`);
+  return { labels, strings: JSON.parse(read(file)).strings };
 }
 
-else if (command === "glossary") {
+// The wording Manager uses for an English label in a language, or null if it has none (the label then
+// stays in English, as it does in Manager).
+function localLabel(english, { labels, strings }) {
+  if (!(english in labels)) {
+    // "Days" where Manager only has "days": the same word, capitalised the way the release wrote it.
+    const lower = english[0].toLowerCase() + english.slice(1);
+    if (lower === english || !(lower in labels)) return null;
+    const local = localLabel(lower, { labels, strings });
+    return local ? local[0].toUpperCase() + local.slice(1) : null;
+  }
+  // Some of Manager's strings carry invisible direction marks or stray spaces; they are not part of the label.
+  const local = strings[labels[english]]?.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").replace(/\s+/g, " ").trim();
+  if (local && /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(local)) return null;
+  return local && local !== english ? local : null;
+}
+// Adds to "labels" in the front matter every label of the body that is not recorded there yet.
+// What is recorded already is left alone: that is the wording the release was published with.
+function withLabels(text, terms) {
+  const { front, body } = split(text);
+  const have = matter(text).data.labels ?? {};
+  const lines = [...new Set(labelsIn(body))].filter((english) => !(english in have))
+    .map((english) => [english, localLabel(english, terms)]).filter(([, local]) => local)
+    .map(([english, local]) => `  ${JSON.stringify(english)}: ${JSON.stringify(local)}`);
+  if (!lines.length) return text;
+  const block = (front + "\n").match(/^labels:\n(?:  .*\n)*/m);
+  const next = block ? (front + "\n").replace(block[0], () => block[0] + lines.join("\n") + "\n").replace(/\n$/, "") : front + "\nlabels:\n" + lines.join("\n");
+  return `---\n${next}\n---\n${body}`;
+}
+
+if (command === "glossary") {
   const [lang, ...only] = args;
   const { labels, strings } = loadTerms(lang);
   const files = only.length ? only.map((name) => name.replace(/\.md$/, "")) : releases();
@@ -110,14 +137,22 @@ else if (command === "status") {
 }
 
 else if (command === "stamp") {
+  // A translation that has no sourceHash is new or has just been translated again. It gets the hash of its
+  // source and, for every label not recorded yet, the wording Manager uses today. A translation that has a
+  // sourceHash is published and is left as it is. "--labels" is for a translation made before labels were
+  // recorded: it fills them in without touching the hash.
   const [lang] = args;
+  const terms = loadTerms(lang);
   for (const file of releases()) {
     const target = post(file, lang);
     if (!fs.existsSync(target)) continue;
     const text = read(target);
     const { front, body } = split(text);
-    if (/^sourceHash:/m.test(front)) continue;
-    fs.writeFileSync(target, `---\n${front}\nsourceHash: "${hash(read(post(file)))}"\n---\n${body}`);
+    const stamped = /^sourceHash:/m.test(front);
+    if (stamped && !args.includes("--labels")) continue;
+    const next = withLabels(stamped ? text : `---\n${front}\nsourceHash: "${hash(read(post(file)))}"\n---\n${body}`, terms);
+    if (next === text) continue;
+    fs.writeFileSync(target, next);
     console.log("stamped " + file);
   }
 }
@@ -153,6 +188,14 @@ else if (command === "check") {
     for (const field of ["title", "description"]) if (!new RegExp(`^${field}:\\s*\\S`, "m").test(front)) problems.push(`front matter: ${field}`);
     if (new RegExp(`^navTitle:`, "m").test(split(source).front) && !/^navTitle:/m.test(front)) problems.push("front matter: navTitle");
     if (/^(areas|widgets|previous|layout|permalink|tags):/m.test(front)) problems.push("front matter: areas/widgets/previous must not be copied");
+    // "labels" holds Manager's wording for labels of this post and nothing else.
+    let recorded = {};
+    try { recorded = matter(translation).data.labels ?? {}; } catch (error) { problems.push("front matter: not valid"); }
+    const used = new Set(labelsIn(split(translation).body));
+    for (const [english, local] of Object.entries(recorded)) {
+      if (!used.has(english)) problems.push(`front matter: label "${english}" is not in the post`);
+      else if (typeof local !== "string" || !local.trim()) problems.push(`front matter: label "${english}" has no wording`);
+    }
     if (problems.length) {
       bad++;
       console.log(`${file}: ${problems.join(", ")}`);

@@ -3,6 +3,9 @@ title: "Pèmisyon itilizatè yo pa kite okenn twou ankò"
 navTitle: "Pèmisyon itilizatè san twou"
 description: "Yon mizajou sekirite pou komès ki gen plis pase yon itilizatè. Limit ou fikse pou chak itilizatè yo verifye de fwa kounye a, chak fwa, kèlkeswa jan yon demann rive nan Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Efase"
+  "Users": "Itilizatè"
 ---
 Si ou pataje Manager ak anplwaye oswa ak yon kontab, se ou ki deside sa chak moun ka wè ak sa yo ka fè. Vèsyon sa a asire limit sa yo kenbe nan tout sitiyasyon, pa sèlman sou ekran moun konn itilize nòmalman.
 

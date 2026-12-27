@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Il n'y a rien à livrer : l'ancienne colonne indiquait donc « Livré » pour cette commande dès sa création. Maintenant, elle reste « En attente » jusqu'à ce que vous la facturiez."
   "What has happened": "Ce qui s'est passé"
   "no column": "pas de colonne"
+labels:
+  "Qty to invoice": "Qté à facturer"
+  "Customers": "Clients"
+  "Inventory Items": "Items d'inventaire"
+  "Suppliers": "Fournisseurs"
+  "Edit columns": "Modifier les colonnes"
+  "Qty to deliver": "Qté à livrer"
+  "Qty to receive": "Qté à recevoir"
+  "Sales Orders": "Commandes clients"
+  "Purchase Orders": "Bons de commande"
+  "Delivery Status": "Statut de livraison"
+  "Status": "Statut"
+  "Pending": "En attente"
+  "Completed": "Terminé"
+  "Cancelled": "Annulé"
+  "Delivered": "Livré"
 ---
 Dans la vraie vie, les marchandises circulent souvent avant les papiers. Vous remettez des chaises à un client aujourd'hui et vous facturez à la fin du mois. Un fournisseur dépose une palette et sa facture suit une semaine plus tard.
 

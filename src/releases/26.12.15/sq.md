@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Kompjuteri i zyrës, ku bëtë ndryshimin, mbetet i kyçur. Laptopi dhe telefoni duhet të kyçen përsëri me fjalëkalimin e ri. Më parë, ata thjesht vazhdonin si më parë."
   "What do you do?": "Çfarë bëni?"
   "You are logged in on three devices": "Jeni të kyçur në tri pajisje"
+labels:
+  "Logout": "Çkyçu"
 ---
 Tri përmirësime për bizneset që e përdorin Manager-in online: verzioni Cloud dhe verzioni Server. Dy prej tyre e bëjnë kyçjen tuaj më të sigurt. Njëri e mban Manager-in të shpejtë për njerëzit, ndërkohë që programe të tjera janë të zëna me të.
 

@@ -3,6 +3,9 @@ title: "Una empresa reparada se abre al momento"
 navTitle: "La empresa reparada se abre al momento"
 description: "Después de que Manager actualizara o reparara el archivo de una empresa, podía seguir mostrando el error anterior hasta que usted lo reiniciaba. Ahora la empresa simplemente se abre."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Actualizar"
+  "Corrupt Database": "Base de datos corrupta"
 ---
 Una pequeña corrección para un momento que ya es bastante estresante de por sí.
 

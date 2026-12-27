@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Доставлять нечего, поэтому в старой колонке у этого заказа стояло «Доставлено» с момента создания. Теперь у него остается «Ожидание», пока вы не выставите по нему счет."
   "What has happened": "Что произошло"
   "no column": "нет колонки"
+labels:
+  "Qty to invoice": "Кол-во"
+  "Customers": "Покупатели"
+  "Inventory Items": "Каталог товаров и услуг"
+  "Suppliers": "Поставщики"
+  "Edit columns": "Редактировать столбцы"
+  "Qty to deliver": "Кол-во к отправке"
+  "Qty to receive": "Кол-во к приемке"
+  "Sales Orders": "Заказы"
+  "Purchase Orders": "Заказы на поставку"
+  "Delivery Status": "Статус доставки"
+  "Status": "Статус"
+  "Pending": "Ожидание"
+  "Completed": "Завершено"
+  "Cancelled": "Отменено"
+  "Delivered": "Доставлено"
 ---
 В жизни товары часто движутся раньше, чем бумаги. Сегодня вы отдаете покупателю стулья, а счет выставляете в конце месяца. Поставщик привозит паллету, а его счет приходит неделей позже.
 

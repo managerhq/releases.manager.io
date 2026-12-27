@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Det er ingenting å levere, så den gamle kolonnen kalte denne ordren Leverte i det øyeblikket den ble opprettet. Nå står den som Ventende helt til du fakturerer den."
   "What has happened": "Hva som har skjedd"
   "no column": "ingen kolonne"
+labels:
+  "Qty to invoice": "Antall til fakturering"
+  "Customers": "Kunder"
+  "Inventory Items": "Lager"
+  "Suppliers": "Leverandører"
+  "Edit columns": "Rediger kolonner"
+  "Qty to deliver": "Antall til levering"
+  "Qty to receive": "Antall å motta"
+  "Sales Orders": "Ordre"
+  "Purchase Orders": "Innkjøpsordrer"
+  "Delivery Status": "Leveringsstatus"
+  "Pending": "Ventende"
+  "Completed": "Fullført"
+  "Cancelled": "Avlyst"
+  "Delivered": "Leverte"
 ---
 I virkeligheten flytter varene seg ofte før papirene gjør det. Du gir stoler til en kunde i dag og fakturerer i slutten av måneden. En leverandør setter av en pall, og fakturaen deres kommer en uke senere.
 

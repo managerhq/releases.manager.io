@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "您進行變更的辦公室電腦保持登入。筆記型電腦和手機必須用新密碼重新登入。以前，它們照常使用，不受影響。"
   "What do you do?": "您要做什麼？"
   "You are logged in on three devices": "您在三台裝置上登入了"
+labels:
+  "Logout": "登出"
 ---
 這次為線上使用 Manager 的企業帶來三項改進，適用於雲端版和伺服器版。其中兩項讓您的登入更安全，另一項讓 Manager 在其他程式忙著存取它時，對使用它的人依然保持順暢。
 

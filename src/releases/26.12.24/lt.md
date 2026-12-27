@@ -3,6 +3,9 @@ title: "Naudotojų teisės dabar be spragų"
 navTitle: "Naudotojų teisės be spragų"
 description: "Saugumo atnaujinimas įmonėms, turinčioms daugiau nei vieną naudotoją. Kiekvienam naudotojui jūsų nustatyti apribojimai dabar kaskart patikrinami dar kartą, kad ir kokiu keliu užklausa pasiektų Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Panaikinti"
+  "Users": "Naudotojai"
 ---
 Jei Manager dalijatės su darbuotojais ar buhalteriu, jūs sprendžiate, ką kiekvienas žmogus gali matyti ir daryti. Ši versija užtikrina, kad tie apribojimai galiotų visose situacijose, o ne tik ekranuose, kuriais žmonės naudojasi įprastai.
 

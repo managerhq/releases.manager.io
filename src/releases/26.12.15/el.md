@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Ο υπολογιστής του γραφείου, όπου κάνατε την αλλαγή, παραμένει συνδεδεμένος. Ο φορητός και το τηλέφωνο πρέπει να συνδεθούν ξανά με τον νέο κωδικό πρόσβασης. Πριν, απλώς συνέχιζαν κανονικά."
   "What do you do?": "Τι κάνετε;"
   "You are logged in on three devices": "Είστε συνδεδεμένοι σε τρεις συσκευές"
+labels:
+  "Logout": "Αποσύνδεση"
 ---
 Τρεις βελτιώσεις για τις επιχειρήσεις που χρησιμοποιούν το Manager διαδικτυακά: την έκδοση cloud και την έκδοση διακομιστή. Οι δύο κάνουν τη σύνδεσή σας ασφαλέστερη. Η τρίτη κρατά το Manager γρήγορο για τους ανθρώπους όσο άλλα προγράμματα το απασχολούν.
 

@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "納品するものがないので、以前の列は、この注文を作成した瞬間から「配達済み」としていました。これからは、請求書を発行するまで「保留中」のままです。"
   "What has happened": "起きたこと"
   "no column": "列なし"
+labels:
+  "Qty to invoice": "請求書に記載する数量"
+  "Customers": "顧客"
+  "Inventory Items": "在庫品目"
+  "Suppliers": "供給業者"
+  "Edit columns": "列の編集"
+  "Qty to deliver": "配達する数量"
+  "Qty to receive": "受け取るべき数量"
+  "Sales Orders": "販売注文"
+  "Purchase Orders": "購入注文"
+  "Delivery Status": "配送ステータス"
+  "Status": "ステータス"
+  "Pending": "保留中"
+  "Completed": "完了"
+  "Cancelled": "キャンセルされた"
+  "Delivered": "配達済み"
 ---
 実際の商売では、書類より先に商品が動くことがよくあります。今日お客様に椅子を渡して、請求書は月末に発行する。供給業者がパレットを置いていき、請求書は1週間後に届く、といった具合です。
 

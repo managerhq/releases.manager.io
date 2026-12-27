@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "پہنچانے کو کچھ نہیں ہے، اس لیے پرانا کالم اس آرڈر کو بنتے ہی پہنچا دیا گیا کہہ دیتا تھا۔ اب یہ تب تک زیر التواء رہتا ہے جب تک آپ اس کی انوائس نہ بنا دیں۔"
   "What has happened": "کیا ہو چکا ہے"
   "no column": "کوئی کالم نہیں"
+labels:
+  "Qty to invoice": "انوائس کے لئے مقدار"
+  "Customers": "گاہک/خریدار"
+  "Inventory Items": "اسٹاک اشیأء"
+  "Suppliers": "سپلائر/فراہم کنندہ"
+  "Edit columns": "کالم میں ترمیم کریں"
+  "Qty to deliver": "تسلیم کرنے کی مقدار"
+  "Qty to receive": "موصول ہونے کی مقدار"
+  "Sales Orders": "فروخت کے احکامات/آڈڑز"
+  "Purchase Orders": "خریداری کے احکامات/آڈڑز"
+  "Delivery Status": "ترسیل کی حیثیت"
+  "Status": "موجودہ حالت"
+  "Pending": "زیر التواء"
+  "Completed": "مکمل"
+  "Cancelled": "منسوخ شدہ"
+  "Delivered": "پہنچا دیا گیا"
 ---
 اصل زندگی میں سامان اکثر کاغذی کارروائی سے پہلے حرکت میں آ جاتا ہے۔ آپ آج گاہک کو کرسیاں تھما دیتے ہیں اور مہینے کے آخر میں انوائس بناتے ہیں۔ کوئی فراہم کنندہ ایک پیلٹ اتار جاتا ہے اور اس کی انوائس ایک ہفتے بعد آتی ہے۔
 

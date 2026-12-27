@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Pa gen anyen pou livre, kidonk ansyen kolòn nan te rele kòmand sa a Livré depi lè li te kreye. Kounye a li rete An atant jiskaske ou faktire l."
   "What has happened": "Sa ki pase"
   "no column": "pa gen kolòn"
+labels:
+  "Qty to invoice": "Kantite pou Facture"
+  "Customers": "Kliyan"
+  "Inventory Items": "Itèm Envantè"
+  "Suppliers": "Founisè"
+  "Edit columns": "Edite kolòn yo"
+  "Qty to deliver": "Kte a delivre"
+  "Qty to receive": "Kte a resevwa"
+  "Sales Orders": "Kòman Vant"
+  "Purchase Orders": "Bon Kòmand"
+  "Delivery Status": "Estati Livrezon"
+  "Status": "Eta"
+  "Pending": "An atant"
+  "Completed": "Konplè"
+  "Cancelled": "Anile"
+  "Delivered": "Livré"
 ---
 Nan lavi reyèl, machandiz souvan deplase anvan papye yo. Ou remèt yon kliyan chèz jodi a epi ou faktire nan fen mwa a. Yon founisè depoze yon palèt epi fakti li a vini yon semèn apre.
 

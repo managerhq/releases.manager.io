@@ -3,6 +3,9 @@ title: "İstifadəçi hüquqları indi tam etibarlıdır"
 navTitle: "Tam etibarlı istifadəçi hüquqları"
 description: "Birdən çox istifadəçisi olan təşkilatlar üçün təhlükəsizlik yeniləməsi. Hər istifadəçi üçün qoyduğunuz məhdudiyyətlər indi, sorğu Manager-ə hansı yolla çatırsa çatsın, hər dəfə ikiqat yoxlanılır."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Sil"
+  "Users": "İstifadəçilər"
 ---
 Manager-i əməkdaşlarınızla və ya mühasiblə paylaşırsınızsa, hər kəsin nəyi görə və nə edə biləcəyinə siz qərar verirsiniz. Bu buraxılış həmin məhdudiyyətlərin yalnız insanların adətən istifadə etdiyi ekranlarda deyil, hər bir vəziyyətdə qüvvədə qalmasını təmin edir.
 

@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "رایانهٔ دفتر، که تغییر را روی آن انجام دادید، واردشده می‌ماند. در لپ‌تاپ و تلفن همراه باید با رمز عبور جدید دوباره وارد شوید. قبلاً آن‌ها به‌سادگی به کارشان ادامه می‌دادند."
   "What do you do?": "چه کاری انجام می‌دهید؟"
   "You are logged in on three devices": "شما در سه دستگاه وارد شده‌اید"
+labels:
+  "Logout": "خروج"
 ---
 سه بهبود برای کسب‌وکارهایی که Manager را آنلاین به کار می‌برند: نسخهٔ ابری و نسخهٔ سرور. دو مورد ورود شما را ایمن‌تر می‌کند. مورد سوم Manager را برای افراد سریع نگه می‌دارد، حتی وقتی برنامه‌های دیگر سخت با آن مشغول‌اند.
 

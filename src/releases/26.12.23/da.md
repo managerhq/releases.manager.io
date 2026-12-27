@@ -3,6 +3,9 @@ title: "En repareret virksomhed åbner med det samme"
 navTitle: "Repareret virksomhed åbner straks"
 description: "Når Manager havde opgraderet eller repareret en virksomhedsfil, kunne den blive ved med at vise den gamle fejl, indtil du genstartede den. Nu åbner virksomheden bare."
 sourceHash: "209551868144"
+labels:
+  "Upgrade": "Opgradere"
+  "Corrupt Database": "Ødelagt database"
 ---
 En lille rettelse til et øjeblik, der er stressende nok i forvejen.
 

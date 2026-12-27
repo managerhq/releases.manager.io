@@ -42,6 +42,21 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Es gibt nichts zu liefern, deshalb nannte die alte Spalte diesen Auftrag „Geliefert“, sobald er erstellt war. Jetzt bleibt er bei „Ausstehend“, bis Sie ihn berechnen."
   "What has happened": "Was passiert ist"
   "no column": "keine Spalte"
+labels:
+  "Qty to invoice": "Abzurechnende Menge"
+  "Customers": "Kunden"
+  "Inventory Items": "Warenlager"
+  "Suppliers": "Lieferanten"
+  "Edit columns": "Spalten ändern"
+  "Qty to deliver": "Menge zu liefern"
+  "Qty to receive": "Ausstehend"
+  "Sales Orders": "Auftragsbestätigungen"
+  "Purchase Orders": "Bestellungen"
+  "Delivery Status": "Lieferstatus"
+  "Pending": "Ausstehend"
+  "Completed": "vollständig"
+  "Cancelled": "Storniert"
+  "Delivered": "Geliefert"
 ---
 Im wirklichen Leben sind Waren oft schneller als der Papierkram. Sie übergeben einem Kunden heute Stühle und stellen die Rechnung am Monatsende. Ein Lieferant lädt eine Palette ab, und seine Rechnung folgt eine Woche später.
 

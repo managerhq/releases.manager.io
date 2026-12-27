@@ -3,6 +3,9 @@ title: "Permisiunile utilizatorilor sunt acum fără fisuri"
 navTitle: "Permisiuni fără fisuri"
 description: "O actualizare de securitate pentru afacerile cu mai mulți utilizatori. Limitele pe care le stabiliți pentru fiecare utilizator sunt acum verificate de două ori, de fiecare dată, indiferent pe ce cale ajunge o cerere la Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Ştergere"
+  "Users": "Utilizatori"
 ---
 Dacă folosiți Manager împreună cu angajații sau cu un contabil, dumneavoastră hotărâți ce poate vedea și ce poate face fiecare. Această versiune se asigură că aceste limite rămân valabile în orice situație, nu doar pe ecranele pe care oamenii le folosesc în mod obișnuit.
 

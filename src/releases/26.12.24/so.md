@@ -3,6 +3,9 @@ title: "Oggolaanshaha isticmaalayaashu hadda dalool ma leh"
 navTitle: "Oggolaansho aan dalool lahayn"
 description: "Casriyayn ammaan oo loogu talagalay ganacsiyada leh in ka badan hal isticmaale. Xadadka aad isticmaale kasta u dejiso hadda laba jeer ayaa la hubiyaa mar kasta, si kasta oo codsigu Manager u soo gaaro."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Baabi'i"
+  "Users": "Isticmaalayaasha"
 ---
 Haddii aad Manager la wadaagto shaqaale ama xisaabiye, adiga ayaa go'aaminaya waxa qof kastaa arki karo iyo waxa uu samayn karo. Nuqulkani wuxuu hubinayaa in xadadkaasi ay xaalad kasta ku taagan yihiin, ma aha oo kaliya shaashadaha dadku caadi ahaan isticmaalaan.
 

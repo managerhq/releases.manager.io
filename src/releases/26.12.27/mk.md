@@ -42,6 +42,22 @@ strings:
   "There is nothing to deliver, so the old column called this order Delivered the moment it was created. Now it stays Pending until you invoice it.": "Нема што да се испорача, па старата колона ја означуваше оваа нарачка како „Испорачано“ уште во моментот на создавањето. Сега останува „На чекање“ сè додека не ја фактурирате."
   "What has happened": "Што се случило"
   "no column": "нема колона"
+labels:
+  "Qty to invoice": "Количина за фактурирање"
+  "Customers": "Купувачи"
+  "Inventory Items": "Ставки на инвентар"
+  "Suppliers": "Добавувачи"
+  "Edit columns": "Уреди колони"
+  "Qty to deliver": "Количина за испорака"
+  "Qty to receive": "Количина за прием"
+  "Sales Orders": "Нарачки за продажба"
+  "Purchase Orders": "Нарачки"
+  "Delivery Status": "Статус на испорака"
+  "Status": "Статус"
+  "Pending": "На чекање"
+  "Completed": "Завршено"
+  "Cancelled": "Откажано"
+  "Delivered": "Испорачано"
 ---
 Во вистинскиот живот стоката често се движи пред документите. Денес му предавате столови на клиент, а фактурирате на крајот на месецот. Добавувач остава палета, а неговата фактура стигнува една недела подоцна.
 

@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Kompyuta ya ofisini, ulipofanyia mabadiliko, inabaki imeingia. Kompyuta mpakato na simu lazima ziingie tena kwa nywila mpya. Awali, ziliendelea tu kama kawaida."
   "What do you do?": "Unafanya nini?"
   "You are logged in on three devices": "Umeingia kwenye vifaa vitatu"
+labels:
+  "Logout": "Ondoka"
 ---
 Maboresho matatu kwa biashara zinazotumia Manager mtandaoni: toleo la wingu na toleo la seva. Mawili yanafanya kuingia kwako kuwe salama zaidi. Moja linaifanya Manager ibaki na kasi kwa watu wakati programu nyingine zinaitumia kwa wingi.
 

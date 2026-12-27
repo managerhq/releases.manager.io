@@ -24,6 +24,8 @@ strings:
   "The office computer, where you made the change, stays logged in. The laptop and the phone must log in again with the new password. Before, they simply carried on.": "Канцеларискиот компјутер, на кој ја направивте промената, останува пријавен. На лаптопот и на телефонот мора повторно да се пријавите со новата лозинка. Порано тие едноставно продолжуваа да работат."
   "What do you do?": "Што правите?"
   "You are logged in on three devices": "Пријавени сте на три уреди"
+labels:
+  "Logout": "Одјава"
 ---
 Три подобрувања за бизнисите што го користат Manager на интернет: облак-изданието и серверското издание. Две ја прават вашата пријава побезбедна. Едно се грижи Manager да остане брз за луѓето додека други програми се зафатени со него.
 

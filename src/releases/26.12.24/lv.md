@@ -3,6 +3,9 @@ title: "Lietotāju atļaujas tagad ir pilnīgi drošas"
 navTitle: "Pilnīgi drošas lietotāju atļaujas"
 description: "Drošības atjauninājums uzņēmumiem, kuros ir vairāk nekā viens lietotājs. Katram lietotājam noteiktie ierobežojumi tagad tiek pārbaudīti divreiz, katru reizi, lai kādā ceļā pieprasījums nonāktu līdz Manager."
 sourceHash: "ba3747cb1c78"
+labels:
+  "Delete": "Dzēst"
+  "Users": "Lietotāji"
 ---
 Ja Manager lietojat kopā ar darbiniekiem vai grāmatvedi, jūs izlemjat, ko katrs drīkst redzēt un darīt. Šis laidiens gādā, lai šie ierobežojumi būtu spēkā ikvienā situācijā, nevis tikai ekrānos, kurus cilvēki parasti lieto.
 

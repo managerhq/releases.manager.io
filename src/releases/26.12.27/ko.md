@@ -1,8 +1,7 @@
 ---
 title: "송장보다 먼저 움직인 상품을 놓치지 마세요"
-navTitle: "송장 미발행 상품과 주문 상태"
 description: "새로운 열 두 개가, 배송했지만 아직 송장을 발행하지 않은 것과 받았지만 아직 송장을 받지 못한 것을 보여 줍니다. 주문에는 알기 쉬운 상태 하나가 생겼습니다. 그리고 62개 언어의 번역을 말끔히 정리했습니다."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "의자 10개(재고항목)"
   "10 hours of consulting": "컨설팅 10시간"

@@ -1,8 +1,7 @@
 ---
 title: "Galitaan ka ammaan badan, iyo Manager degdeg ahaanaya xitaa marka culays saaran yahay"
-navTitle: "Galitaan ammaan ah, culayska u adkaysta"
 description: "Ka bixidda iyo beddelidda erey sireedkaaga hadda waxay gaaraan qalab kasta oo aad ku gashan tahay. Marka barnaamij kale uu Manager ku daadiyo codsiyo badan, dadka isticmaalaya mar dambe ma sugayaan."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Nuqul ka mid ah galitaanka laabtobka"
   "Before": "Markii hore"

@@ -1,8 +1,7 @@
 ---
 title: "Jangan sesekali terlepas pandang barangan yang bergerak sebelum invois"
-navTitle: "Barangan belum diinvois dan taraf pesanan"
 description: "Dua lajur baharu menunjukkan apa yang telah anda hantar tetapi belum diinvois, dan apa yang telah anda terima tetapi belum diinvois kepada anda. Pesanan mendapat satu Taraf yang jelas. Dan terjemahan dalam 62 bahasa telah dikemaskan."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kerusi (butiran inventori)"
   "10 hours of consulting": "10 jam perundingan"

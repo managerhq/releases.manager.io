@@ -1,8 +1,7 @@
 ---
 title: "Les écritures antidatées apparaissent désormais à chaque date"
-navTitle: "Écritures antidatées à chaque date"
 description: "Si vous saisissiez une transaction datée d'avant tout ce que contenait déjà un compte, les soldes des dates intermédiaires pouvaient ne pas en tenir compte. Ils sont désormais justes à chaque date."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1er mars"
   "10 January": "10 janvier"

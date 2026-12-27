@@ -1,8 +1,7 @@
 ---
 title: "Weligaa ha lumin raadka alaab dhaqaaqday qaansheegta ka hor"
-navTitle: "Alaab aan qaansheeg lahayn iyo xaaladda amarrada"
 description: "Laba tiir oo cusub ayaa muujinaya waxa aad gaarsiisay ee aadan weli qaansheeg ka samayn, iyo waxa aad heshay ee aan weli qaansheeg lagaaga soo dirin. Amarradu waxay helayaan hal xaalad oo cad. Tarjumaadaha 62 luqadoodna waa la nadiifiyey."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kursi (shay kayd)"
   "10 hours of consulting": "10 saacadood oo la-talin ah"

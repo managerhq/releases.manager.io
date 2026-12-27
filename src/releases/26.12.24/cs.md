@@ -1,8 +1,7 @@
 ---
 title: "Uživatelská oprávnění jsou teď neprůstřelná"
-navTitle: "Neprůstřelná uživatelská oprávnění"
 description: "Bezpečnostní aktualizace pro podniky s více než jedním uživatelem. Omezení, která každému uživateli nastavíte, se teď pokaždé kontrolují dvakrát, ať už požadavek dorazí do Manageru jakkoli."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Smazat"
   "Users": "Uživatelé"

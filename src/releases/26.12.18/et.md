@@ -1,8 +1,7 @@
 ---
 title: "Tagantjärele sisestatud kanded on nüüd näha igal kuupäeval"
-navTitle: "Tagantjärele kanded igal kuupäeval"
 description: "Kui sisestasite tehingu, mille kuupäev oli varasem kui miski muu sellel kontol, võis see vahepealsete kuupäevade saldodest puududa. Nüüd on saldod õiged igal kuupäeval."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. märts"
   "10 January": "10. jaanuar"

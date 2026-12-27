@@ -1,8 +1,7 @@
 ---
 title: "Gebruikerstoestemmings is nou waterdig"
-navTitle: "Waterdigte gebruikerstoestemmings"
 description: "'n Sekuriteitsopdatering vir besighede met meer as een gebruiker. Die perke wat jy vir elke gebruiker stel, word nou elke keer dubbel nagegaan, maak nie saak hoe 'n versoek Manager bereik nie."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Skrap"
   "Users": "Gebruikers"

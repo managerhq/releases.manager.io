@@ -1,8 +1,7 @@
 ---
 title: "Spätne datované záznamy sa teraz zobrazia ku každému dátumu"
-navTitle: "Spätne datované záznamy ku každému dátumu"
 description: "Ak ste zadali transakciu so skorším dátumom, než malo čokoľvek doteraz zaznamenané na účte, zostatky k dátumom medzi tým ju mohli vynechať. Teraz sú správne ku každému dátumu."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. marca"
   "10 January": "10. januára"

@@ -1,8 +1,7 @@
 ---
 title: "Permisiunile utilizatorilor sunt acum fără fisuri"
-navTitle: "Permisiuni fără fisuri"
 description: "O actualizare de securitate pentru afacerile cu mai mulți utilizatori. Limitele pe care le stabiliți pentru fiecare utilizator sunt acum verificate de două ori, de fiecare dată, indiferent pe ce cale ajunge o cerere la Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Ştergere"
   "Users": "Utilizatori"

@@ -1,8 +1,7 @@
 ---
 title: "Többé nem veszíti szem elől azt az árut, amely a számla előtt indult útnak"
-navTitle: "Számlázatlan áruk és rendelési állapot"
 description: "Két új oszlop mutatja, mit szállított már ki, de még nem számlázott ki, és mit vett már át, amiről még nem kapott számlát. A rendelések egyetlen, világos Állapotot kapnak. A 62 nyelvű fordításokat pedig rendbe tettük."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 szék (készletcikk)"
   "10 hours of consulting": "10 óra tanácsadás"

@@ -1,8 +1,7 @@
 ---
 title: "Nekad nepazaudējiet no redzesloka preces, kas izkustējās pirms rēķina"
-navTitle: "Preces bez rēķina un pasūtījuma statuss"
 description: "Divas jaunas kolonnas parāda, ko esat piegādājis, bet vēl neesat iekļāvis rēķinā, un ko esat saņēmis, bet par ko rēķins jums vēl nav izrakstīts. Pasūtījumiem ir viens skaidrs statuss. Un tulkojumi 62 valodās ir sakārtoti."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 krēsli (inventāra vienība)"
   "10 hours of consulting": "10 konsultāciju stundas"

@@ -1,8 +1,7 @@
 ---
 title: "No perdeu mai de vista la mercaderia que s'ha mogut abans que la factura"
-navTitle: "Mercaderia sense facturar i estat de les ordres"
 description: "Dues columnes noves mostren què heu lliurat i encara no heu facturat, i què heu rebut i encara no us han facturat. Les ordres tenen un únic estat, ben clar. I les traduccions a 62 idiomes s'han polit."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 cadires (un article d'inventari)"
   "10 hours of consulting": "10 hores de consultoria"

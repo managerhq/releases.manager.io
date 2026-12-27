@@ -1,8 +1,7 @@
 ---
 title: "Los apuntes con fecha anterior aparecen ahora en todas las fechas"
-navTitle: "Apuntes con fecha anterior en todas las fechas"
 description: "Si introducía una transacción con fecha anterior a todo lo que ya había en una cuenta, los saldos de las fechas intermedias podían no incluirla. Ahora son correctos en todas las fechas."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 de marzo"
   "10 January": "10 de enero"

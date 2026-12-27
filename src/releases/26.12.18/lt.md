@@ -1,8 +1,7 @@
 ---
 title: "Atgaline data įvesti įrašai dabar matomi kiekvieną datą"
-navTitle: "Atgaline data įvesti įrašai visomis datomis"
 description: "Jei įvesdavote transakciją, kurios data ankstesnė už viską, kas jau buvo sąskaitoje, tarpinių datų balansuose jos galėjo trūkti. Dabar balansai teisingi kiekvieną datą."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "Kovo 1 d."
   "10 January": "Sausio 10 d."

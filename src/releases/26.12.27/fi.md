@@ -1,8 +1,7 @@
 ---
 title: "Ennen laskua liikkuneet tavarat pysyvät nyt aina näkyvissä"
-navTitle: "Laskuttamattomat tavarat ja tilauksen tila"
 description: "Kaksi uutta saraketta näyttää, mitä olet toimittanut mutta et vielä laskuttanut, ja mitä olet vastaanottanut mutta mistä sinua ei ole vielä laskutettu. Tilaukset saavat yhden selkeän tilan. Ja 62 kielen käännökset siistittiin."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 tuolia (varastonimike)"
   "10 hours of consulting": "10 tuntia konsultointia"

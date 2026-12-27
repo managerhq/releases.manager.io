@@ -28,7 +28,6 @@ inside a value is written `\"`):
 ---
 title: "…"            translated
 description: "…"      translated
-navTitle: "…"         translated; only if the English post has navTitle
 strings:              only if the release has interactive examples; see "Interactive examples"
   "Before": "…"
   "{0} chairs to deliver": "…"

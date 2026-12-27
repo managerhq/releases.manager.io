@@ -1,8 +1,7 @@
 ---
 title: "Naudotojų teisės dabar be spragų"
-navTitle: "Naudotojų teisės be spragų"
 description: "Saugumo atnaujinimas įmonėms, turinčioms daugiau nei vieną naudotoją. Kiekvienam naudotojui jūsų nustatyti apribojimai dabar kaskart patikrinami dar kartą, kad ir kokiu keliu užklausa pasiektų Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Panaikinti"
   "Users": "Naudotojai"

@@ -1,8 +1,7 @@
 ---
 title: "Käyttöoikeudet ovat nyt vedenpitävät"
-navTitle: "Vedenpitävät käyttöoikeudet"
 description: "Tietoturvapäivitys yrityksille, joilla on useampi kuin yksi käyttäjä. Kullekin käyttäjälle asettamasi rajat tarkistetaan nyt joka kerta kahteen kertaan, tulipa pyyntö Managerille mitä reittiä tahansa."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Poista"
   "Users": "Käyttäjät"

@@ -1,8 +1,7 @@
 ---
 title: "Nunca perca de vista a mercadoria que se mexeu antes da fatura"
-navTitle: "Mercadoria por faturar e estado das encomendas"
 description: "Duas novas colunas mostram o que entregou mas ainda não faturou, e o que recebeu mas ainda não lhe foi faturado. As encomendas passam a ter um único Status, bem claro. E as traduções em 62 línguas levaram uma arrumação."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 cadeiras (um item de inventário)"
   "10 hours of consulting": "10 horas de consultoria"

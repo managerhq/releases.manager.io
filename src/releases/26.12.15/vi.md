@@ -1,8 +1,7 @@
 ---
 title: "Đăng nhập an toàn hơn, và Manager vẫn nhanh khi phải làm việc nhiều"
-navTitle: "Đăng nhập an toàn hơn, vững hơn khi tải nặng"
 description: "Đăng xuất và đổi mật khẩu giờ đây có hiệu lực trên mọi thiết bị bạn đang đăng nhập. Và khi một chương trình khác gửi dồn dập yêu cầu đến Manager, những người đang dùng không còn phải chờ nữa."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Một bản sao phiên đăng nhập của laptop"
   "Before": "Trước đây"

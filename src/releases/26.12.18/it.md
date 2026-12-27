@@ -1,8 +1,7 @@
 ---
 title: "Le registrazioni retrodatate ora compaiono a ogni data"
-navTitle: "Registrazioni retrodatate a ogni data"
 description: "Se inserivi una transazione con una data precedente a tutto ciò che era già presente in un conto, i saldi alle date intermedie potevano non includerla. Ora sono corretti a ogni data."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1º marzo"
   "10 January": "10 gennaio"

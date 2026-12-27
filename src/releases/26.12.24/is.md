@@ -1,8 +1,7 @@
 ---
 title: "Aðgangsheimildir notenda eru nú vatnsheldar"
-navTitle: "Vatnsheldar aðgangsheimildir notenda"
 description: "Öryggisuppfærsla fyrir fyrirtæki með fleiri en einn notanda. Mörkin sem þú setur hverjum notanda eru nú sannreynd í hvert einasta skipti, sama hvaða leið beiðni berst til Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Eyða"
   "Users": "Notendur"

@@ -1,8 +1,7 @@
 ---
 title: "Biztonságosabb bejelentkezés, és terhelés alatt is gyors Manager"
-navTitle: "Biztonságosabb bejelentkezés, stabilabb működés"
 description: "A kijelentkezés és a jelszócsere mostantól minden eszközre kihat, amelyen be van jelentkezve. Ha pedig egy másik program kérések áradatát küldi a Managernek, a benne dolgozóknak többé nem kell várniuk."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "A laptop bejelentkezésének másolata"
   "Before": "Eddig"

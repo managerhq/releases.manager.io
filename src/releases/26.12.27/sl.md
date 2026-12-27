@@ -1,8 +1,7 @@
 ---
 title: "Nikoli več ne izgubite pregleda nad blagom, ki je šlo na pot pred računom"
-navTitle: "Blago brez računa in status naročil"
 description: "Dva nova stolpca pokažeta, kaj ste dostavili, a še niste zaračunali, in kaj ste prejeli, a vam še ni bilo zaračunano. Naročila dobijo en sam, jasen status. In prevode v 62 jezikih smo pospravili."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolov (artikel na zalogi)"
   "10 hours of consulting": "10 ur svetovanja"

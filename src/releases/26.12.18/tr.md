@@ -1,8 +1,7 @@
 ---
 title: "Geçmiş tarihli kayıtlar artık her tarihte görünüyor"
-navTitle: "Geçmiş tarihli kayıtlar her tarihte"
 description: "Bir hesapta zaten bulunan her şeyden daha eski tarihli bir işlem girdiyseniz, aradaki tarihlerin bakiyeleri bu işlemi içermeyebiliyordu. Artık bakiyeler her tarihte doğru."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Mart"
   "10 January": "10 Ocak"

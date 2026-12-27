@@ -1,8 +1,7 @@
 ---
 title: "Daha güvenli oturumlar ve yoğunlukta bile hızlı kalan bir Manager"
-navTitle: "Daha güvenli oturum, yük altında daha dengeli"
 description: "Çıkış yapmak ve parolanızı değiştirmek artık oturum açtığınız tüm cihazlarda geçerli oluyor. Başka bir program Manager'a istek yağdırdığında da, onu kullanan kişiler artık beklemek zorunda kalmıyor."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Dizüstü bilgisayardaki oturumun bir kopyası"
   "Before": "Önceden"

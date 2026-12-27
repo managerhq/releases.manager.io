@@ -1,8 +1,7 @@
 ---
 title: "Popravljen podjem se odpre takoj"
-navTitle: "Popravljen podjem se odpre takoj"
 description: "Ko je Manager nadgradil ali popravil datoteko podjema, je lahko še naprej prikazoval staro napako, dokler ga niste znova zagnali. Zdaj se podjem preprosto odpre."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Nadgradi"
   "Corrupt Database": "Spremenjena podatkovna baza"

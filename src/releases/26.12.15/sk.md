@@ -1,8 +1,7 @@
 ---
 title: "Bezpečnejšie prihlásenie a Manager, ktorý zostane svižný aj pri záťaži"
-navTitle: "Bezpečnejšie prihlásenie, stabilnejší pri záťaži"
 description: "Odhlásenie a zmena hesla sa teraz prejavia na každom zariadení, na ktorom ste prihlásení. A keď iný program zahltí Manager požiadavkami, ľudia, ktorí s ním pracujú, už nemusia čakať."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Kópia prihlásenia z notebooku"
   "Before": "Predtým"

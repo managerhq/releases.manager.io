@@ -1,8 +1,7 @@
 ---
 title: "修復したビジネスが、すぐに開くようになりました"
-navTitle: "修復したビジネスがすぐに開く"
 description: "Managerがビジネスファイルをアップグレードまたは修復したあとも、再起動するまで古いエラーが表示され続けることがありました。これからは、ビジネスがそのまま開きます。"
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "アップグレード"
   "Corrupt Database": "データベースが破損しています"

@@ -1,8 +1,7 @@
 ---
 title: "登录更安全，Manager 在高负载下依然流畅"
-navTitle: "登录更安全，高负载下更稳"
 description: "登出和更改密码现在会作用到您登录过的每一台设备。另外，当其他程序向 Manager 发来大量请求时，正在使用它的人不必再等待。"
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "笔记本电脑登录的副本"
   "Before": "以前"

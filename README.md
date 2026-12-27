@@ -24,10 +24,10 @@ npm test         # after a build: smoke test of the interactive examples, then a
 | `src/releases/<version>/` | One release per folder, with everything that belongs to it. See "One folder per release" |
 | `src/_data/site.json`, `src/_data/languages.json` | Site name and external links; the languages |
 | `i18n/` | Site text per language, and the brief for translators. See "Languages" |
-| `src/_includes/` | Layouts and partials (`layout`, `release`, `sidebar`, `header`, `footer`) |
+| `src/_includes/` | Layouts and partials (`layout`, `release`, `header`, `footer`) |
 | `src/index.njk` | Home page, once per language: every release, newest first, grouped by month |
 | `src/feed.njk` | Atom feed at `/feed.xml` and `/<lang>/feed.xml` |
-| `src/llms.njk`, `src/llms-full.njk`, `src/release-markdown.njk` | Plain-text versions for AI agents: `/llms.txt`, `/llms-full.txt` and `/<version>/index.md` |
+| `src/llms.njk`, `src/release-markdown.njk` | Plain-text versions for AI agents: `/llms.txt` and `/<version>/index.md` |
 | `src/css/input.css` | Tailwind entry point and the styles for release text and boxes |
 | `public/` | Copied as is. `public/js/kit.js` holds the helpers the interactive examples are built with |
 | `eleventy.config.js` | Markdown setup, the releases collection, filters, Tailwind build step |
@@ -53,6 +53,8 @@ src/releases/26.12.27/
   (which have no text of their own), the site text in `i18n/ui/` and the area names.
 - A published post is frozen. The build reads nothing that changes over time into it: not even Manager's own
   translations, which each translated post records for itself when it is translated.
+- A release page does not list the other releases. It links to the release before it, the one after it and
+  the home page, so it stays the same size however many releases there are.
 
 ## Write a release
 
@@ -64,7 +66,6 @@ Create `src/releases/<version>/en.md`, the folder named after the release tag in
 title: Goods moved before the invoice get their own columns
 description: Two or three sentences. Shown on the home page, in the feed and in llms.txt.
 areas: [Inventory, Sales orders]
-navTitle: Optional shorter title for the sidebar
 ---
 Opening paragraph, then one `##` section per change.
 ```
@@ -149,7 +150,7 @@ A release with no translation yet is shown in English inside the translated site
 
 | Path | Contents |
 |---|---|
-| `src/releases/<version>/<code>.md` | A translated release: the whole release in that language, in one file. Front matter: `title`, `description`, `navTitle`, `sourceHash`, `labels` (Manager's wording of each on-screen name, written by `stamp`) and, if the release has interactive examples, `strings`: their text as `"English": "translation"`. The build writes both into the page |
+| `src/releases/<version>/<code>.md` | A translated release: the whole release in that language, in one file. Front matter: `title`, `description`, `sourceHash`, `labels` (Manager's wording of each on-screen name, written by `stamp`) and, if the release has interactive examples, `strings`: their text as `"English": "translation"`. The build writes both into the page |
 | `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, box titles, area names |
 | `i18n/TRANSLATING.md` | The brief for translators |
 

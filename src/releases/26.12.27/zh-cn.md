@@ -1,8 +1,7 @@
 ---
 title: "货物先动、发票后到，也不会再跟丢"
-navTitle: "未开票货物与订单状态"
 description: "新增两列，分别显示您已交货但尚未开发票的数量，以及您已收货但供应商尚未向您开发票的数量。订单现在只有一个清晰的状态。另外，62 种语言的翻译也整理了一遍。"
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 把椅子（库存物品）"
   "10 hours of consulting": "10 小时咨询服务"

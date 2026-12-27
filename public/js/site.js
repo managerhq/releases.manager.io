@@ -1,13 +1,6 @@
-// Mobile menu and "In this release" highlighting. No dependencies.
+// Language menu and "In this release" highlighting. No dependencies.
 (function () {
   "use strict";
-
-  document.querySelectorAll("[data-toggle]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var target = document.getElementById(button.getAttribute("data-toggle"));
-      if (target) target.hidden = !target.hidden;
-    });
-  });
 
   // The language menu closes when the reader clicks elsewhere.
   var menu = document.getElementById("language-menu");

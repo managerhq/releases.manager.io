@@ -1,8 +1,7 @@
 ---
 title: "Turvalisem sisselogimine ja Manager, mis püsib kiire ka suure koormuse all"
-navTitle: "Turvalisem sisselogimine, kindlam koormuse all"
 description: "Väljalogimine ja salasõna vahetamine jõuavad nüüd iga seadmeni, kuhu olete sisse logitud. Ja kui mõni teine programm saadab Managerile päringute tulva, ei pea Manageri kasutavad inimesed enam ootama."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Sülearvuti sisselogimise koopia"
   "Before": "Enne"

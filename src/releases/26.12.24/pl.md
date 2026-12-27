@@ -1,8 +1,7 @@
 ---
 title: "Uprawnienia użytkowników są teraz szczelne"
-navTitle: "Szczelne uprawnienia użytkowników"
 description: "Aktualizacja bezpieczeństwa dla firm, które mają więcej niż jednego użytkownika. Ograniczenia ustawione dla każdego użytkownika są teraz sprawdzane dodatkowo za każdym razem, bez względu na to, jaką drogą żądanie trafia do Managera."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Usuń"
   "Users": "Użytkownicy"

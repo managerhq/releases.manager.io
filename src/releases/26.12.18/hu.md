@@ -1,8 +1,7 @@
 ---
 title: "A visszadátumozott tételek mostantól minden dátumnál megjelennek"
-navTitle: "Visszadátumozott tételek minden dátumnál"
 description: "Ha olyan tranzakciót rögzített, amelynek dátuma korábbi volt, mint bármi, ami a számlán már szerepelt, a közbeeső dátumok egyenlegeiből kimaradhatott. Az egyenlegek mostantól minden dátumnál helyesek."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "március 1."
   "10 January": "január 10."

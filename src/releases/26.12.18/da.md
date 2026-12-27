@@ -1,8 +1,7 @@
 ---
 title: "Tilbagedaterede posteringer vises nu på alle datoer"
-navTitle: "Tilbagedaterede posteringer på alle datoer"
 description: "Hvis du indtastede en transaktion med en tidligere dato end alt, hvad der allerede stod på en konto, kunne den mangle i saldoen for datoerne derimellem. Nu er saldoen rigtig på alle datoer."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. marts"
   "10 January": "10. januar"

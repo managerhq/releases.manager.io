@@ -1,8 +1,7 @@
 ---
 title: "Fakturadan oldin harakatlangan tovarlarni endi hech qachon ko'zdan qochirmaysiz"
-navTitle: "Fakturasiz tovarlar va buyurtma holati"
 description: "Ikkita yangi ustun siz yetkazib bergan, lekin hali faktura yozmagan narsalarni hamda siz qabul qilib olgan, lekin sizga hali faktura yozilmagan narsalarni ko'rsatadi. Buyurtmalar bitta aniq Holatga ega bo'ldi. 62 tildagi tarjimalar ham tartibga keltirildi."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 ta stul (inventar buyumi)"
   "10 hours of consulting": "10 soat maslahat xizmati"

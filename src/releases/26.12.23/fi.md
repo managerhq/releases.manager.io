@@ -1,8 +1,7 @@
 ---
 title: "Korjattu yritys avautuu heti"
-navTitle: "Korjattu yritys avautuu heti"
 description: "Kun Manager oli päivittänyt tai korjannut yritystiedoston, se saattoi näyttää vanhaa virhettä, kunnes käynnistit sen uudelleen. Nyt yritys yksinkertaisesti avautuu."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Päivittää"
   "Corrupt Database": "Vahingoittunut tietokanta"

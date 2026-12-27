@@ -1,8 +1,7 @@
 ---
 title: "Sutaisyta įmonė atsidaro iš karto"
-navTitle: "Sutaisyta įmonė atsidaro iš karto"
 description: "Kai Manager atnaujindavo arba sutaisydavo įmonės failą, ji galėjo ir toliau rodyti seną klaidą, kol programos nepaleisdavote iš naujo. Dabar įmonė tiesiog atsidaro."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Atnaujinti"
   "Corrupt Database": "Sugadinta duomenų bazė"

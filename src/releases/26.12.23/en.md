@@ -1,6 +1,5 @@
 ---
 title: A repaired business opens straight away
-navTitle: Repaired business opens straight away
 description: After Manager upgraded or repaired a business file, it could go on showing the old error until you restarted it. Now the business simply opens.
 areas: [Business files]
 ---

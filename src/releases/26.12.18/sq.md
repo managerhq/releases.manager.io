@@ -1,8 +1,7 @@
 ---
 title: "Regjistrimet me datë të mëparshme tani shfaqen në çdo datë"
-navTitle: "Regjistrimet me datë të mëparshme"
 description: "Nëse keni regjistruar një transaksion me datë më të hershme se gjithçka që ishte tashmë në një llogari, gjendjet për datat ndërmjet mund të mos e përfshinin. Tani janë të sakta në çdo datë."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 mars"
   "10 January": "10 janar"

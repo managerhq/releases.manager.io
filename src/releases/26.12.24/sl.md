@@ -1,8 +1,7 @@
 ---
 title: "Uporabniške pravice so zdaj neprebojne"
-navTitle: "Neprebojne uporabniške pravice"
 description: "Varnostna posodobitev za podjeme z več kot enim uporabnikom. Omejitve, ki jih določite za vsakega uporabnika, se zdaj vsakič preverijo dvakrat, ne glede na to, po kateri poti zahteva pride do Managerja."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Zbriši"
   "Users": "Uporabniki"

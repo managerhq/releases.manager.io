@@ -1,8 +1,7 @@
 ---
 title: "Ett reparerat företag öppnas direkt"
-navTitle: "Reparerat företag öppnas direkt"
 description: "När Manager hade uppgraderat eller reparerat en företagsfil kunde det fortsätta visa det gamla felet tills du startade om programmet. Nu öppnas företaget helt enkelt."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Uppgradera"
   "Corrupt Database": "Korrupt databas"

@@ -1,8 +1,7 @@
 ---
 title: "Bərpa edilmiş təşkilat dərhal açılır"
-navTitle: "Bərpa edilmiş təşkilat dərhal açılır"
 description: "Manager təşkilat faylını yenilədikdən və ya bərpa etdikdən sonra, siz onu yenidən işə salana qədər köhnə xətanı göstərməyə davam edə bilərdi. İndi təşkilat sadəcə açılır."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Yeniləyin"
   "Corrupt Database": "Xətalı verilənlər bazası"

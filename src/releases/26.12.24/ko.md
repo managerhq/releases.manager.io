@@ -1,8 +1,7 @@
 ---
 title: "사용자 권한에 이제 빈틈이 없습니다"
-navTitle: "빈틈없는 사용자 권한"
 description: "사용자가 둘 이상인 비즈니스를 위한 보안 업데이트입니다. 사용자마다 정해 둔 제한을 이제 요청이 어떤 경로로 Manager에 도착하든 매번 한 번 더 확인합니다."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "삭제"
   "Users": "사용자"

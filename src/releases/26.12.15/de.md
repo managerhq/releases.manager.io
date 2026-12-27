@@ -1,8 +1,7 @@
 ---
 title: "Sicherere Anmeldungen und ein Manager, der auch unter Last flott bleibt"
-navTitle: "Sicherere Anmeldung, stabil unter Last"
 description: "Abmelden und Kennwort ändern wirken jetzt auf jedem Gerät, auf dem Sie angemeldet sind. Und wenn ein anderes Programm Manager mit Anfragen überhäuft, müssen die Menschen, die damit arbeiten, nicht mehr warten."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Eine Kopie der Anmeldung des Laptops"
   "Before": "Bisher"

@@ -1,8 +1,7 @@
 ---
 title: "Boekingen met een vroegere datum tellen nu op elke datum mee"
-navTitle: "Vroegere boekingen tellen altijd mee"
 description: "Als je een transactie invoerde met een datum vóór alles wat al op een rekening stond, kon die ontbreken in het saldo op de datums daartussen. Het saldo klopt nu op elke datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 maart"
   "10 January": "10 januari"

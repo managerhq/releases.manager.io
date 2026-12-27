@@ -1,8 +1,7 @@
 ---
 title: "Parandatud ettevõte avaneb kohe"
-navTitle: "Parandatud ettevõte avaneb kohe"
 description: "Pärast seda, kui Manager oli ettevõtte faili uuendanud või parandanud, võis ta näidata vana viga edasi, kuni te programmi uuesti käivitasite. Nüüd ettevõte lihtsalt avaneb."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Uuenda"
   "Corrupt Database": "Vigane andmebaas"

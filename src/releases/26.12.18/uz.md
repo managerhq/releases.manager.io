@@ -1,8 +1,7 @@
 ---
 title: "O'tgan sana bilan kiritilgan yozuvlar endi har bir sanada ko'rinadi"
-navTitle: "O'tgan sanali yozuvlar har bir sanada"
 description: "Agar hisobda allaqachon bor bo'lgan hamma narsadan oldingi sana bilan operatsiya kiritgan bo'lsangiz, oradagi sanalar uchun balanslar uni hisobga olmay qolishi mumkin edi. Endi ular har bir sanada to'g'ri."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1-mart"
   "10 January": "10-yanvar"

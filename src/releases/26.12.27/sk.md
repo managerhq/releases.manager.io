@@ -1,8 +1,7 @@
 ---
 title: "Nikdy nestraťte prehľad o tovare, ktorý sa pohol skôr než faktúra"
-navTitle: "Nevyfakturovaný tovar a stav objednávok"
 description: "Dva nové stĺpce ukazujú, čo ste dodali, ale ešte nevyfakturovali, a čo ste prijali, ale ešte vám to nebolo vyfakturované. Objednávky dostávajú jeden jasný stav. A preklady v 62 jazykoch sme upratali."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoličiek (skladová položka)"
   "10 hours of consulting": "10 hodín poradenstva"

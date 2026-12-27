@@ -1,8 +1,7 @@
 ---
 title: "Inicios de sesión más seguros y un Manager que sigue ágil bajo carga"
-navTitle: "Inicios de sesión más seguros, más estable bajo carga"
 description: "Cerrar sesión y cambiar la contraseña ahora llegan a todos los dispositivos en los que tiene la sesión iniciada. Y cuando otro programa le envía a Manager una avalancha de solicitudes, las personas que lo usan ya no tienen que esperar."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Una copia del inicio de sesión de la laptop"
   "Before": "Antes"

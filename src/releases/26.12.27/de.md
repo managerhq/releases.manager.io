@@ -1,8 +1,7 @@
 ---
 title: "Behalten Sie Waren im Blick, die vor der Rechnung unterwegs waren"
-navTitle: "Nicht berechnete Waren und Auftragsstatus"
 description: "Zwei neue Spalten zeigen, was Sie geliefert, aber noch nicht berechnet haben, und was Sie erhalten haben, wofür aber noch keine Rechnung gekommen ist. Aufträge bekommen einen klaren Status. Und die Übersetzungen in 62 Sprachen wurden aufgeräumt."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 Stühle (ein Lagerartikel)"
   "10 hours of consulting": "10 Stunden Beratung"

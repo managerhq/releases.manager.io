@@ -1,8 +1,7 @@
 ---
 title: "Një biznes i riparuar hapet menjëherë"
-navTitle: "Biznesi i riparuar hapet menjëherë"
 description: "Pasi Manager-i përmirësonte ose riparonte skedarin e një biznesi, mund të vazhdonte të shfaqte gabimin e vjetër derisa ta rinisnit. Tani biznesi thjesht hapet."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Përmirëso"
   "Corrupt Database": "Baza e të dhënave e korruptuar"

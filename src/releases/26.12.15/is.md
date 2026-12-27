@@ -1,8 +1,7 @@
 ---
 title: "Öruggari innskráning og Manager sem heldur hraðanum undir álagi"
-navTitle: "Öruggari innskráning, stöðugri undir álagi"
 description: "Útskráning og breyting á lykilorði ná nú til allra tækja sem þú hefur skráð þig inn á. Og þegar annað forrit dælir beiðnum á Manager þarf fólkið sem er að nota kerfið ekki lengur að bíða."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Afrit af innskráningu fartölvunnar"
   "Before": "Áður"

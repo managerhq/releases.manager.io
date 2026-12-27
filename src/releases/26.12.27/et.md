@@ -1,8 +1,7 @@
 ---
 title: "Enne arvet liikunud kaup ei kao enam silmist"
-navTitle: "Arveta kaup ja tellimuse staatus"
 description: "Kaks uut veergu näitavad, mida olete tarninud, kuid mille eest pole veel arvet esitanud, ja mida olete kätte saanud, kuid mille eest pole teile veel arvet esitatud. Tellimused saavad ühe selge staatuse. Ja 62 keele tõlked said korrastatud."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 tooli (laoartikkel)"
   "10 hours of consulting": "10 tundi nõustamist"

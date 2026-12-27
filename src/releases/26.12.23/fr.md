@@ -1,8 +1,7 @@
 ---
 title: "Une entreprise réparée s'ouvre tout de suite"
-navTitle: "Une entreprise réparée s'ouvre tout de suite"
 description: "Après la mise à niveau ou la réparation d'un fichier d'entreprise, Manager pouvait continuer d'afficher l'ancienne erreur jusqu'à ce que vous le redémarriez. Désormais, l'entreprise s'ouvre, tout simplement."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Mettre à niveau"
   "Corrupt Database": "Base de données corrompue"

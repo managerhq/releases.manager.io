@@ -1,8 +1,7 @@
 ---
 title: "Rückdatierte Buchungen erscheinen jetzt an jedem Datum"
-navTitle: "Rückdatierte Buchungen an jedem Datum"
 description: "Wenn Sie einen Geschäftsfall erfasst haben, der früher datiert war als alles, was bereits auf einem Konto stand, konnte er in den Salden für die Tage dazwischen fehlen. Jetzt stimmen sie an jedem Datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. März"
   "10 January": "10. Januar"

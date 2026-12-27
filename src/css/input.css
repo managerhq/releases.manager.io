@@ -96,23 +96,7 @@ html {
 .box-action { @apply border-indigo-500 bg-indigo-50; }
 .box-action .box-title { @apply text-indigo-800; }
 
-/* ---------- Menu ---------- */
-
-.release-menu summary::-webkit-details-marker {
-    display: none;
-}
-
-.release-menu li > a {
-    @apply -ms-px block border-s border-transparent py-1.5 ps-3.5 leading-5 text-slate-600 hover:border-slate-400 hover:text-slate-900;
-}
-
-.release-menu li > a .version {
-    @apply block font-mono text-xs text-slate-400;
-}
-
-.release-menu li > a[aria-current="page"] {
-    @apply border-indigo-600 font-semibold text-indigo-700;
-}
+/* ---------- "In this release" ---------- */
 
 #toc a.active {
     @apply border-indigo-600 text-indigo-700;

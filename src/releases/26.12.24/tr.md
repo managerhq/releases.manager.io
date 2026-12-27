@@ -1,8 +1,7 @@
 ---
 title: "Kullanıcı yetkileri artık açık kapı bırakmıyor"
-navTitle: "Açık kapı bırakmayan kullanıcı yetkileri"
 description: "Birden fazla kullanıcısı olan şirketler için bir güvenlik güncellemesi. Her kullanıcı için belirlediğiniz sınırlar, istek Manager'a hangi yoldan ulaşırsa ulaşsın artık her seferinde yeniden kontrol ediliyor."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Sil"
   "Users": "Kullanıcılar"

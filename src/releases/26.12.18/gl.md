@@ -1,8 +1,7 @@
 ---
 title: "Os asentos con data anterior aparecen agora en todas as datas"
-navTitle: "Asentos con data anterior en todas as datas"
 description: "Se introducía unha transacción con data anterior a todo o que xa había nunha conta, os saldos das datas intermedias podían non incluíla. Agora son correctos en todas as datas."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 de marzo"
   "10 January": "10 de xaneiro"

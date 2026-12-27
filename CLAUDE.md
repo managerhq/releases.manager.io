@@ -42,7 +42,7 @@ node scripts/i18n.mjs examples <version>   # the English text of that release's 
   and the page shows that. Never type a translated label by hand, and never change a recorded one. Literal text in double backticks.
 - **Manager's translations are not copied here.** `stamp`, `glossary` and `term` read them from the Manager
   clone (`../Manager`, or `--manager <path>`). Check it out at the tag being written about before translating.
-- **English is the source.** A translation has only `title`, `description`, `navTitle`, `sourceHash`, `labels` (written
+- **English is the source.** A translation has only `title`, `description`, `sourceHash`, `labels` (written
   by `stamp`) and (for the text of the interactive examples) `strings` in its front matter and keeps the structure of the English post. A new or changed English post, example string
   (`Kit.t`) or area name is translated into all 69 languages in the same piece of work, unless told otherwise.
 - **All translations are machine translation**, not reviewed by native speakers. Do not describe them as reviewed.

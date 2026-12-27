@@ -1,8 +1,7 @@
 ---
 title: "Os lançamentos com data anterior aparecem agora em todas as datas"
-navTitle: "Lançamentos com data anterior em todas as datas"
 description: "Se introduziu uma transação com data anterior a tudo o que já existia numa conta, os saldos das datas intermédias podiam não a incluir. Agora estão certos em todas as datas."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 de março"
   "10 January": "10 de janeiro"

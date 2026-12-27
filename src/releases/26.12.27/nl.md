@@ -1,8 +1,7 @@
 ---
 title: "Verlies nooit meer goederen uit het oog die eerder bewogen dan de factuur"
-navTitle: "Ongefactureerde goederen en orderstatus"
 description: "Twee nieuwe kolommen laten zien wat je hebt geleverd maar nog niet gefactureerd, en wat je hebt ontvangen maar waarvoor je nog geen factuur hebt gekregen. Orders krijgen één duidelijke Status. En de vertalingen in 62 talen zijn opgeruimd."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoelen (een voorraadartikel)"
   "10 hours of consulting": "10 uur advieswerk"

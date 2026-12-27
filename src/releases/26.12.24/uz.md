@@ -1,8 +1,7 @@
 ---
 title: "Foydalanuvchi ruxsatlari endi mustahkam"
-navTitle: "Mustahkam foydalanuvchi ruxsatlari"
 description: "Bir nechta foydalanuvchisi bor bizneslar uchun xavfsizlik yangilanishi. Har bir foydalanuvchiga qo'ygan cheklovlaringiz endi, so'rov Manager'ga qanday yo'l bilan yetib kelmasin, har safar qayta tekshiriladi."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "O'chirish"
   "Users": "Foydalanuvchilar"

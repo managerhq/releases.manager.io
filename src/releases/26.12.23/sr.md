@@ -1,8 +1,7 @@
 ---
 title: "Popravljen poslovni subjekat se odmah otvara"
-navTitle: "Popravljen subjekat se odmah otvara"
 description: "Pošto bi Manager nadogradio ili popravio datoteku poslovnog subjekta, mogao je i dalje da prikazuje staru grešku dok ga ne pokrenete ponovo. Sada se poslovni subjekat jednostavno otvori."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Nadogradnja"
   "Corrupt Database": "Оштетена база података"

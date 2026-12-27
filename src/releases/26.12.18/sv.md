@@ -1,8 +1,7 @@
 ---
 title: "Bakåtdaterade poster syns nu på alla datum"
-navTitle: "Bakåtdaterade poster på alla datum"
 description: "Om du lade in en transaktion med ett tidigare datum än allt som redan fanns på ett konto kunde saldon för datumen däremellan missa den. Nu stämmer de på alla datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 mars"
   "10 January": "10 januari"

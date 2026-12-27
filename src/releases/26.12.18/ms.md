@@ -1,8 +1,7 @@
 ---
 title: "Catatan bertarikh lampau kini muncul pada setiap tarikh"
-navTitle: "Catatan bertarikh lampau pada setiap tarikh"
 description: "Jika anda memasukkan transaksi yang bertarikh lebih awal daripada apa-apa yang sudah ada dalam sesuatu akaun, baki bagi tarikh-tarikh di antaranya mungkin tidak mengambil kira transaksi itu. Kini baki betul pada setiap tarikh."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Mac"
   "10 January": "10 Januari"

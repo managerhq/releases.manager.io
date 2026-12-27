@@ -1,8 +1,7 @@
 ---
 title: "Koneksyon ki pi an sekirite, ak yon Manager ki rete rapid menm lè gen anpil chay"
-navTitle: "Koneksyon pi an sekirite, pi estab anba chay"
 description: "Lè ou dekonekte oswa ou chanje modpas ou, sa rive kounye a sou tout aparèy kote ou konekte. Epi lè yon lòt pwogram voye yon pakèt demann bay Manager, moun k ap sèvi avè l yo pa bezwen tann ankò."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Yon kopi koneksyon laptop la"
   "Before": "Anvan"

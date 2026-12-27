@@ -1,8 +1,7 @@
 ---
 title: "En reparert virksomhet åpnes med en gang"
-navTitle: "Reparert virksomhet åpnes med en gang"
 description: "Etter at Manager hadde oppgradert eller reparert en virksomhetsfil, kunne den fortsette å vise den gamle feilen helt til du startet Manager på nytt. Nå åpnes virksomheten uten videre."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Oppgradere"
   "Corrupt Database": "Korrupt database"

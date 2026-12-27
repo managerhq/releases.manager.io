@@ -1,8 +1,7 @@
 ---
 title: "Inicis de sessió més segurs i un Manager que es manté àgil sota càrrega"
-navTitle: "Sessions més segures, més estable sota càrrega"
 description: "Tancar la sessió i canviar la contrasenya ara arriben a tots els dispositius on teniu la sessió iniciada. I quan un altre programa envia a Manager una allau de peticions, les persones que hi treballen ja no s'han d'esperar."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Una còpia de la sessió del portàtil"
   "Before": "Abans"

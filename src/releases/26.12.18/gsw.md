@@ -1,8 +1,7 @@
 ---
 title: "Rückdatierte Einträge erscheinen jetzt an jedem Datum"
-navTitle: "Rückdatierte Einträge an jedem Datum"
 description: "Wenn Sie eine Transaktion erfasst haben, die früher datiert war als alles, was bereits auf einem Konto stand, konnte sie in den Saldi für die Tage dazwischen fehlen. Jetzt stimmen sie an jedem Datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. März"
   "10 January": "10. Januar"

@@ -1,8 +1,7 @@
 ---
 title: "Pèmisyon itilizatè yo pa kite okenn twou ankò"
-navTitle: "Pèmisyon itilizatè san twou"
 description: "Yon mizajou sekirite pou komès ki gen plis pase yon itilizatè. Limit ou fikse pou chak itilizatè yo verifye de fwa kounye a, chak fwa, kèlkeswa jan yon demann rive nan Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Efase"
   "Users": "Itilizatè"

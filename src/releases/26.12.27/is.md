@@ -1,8 +1,7 @@
 ---
 title: "Misstu aldrei sjónar á vörum sem fóru af stað á undan reikningnum"
-navTitle: "Óreikningsfærðar vörur og staða pantana"
 description: "Tveir nýir dálkar sýna hvað þú hefur afhent en ekki enn reikningsfært, og hvað þú hefur tekið við en ekki enn fengið reikning fyrir. Pantanir fá eina skýra stöðu. Og tekið var til í þýðingunum á 62 tungumálum."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stólar (birgðavara)"
   "10 hours of consulting": "10 klukkustundir af ráðgjöf"

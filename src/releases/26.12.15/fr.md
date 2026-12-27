@@ -1,8 +1,7 @@
 ---
 title: "Des connexions plus sûres, et un Manager qui reste rapide même très sollicité"
-navTitle: "Connexions plus sûres, rapidité préservée"
 description: "Se déconnecter et changer de mot de passe agissent désormais sur tous les appareils où vous êtes connecté. Et lorsqu'un autre programme envoie à Manager une avalanche de requêtes, les personnes qui l'utilisent n'ont plus à attendre."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Une copie de la connexion du portable"
   "Before": "Avant"

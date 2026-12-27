@@ -1,8 +1,7 @@
 ---
 title: "Înregistrările antedatate apar acum la orice dată"
-navTitle: "Înregistrări antedatate la orice dată"
 description: "Dacă introduceați o tranzacție cu o dată mai veche decât tot ce exista deja într-un cont, soldurile pentru datele dintre ele puteau să nu o cuprindă. Acum sunt corecte la orice dată."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 martie"
   "10 January": "10 ianuarie"

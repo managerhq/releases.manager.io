@@ -1,8 +1,7 @@
 ---
 title: "Takautuvasti kirjatut tapahtumat näkyvät nyt joka päivämäärällä"
-navTitle: "Takautuvat kirjaukset joka päivämäärällä"
 description: "Jos kirjasit tapahtuman, jonka päivämäärä oli aikaisempi kuin mikään tilillä jo oleva, se saattoi puuttua väliin jäävien päivämäärien saldoista. Nyt saldot ovat oikein joka päivämäärällä."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. maaliskuuta"
   "10 January": "10. tammikuuta"

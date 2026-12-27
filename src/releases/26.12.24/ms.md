@@ -1,8 +1,7 @@
 ---
 title: "Izin pengguna kini kukuh tanpa celah"
-navTitle: "Izin pengguna tanpa celah"
 description: "Kemas kini keselamatan untuk perniagaan yang mempunyai lebih daripada seorang pengguna. Had yang anda tetapkan bagi setiap pengguna kini disemak dua kali pada setiap masa, tidak kira bagaimana sesuatu permintaan sampai kepada Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Hapus"
   "Users": "Pengguna"

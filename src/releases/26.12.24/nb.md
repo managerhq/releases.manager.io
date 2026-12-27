@@ -1,8 +1,7 @@
 ---
 title: "Brukertillatelsene er nå vanntette"
-navTitle: "Vanntette brukertillatelser"
 description: "En sikkerhetsoppdatering for virksomheter med mer enn én bruker. Grensene du setter for hver bruker, blir nå dobbeltsjekket hver gang, uansett hvordan en forespørsel når Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Slett"
   "Users": "Brukere"

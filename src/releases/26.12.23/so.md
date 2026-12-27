@@ -1,8 +1,7 @@
 ---
 title: "Ganacsi la hagaajiyey isla markiiba wuu furmaa"
-navTitle: "Ganacsi la hagaajiyey isla markiiba wuu furmaa"
 description: "Ka dib markii Manager uu kor u qaaday ama hagaajiyey faylka ganacsiga, wuxuu sii tusi karay khaladkii hore ilaa aad dib u bilowdo. Hadda ganacsigu si fudud ayuu u furmaa."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Hooseeyo"
   "Corrupt Database": "Xogta wey xumaatay"

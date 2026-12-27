@@ -1,8 +1,7 @@
 ---
 title: "Una empresa reparada s'obre de seguida"
-navTitle: "L'empresa reparada s'obre de seguida"
 description: "Després que Manager actualitzés o reparés el fitxer d'una empresa, podia continuar mostrant l'error antic fins que el reiniciàveu. Ara l'empresa simplement s'obre."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Actualitzar"
   "Corrupt Database": "Base de dades corrupta"

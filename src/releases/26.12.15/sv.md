@@ -1,8 +1,7 @@
 ---
 title: "Säkrare inloggning, och ett Manager som håller sig snabbt under belastning"
-navTitle: "Säkrare inloggning, stadigare under belastning"
 description: "När du loggar ut eller byter lösenord gäller det nu alla enheter där du är inloggad. Och när ett annat program skickar en flod av förfrågningar till Manager behöver de som arbetar i det inte längre vänta."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "En kopia av den bärbara datorns inloggning"
   "Before": "Förut"

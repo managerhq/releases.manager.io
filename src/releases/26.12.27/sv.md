@@ -1,8 +1,7 @@
 ---
 title: "Tappa aldrig bort varor som flyttades före fakturan"
-navTitle: "Ofakturerade varor och orderstatus"
 description: "Två nya kolumner visar vad du har levererat men ännu inte fakturerat, och vad du har tagit emot men ännu inte blivit fakturerad för. Order får en enda tydlig Status. Och översättningarna på 62 språk har städats upp."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolar (en lagerartikel)"
   "10 hours of consulting": "10 timmars konsultation"

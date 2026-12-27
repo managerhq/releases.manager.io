@@ -1,8 +1,7 @@
 ---
 title: "Doanh nghiệp vừa sửa xong là mở được ngay"
-navTitle: "Sửa xong là mở được ngay"
 description: "Sau khi Manager nâng cấp hoặc sửa chữa một tệp doanh nghiệp, nó có thể vẫn hiển thị lỗi cũ cho đến khi bạn khởi động lại. Giờ thì doanh nghiệp cứ thế mở ra."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Nâng cấp"
   "Corrupt Database": "Cơ sở dữ liệu bị hỏng"

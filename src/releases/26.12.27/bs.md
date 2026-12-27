@@ -1,8 +1,7 @@
 ---
 title: "Nikada ne gubite iz vida robu koja je krenula prije fakture"
-navTitle: "Nefakturisana roba i stanje narudžbe"
 description: "Dvije nove kolone pokazuju šta ste isporučili, a još niste fakturisali, i šta ste primili, a još vam nije fakturisano. Narudžbe dobijaju jedno jasno stanje. A prijevodi na 62 jezika su dotjerani."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolica (artikal zalihe)"
   "10 hours of consulting": "10 sati savjetovanja"

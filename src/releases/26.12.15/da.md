@@ -1,8 +1,7 @@
 ---
 title: "Sikrere login og en Manager, der forbliver hurtig under pres"
-navTitle: "Sikrere login, mere stabil under pres"
 description: "Når du logger ud eller skifter password, gælder det nu på alle de enheder, du er logget ind på. Og når et andet program sender en strøm af forespørgsler til Manager, skal de mennesker, der bruger den, ikke længere vente."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "En kopi af den bærbares login"
   "Before": "Før"

@@ -1,8 +1,7 @@
 ---
 title: "請求書より先に動いた商品を、もう見失いません"
-navTitle: "未請求の商品と注文のステータス"
 description: "納品したのにまだ請求していないもの、受け取ったのにまだ請求されていないものを示す、2つの新しい列が加わりました。注文には、わかりやすいステータスが1つだけ付きます。また、62言語の翻訳を整理しました。"
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "椅子10脚（在庫品目）"
   "10 hours of consulting": "コンサルティング10時間"

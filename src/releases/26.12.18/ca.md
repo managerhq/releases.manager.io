@@ -1,8 +1,7 @@
 ---
 title: "Els apunts amb data endarrerida ara surten a totes les dates"
-navTitle: "Apunts endarrerits a totes les dates"
 description: "Si introduíeu una transacció amb una data anterior a tot el que ja hi havia en un compte, els saldos de les dates intermèdies podien no incloure-la. Ara són correctes a totes les dates."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 de març"
   "10 January": "10 de gener"

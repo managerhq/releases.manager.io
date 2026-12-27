@@ -1,8 +1,7 @@
 ---
 title: "Opravená firma sa otvorí hneď"
-navTitle: "Opravená firma sa otvorí hneď"
 description: "Keď Manager upgradoval alebo opravil súbor firmy, mohol ďalej zobrazovať starú chybu, kým ste ho nereštartovali. Teraz sa firma jednoducho otvorí."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Upgradovať"
   "Corrupt Database": "Poškodená databáza"

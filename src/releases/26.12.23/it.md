@@ -1,8 +1,7 @@
 ---
 title: "Un'azienda riparata si apre subito"
-navTitle: "L'azienda riparata si apre subito"
 description: "Dopo aver aggiornato o riparato il file di un'azienda, Manager poteva continuare a mostrare il vecchio errore finché non lo riavviavi. Ora l'azienda si apre e basta."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Aggiornare"
   "Corrupt Database": "Database corrotta"

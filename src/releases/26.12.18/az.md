@@ -1,8 +1,7 @@
 ---
 title: "Keçmiş tarixlə daxil edilən yazılar indi hər tarixdə görünür"
-navTitle: "Keçmiş tarixli yazılar hər tarixdə"
 description: "Əgər hesabda artıq olan hər şeydən daha əvvəlki tarixlə əməliyyat daxil etmisinizsə, aradakı tarixlər üzrə qalıqlar onu nəzərə almaya bilərdi. İndi qalıqlar hər tarixdə düzgündür."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 mart"
   "10 January": "10 yanvar"

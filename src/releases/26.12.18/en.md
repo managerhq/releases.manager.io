@@ -1,6 +1,5 @@
 ---
 title: Back-dated entries now show up on every date
-navTitle: Back-dated entries on every date
 description: If you entered a transaction dated earlier than anything already in an account, balances for the dates in between could miss it. They are now right on every date.
 areas: [Reports, Balances]
 ---

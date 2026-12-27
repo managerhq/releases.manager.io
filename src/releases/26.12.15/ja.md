@@ -1,8 +1,7 @@
 ---
 title: "より安全なログインと、負荷がかかっても軽快なManager"
-navTitle: "より安全なログイン、負荷にも強く"
 description: "ログアウトとパスワードの変更が、ログインしているすべての端末に行き届くようになりました。また、ほかのプログラムからManagerに大量のリクエストが届いても、利用中の方が待たされることはなくなりました。"
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "ノートパソコンのログインのコピー"
   "Before": "これまで"

@@ -1,8 +1,7 @@
 ---
 title: "Accessi più sicuri, e un Manager che resta veloce anche sotto carico"
-navTitle: "Accessi più sicuri, più stabile sotto carico"
 description: "Uscire e cambiare la password ora valgono su tutti i dispositivi da cui hai effettuato l'accesso. E quando un altro programma inonda Manager di richieste, chi lo sta usando non deve più aspettare."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Una copia dell'accesso del portatile"
   "Before": "Prima"

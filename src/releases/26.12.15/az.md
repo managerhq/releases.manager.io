@@ -1,8 +1,7 @@
 ---
 title: "Daha təhlükəsiz giriş və yük altında da sürətli qalan Manager"
-navTitle: "Daha təhlükəsiz giriş, yük altında sabitlik"
 description: "Hesabdan çıxmaq və şifrəni dəyişmək indi daxil olduğunuz bütün cihazlara təsir edir. Başqa bir proqram Manager-ə sorğu axını göndərəndə isə ondan istifadə edən insanlar artıq gözləməli olmur."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Noutbukdakı girişin surəti"
   "Before": "Əvvəl"

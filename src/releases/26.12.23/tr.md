@@ -1,8 +1,7 @@
 ---
 title: "Onarılan şirket hemen açılıyor"
-navTitle: "Onarılan şirket hemen açılıyor"
 description: "Manager bir şirket dosyasını yükselttikten veya onardıktan sonra, siz onu yeniden başlatana kadar eski hatayı göstermeye devam edebiliyordu. Artık şirket doğrudan açılıyor."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Güncelleme"
   "Corrupt Database": "Bozuk Veri Tabanı"

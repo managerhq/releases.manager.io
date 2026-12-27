@@ -1,8 +1,7 @@
 ---
 title: "Diiwaangelinta taariikh hore leh hadda waxay ka muuqataa taariikh kasta"
-navTitle: "Taariikh hore, taariikh kasta"
 description: "Haddii aad gelisay dhaqdhaqaaq taariikhdiisu ka horreyso wax kasta oo horey xisaabta ugu jiray, haraaga taariikhaha u dhexeeya wuu seegi karay. Hadda taariikh kasta waa sax."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Maarso"
   "10 January": "10 Jannaayo"

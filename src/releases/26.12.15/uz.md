@@ -1,8 +1,7 @@
 ---
 title: "Xavfsizroq kirish va yuklama ostida ham tez ishlaydigan Manager"
-navTitle: "Xavfsizroq kirish, yuklamada barqarorroq"
 description: "Tizimdan chiqish va parolni o'zgartirish endi siz kirgan har bir qurilmaga ta'sir qiladi. Boshqa dastur Manager'ga so'rovlarni yog'dirib yuborganda esa undan foydalanayotgan odamlar endi kutib qolmaydi."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Noutbukdagi kirishning nusxasi"
   "Before": "Avval"

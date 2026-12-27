@@ -1,8 +1,7 @@
 ---
 title: "Moet nooit weer tred verloor met goedere wat voor die faktuur beweeg het nie"
-navTitle: "Ongefaktureerde goedere en bestellingstatus"
 description: "Twee nuwe kolomme wys wat jy afgelewer maar nog nie gefaktureer het nie, en wat jy ontvang het maar waarvoor jy nog nie gefaktureer is nie. Bestellings kry een duidelike Status. En die vertalings in 62 tale is netjies gemaak."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoele ('n voorraaditem)"
   "10 hours of consulting": "10 uur se konsultasie"

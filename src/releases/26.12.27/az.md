@@ -1,8 +1,7 @@
 ---
 title: "Hesab-fakturadan əvvəl hərəkət edən malları bir daha gözdən qaçırmayın"
-navTitle: "Hesab-fakturasız mallar və sifarişin vəziyyəti"
 description: "İki yeni sütun çatdırdığınız, lakin hələ hesab-faktura yazmadığınız malları və qəbul etdiyiniz, lakin hələ hesab-fakturasını almadığınız malları göstərir. Sifarişlərin bir aydın vəziyyəti olur. 62 dildəki tərcümələr də səliqəyə salındı."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stul (mal-material)"
   "10 hours of consulting": "10 saat məsləhət xidməti"

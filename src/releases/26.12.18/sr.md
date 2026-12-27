@@ -1,8 +1,7 @@
 ---
 title: "Unosi sa ranijim datumom sada se vide na svaki datum"
-navTitle: "Unosi sa ranijim datumom na svaki datum"
 description: "Ako ste uneli transakciju sa datumom ranijim od svega što je već bilo na nekom računu, salda za datume između mogla su da je izostave. Sada su tačna na svaki datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. mart"
   "10 January": "10. januar"

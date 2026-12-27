@@ -1,8 +1,7 @@
 ---
 title: "Usipoteze tena ufuatiliaji wa bidhaa zilizoondoka kabla ya ankara"
-navTitle: "Bidhaa zisizo na ankara na hali ya maagizo"
 description: "Safu mbili mpya zinaonyesha ulichopeleka lakini bado hujakiandalia ankara, na ulichopokea lakini bado hujaletewa ankara yake. Maagizo yanapata Hali moja iliyo wazi. Na tafsiri katika lugha 62 zimesafishwa."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "viti 10 (bidhaa)"
   "10 hours of consulting": "saa 10 za ushauri"

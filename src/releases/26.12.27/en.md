@@ -1,6 +1,5 @@
 ---
 title: Never lose track of goods that moved before the invoice
-navTitle: Uninvoiced goods and order status
 description: Two new columns show what you have delivered but not yet invoiced, and what you have received but not yet been invoiced for. Orders get one clear Status. And the translations in 62 languages got a tidy-up.
 areas: [Inventory, Sales orders, Purchase orders, Translations]
 ---

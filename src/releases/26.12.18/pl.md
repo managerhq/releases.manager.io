@@ -1,8 +1,7 @@
 ---
 title: "Wpisy z datą wsteczną są teraz widoczne na każdy dzień"
-navTitle: "Wpisy z datą wsteczną na każdy dzień"
 description: "Jeśli wprowadzona transakcja miała datę wcześniejszą niż wszystko, co było już na koncie, salda na dni pomiędzy mogły jej nie uwzględniać. Teraz są poprawne na każdy dzień."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 marca"
   "10 January": "10 stycznia"

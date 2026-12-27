@@ -1,8 +1,7 @@
 ---
 title: "Popravljeno poslovanje otvara se odmah"
-navTitle: "Popravljeno poslovanje otvara se odmah"
 description: "Nakon što bi Manager nadogradio ili popravio datoteku poslovanja, mogao je i dalje prikazivati staru pogrešku sve dok ga ne biste ponovno pokrenuli. Sada se poslovanje jednostavno otvori."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Nadogradnja"
   "Corrupt Database": "Oštećena baza podataka"

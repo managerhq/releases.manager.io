@@ -1,8 +1,7 @@
 ---
 title: "Non perdere più di vista la merce che si è mossa prima della fattura"
-navTitle: "Merce non fatturata e stato degli ordini"
 description: "Due nuove colonne mostrano ciò che hai consegnato ma non ancora fatturato, e ciò che hai ricevuto ma non ti è ancora stato fatturato. Gli ordini hanno un unico Stato, chiaro. E le traduzioni in 62 lingue sono state rimesse in ordine."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sedie (un articolo di inventario)"
   "10 hours of consulting": "10 ore di consulenza"

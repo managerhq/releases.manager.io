@@ -1,8 +1,7 @@
 ---
 title: "Log masuk yang lebih selamat, dan Manager yang kekal pantas walaupun sibuk"
-navTitle: "Log masuk lebih selamat, lebih stabil"
 description: "Log keluar dan menukar kata laluan kini berkuat kuasa pada setiap peranti yang anda log masuk. Dan apabila program lain membanjiri Manager dengan permintaan, orang yang sedang menggunakannya tidak perlu menunggu lagi."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Salinan log masuk komputer riba"
   "Before": "Dahulu"

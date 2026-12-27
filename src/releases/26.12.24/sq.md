@@ -1,8 +1,7 @@
 ---
 title: "Qasjet e përdoruesve tani nuk lënë asnjë të çarë"
-navTitle: "Qasje përdoruesish pa të çara"
 description: "Një përditësim sigurie për bizneset me më shumë se një përdorues. Kufijtë që vendosni për secilin përdorues tani kontrollohen dy herë, çdo herë, sido që një kërkesë të arrijë te Manager-i."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Fshij"
   "Users": "Përdoruesit"

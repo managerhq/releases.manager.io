@@ -1,6 +1,5 @@
 ---
 title: User permissions are now watertight
-navTitle: Watertight user permissions
 description: A security update for businesses with more than one user. The limits you set for each user are now double-checked every time, however a request reaches Manager.
 areas: [Security, Users]
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Een gerepareerd bedrijf gaat meteen open"
-navTitle: "Gerepareerd bedrijf gaat meteen open"
 description: "Nadat Manager een bedrijfsbestand had opgewaardeerd of gerepareerd, kon het de oude foutmelding blijven tonen totdat je het opnieuw startte. Nu gaat het bedrijf gewoon open."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Opwaarderen"
   "Corrupt Database": "Corrupte database"

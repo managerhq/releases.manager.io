@@ -1,8 +1,7 @@
 ---
 title: "Eine reparierte Firma öffnet sich sofort"
-navTitle: "Reparierte Firma öffnet sich sofort"
 description: "Nachdem Manager eine Firmendatei aktualisiert oder repariert hatte, konnte es weiter den alten Fehler anzeigen, bis Sie es neu starteten. Jetzt öffnet sich die Firma einfach."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Aktualisieren"
   "Corrupt Database": "Korrupte Datenbank"

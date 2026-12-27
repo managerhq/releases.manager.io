@@ -1,8 +1,7 @@
 ---
 title: "Användarbehörigheterna är nu vattentäta"
-navTitle: "Vattentäta användarbehörigheter"
 description: "En säkerhetsuppdatering för företag med fler än en användare. De gränser du sätter för varje användare dubbelkollas nu varje gång, oavsett hur en förfrågan når Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Radera"
   "Users": "Användare"

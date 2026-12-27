@@ -1,8 +1,7 @@
 ---
 title: "Autentificări mai sigure și un Manager care rămâne rapid și când e solicitat"
-navTitle: "Autentificări mai sigure, rapid și sub sarcină"
 description: "Deconectarea și schimbarea parolei ajung acum la fiecare dispozitiv pe care sunteți conectat. Iar când un alt program trimite către Manager un val de cereri, oamenii care îl folosesc nu mai au de așteptat."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "O copie a autentificării de pe laptop"
   "Before": "Înainte"

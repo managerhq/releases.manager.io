@@ -1,8 +1,7 @@
 ---
 title: "Tilbakedaterte føringer vises nå på alle datoer"
-navTitle: "Tilbakedaterte føringer på alle datoer"
 description: "Hvis du førte en transaksjon med en dato som lå før alt annet på en konto, kunne saldoen for datoene imellom mangle den. Nå er saldoen riktig på alle datoer."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. mars"
   "10 January": "10. januar"

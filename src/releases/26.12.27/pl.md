@@ -1,8 +1,7 @@
 ---
 title: "Towar, który ruszył przed fakturą, już nie zniknie Ci z oczu"
-navTitle: "Niezafakturowany towar i status zamówień"
 description: "Dwie nowe kolumny pokazują, co zostało dostarczone, ale jeszcze niezafakturowane, oraz co zostało odebrane, ale dostawca jeszcze tego nie zafakturował. Zamówienia mają jeden przejrzysty Status. A tłumaczenia w 62 językach zostały uporządkowane."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 krzeseł (pozycja zapasów)"
   "10 hours of consulting": "10 godzin doradztwa"

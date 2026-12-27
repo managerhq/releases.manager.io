@@ -1,8 +1,7 @@
 ---
 title: "Bút toán ghi lùi ngày giờ đây hiện đủ ở mọi ngày"
-navTitle: "Bút toán lùi ngày ở mọi ngày"
 description: "Nếu bạn nhập một giao dịch có ngày sớm hơn mọi thứ đã có trong một tài khoản, số dư của những ngày nằm ở giữa có thể bỏ sót nó. Giờ đây số dư đúng ở mọi ngày."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 tháng 3"
   "10 January": "10 tháng 1"

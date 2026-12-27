@@ -1,8 +1,7 @@
 ---
 title: "Saugesnis prisijungimas ir Manager, kuri išlieka sparti net esant apkrovai"
-navTitle: "Saugesnis prisijungimas, stabilesnis darbas"
 description: "Atsijungimas ir slaptažodžio keitimas dabar pasiekia visus įrenginius, kuriuose esate prisijungę. O kai kita programa užverčia Manager užklausomis, ja besinaudojantiems žmonėms nebereikia laukti."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Nešiojamojo kompiuterio prisijungimo kopija"
   "Before": "Anksčiau"

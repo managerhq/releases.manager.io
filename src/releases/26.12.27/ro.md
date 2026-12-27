@@ -1,8 +1,7 @@
 ---
 title: "Nu mai pierdeți din vedere marfa care a plecat înaintea facturii"
-navTitle: "Marfă nefacturată și starea comenzilor"
 description: "Două coloane noi arată ce ați livrat, dar nu ați facturat încă, și ce ați primit, dar nu vi s-a facturat încă. Comenzile primesc o singură stare, clară. Iar traducerile în 62 de limbi au fost puse în ordine."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 scaune (un articol de stoc)"
   "10 hours of consulting": "10 ore de consultanță"

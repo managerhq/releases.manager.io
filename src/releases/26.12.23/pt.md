@@ -1,8 +1,7 @@
 ---
 title: "Uma empresa reparada abre de imediato"
-navTitle: "Empresa reparada abre de imediato"
 description: "Depois de o Manager atualizar ou reparar um ficheiro de empresa, podia continuar a mostrar o erro antigo até ser reiniciado. Agora a empresa simplesmente abre."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Atualizar"
   "Corrupt Database": "Base de dados corrompida"

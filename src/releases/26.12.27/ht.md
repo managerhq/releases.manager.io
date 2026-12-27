@@ -1,8 +1,7 @@
 ---
 title: "Pa janm pèdi tras machandiz ki deplase anvan fakti a"
-navTitle: "Machandiz san fakti ak eta kòmand yo"
 description: "De nouvo kolòn montre sa ou livre men ou poko faktire, ak sa ou resevwa men yo poko faktire ou. Kòmand yo jwenn yon sèl Eta ki klè. Epi tradiksyon nan 62 lang yo jwenn yon ti netwayaj."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chèz (yon itèm envantè)"
   "10 hours of consulting": "10 èdtan konsiltasyon"

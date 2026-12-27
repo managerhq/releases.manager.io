@@ -1,8 +1,7 @@
 ---
 title: "Mist aldri oversikten over varer som flyttet seg før fakturaen"
-navTitle: "Ufakturerte varer og ordrestatus"
 description: "To nye kolonner viser hva du har levert, men ennå ikke fakturert, og hva du har mottatt, men ennå ikke fått faktura for. Ordrer får én tydelig Status. Og oversettelsene på 62 språk er ryddet opp."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stoler (en lagervare)"
   "10 hours of consulting": "10 timer rådgivning"

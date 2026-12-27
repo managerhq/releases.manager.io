@@ -1,8 +1,7 @@
 ---
 title: "A felhasználói jogosultságok mostantól hézagmentesek"
-navTitle: "Hézagmentes felhasználói jogosultságok"
 description: "Biztonsági frissítés a több felhasználóval dolgozó cégeknek. Az egyes felhasználóknak beállított korlátokat a Manager mostantól minden alkalommal kétszer is ellenőrzi, bármilyen úton érkezik is hozzá a kérés."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Törlés"
   "Users": "Felhasználók"

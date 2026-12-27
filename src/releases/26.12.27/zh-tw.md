@@ -1,8 +1,7 @@
 ---
 title: "貨物先走、帳單後到，也不會再漏掉"
-navTitle: "未開帳單的貨物與訂單狀態"
 description: "新增兩個欄位，分別顯示您已送貨但尚未開帳單的數量，以及您已收貨但供應商尚未向您開帳單的數量。訂單現在只有一個清楚的狀態。另外，62 種語言的翻譯也整理了一遍。"
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 張椅子（庫存品項）"
   "10 hours of consulting": "10 小時顧問服務"

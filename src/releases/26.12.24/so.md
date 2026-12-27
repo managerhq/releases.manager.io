@@ -1,8 +1,7 @@
 ---
 title: "Oggolaanshaha isticmaalayaashu hadda dalool ma leh"
-navTitle: "Oggolaansho aan dalool lahayn"
 description: "Casriyayn ammaan oo loogu talagalay ganacsiyada leh in ka badan hal isticmaale. Xadadka aad isticmaale kasta u dejiso hadda laba jeer ayaa la hubiyaa mar kasta, si kasta oo codsigu Manager u soo gaaro."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Baabi'i"
   "Users": "Isticmaalayaasha"

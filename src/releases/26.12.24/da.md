@@ -1,8 +1,7 @@
 ---
 title: "Brugerrettigheder er nu vandtætte"
-navTitle: "Vandtætte brugerrettigheder"
 description: "En sikkerhedsopdatering til virksomheder med mere end én bruger. De grænser, du sætter for hver bruger, bliver nu dobbelttjekket hver gang, uanset hvordan en forespørgsel når frem til Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Slet"
   "Users": "Brugere"

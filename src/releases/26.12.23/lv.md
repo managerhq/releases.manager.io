@@ -1,8 +1,7 @@
 ---
 title: "Salabots uzņēmums atveras uzreiz"
-navTitle: "Salabots uzņēmums atveras uzreiz"
 description: "Pēc tam, kad Manager bija jauninājis vai salabojis uzņēmuma failu, tas varēja turpināt rādīt veco kļūdu, līdz programmu restartējāt. Tagad uzņēmums vienkārši atveras."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Atjaunināt"
   "Corrupt Database": "Korumpēta datubāze"

@@ -1,8 +1,7 @@
 ---
 title: "Kuingia salama zaidi, na Manager inayobaki na kasi hata kazi zikiwa nyingi"
-navTitle: "Kuingia salama zaidi, kasi ileile"
 description: "Kuondoka na kubadilisha nywila sasa kunafika kwenye kila kifaa ulichoingia nacho. Na programu nyingine inapoitumia Manager maombi mengi kwa mfululizo, watu wanaoitumia hawalazimiki tena kusubiri."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Nakala ya kuingia kwa kompyuta mpakato"
   "Before": "Awali"

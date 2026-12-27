@@ -1,8 +1,7 @@
 ---
 title: "Antre ki gen yon dat pase parèt kounye a nan tout dat"
-navTitle: "Antre ak dat pase nan tout dat"
 description: "Si ou te antre yon tranzaksyon ki gen yon dat pi bonè pase tout sa ki te deja nan yon kont, balans pou dat ki nan mitan yo te ka manke l. Kounye a yo kòrèk nan tout dat."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1ye mas"
   "10 January": "10 janvye"

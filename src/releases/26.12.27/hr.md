@@ -1,8 +1,7 @@
 ---
 title: "Roba koja je krenula prije računa više vam neće promaknuti"
-navTitle: "Nefakturirana roba i status narudžbi"
 description: "Dva nova stupca pokazuju što ste isporučili, a još niste fakturirali, i što ste zaprimili, a još vam nije fakturirano. Narudžbe dobivaju jedan jasan Status. A prijevodi na 62 jezika su pospremljeni."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 stolica (artikl)"
   "10 hours of consulting": "10 sati savjetovanja"

@@ -1,8 +1,7 @@
 ---
 title: "Los permisos de usuario ahora son a toda prueba"
-navTitle: "Permisos de usuario a toda prueba"
 description: "Una actualización de seguridad para negocios con más de un usuario. Los límites que usted fija para cada usuario ahora se verifican dos veces, siempre, sin importar cómo llegue una solicitud a Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Eliminar"
   "Users": "Usuarios"

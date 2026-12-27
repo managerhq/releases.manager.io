@@ -1,8 +1,7 @@
 ---
 title: "Tryggere innlogging, og en Manager som holder seg rask under press"
-navTitle: "Tryggere innlogging, stødigere under press"
 description: "Når du logger ut eller bytter passord, gjelder det nå på alle enheter du er logget inn på. Og når et annet program sender Manager en flom av forespørsler, slipper de som bruker Manager å vente."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "En kopi av innloggingen på den bærbare"
   "Before": "Før"

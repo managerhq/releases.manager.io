@@ -186,8 +186,7 @@ else if (command === "check") {
     const problems = Object.keys(a).filter((key) => a[key] !== b[key]);
     const front = split(translation).front;
     for (const field of ["title", "description"]) if (!new RegExp(`^${field}:\\s*\\S`, "m").test(front)) problems.push(`front matter: ${field}`);
-    if (new RegExp(`^navTitle:`, "m").test(split(source).front) && !/^navTitle:/m.test(front)) problems.push("front matter: navTitle");
-    if (/^(areas|widgets|previous|layout|permalink|tags):/m.test(front)) problems.push("front matter: areas/widgets/previous must not be copied");
+    if (/^(areas|widgets|previous|navTitle|layout|permalink|tags):/m.test(front)) problems.push("front matter: areas/widgets/previous must not be copied");
     // "labels" holds Manager's wording for labels of this post and nothing else.
     let recorded = {};
     try { recorded = matter(translation).data.labels ?? {}; } catch (error) { problems.push("front matter: not valid"); }

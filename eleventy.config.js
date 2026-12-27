@@ -204,7 +204,7 @@ export default function (eleventyConfig) {
     [...String(html ?? "").matchAll(/<h2\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => ({ id: m[1], text: plain(m[2]) })));
   // Links inside a feed entry have to carry the site's address.
   eleventyConfig.addFilter("absolute", (html, base) => String(html ?? "").replace(/\s(href|src)="\//g, ` $1="${base}/`));
-  // Markdown source of a release with boxes turned into quotes, for index.md and llms-full.txt.
+  // Markdown source of a release with boxes turned into quotes, for index.md.
   eleventyConfig.addFilter("portable", (source, lang, labels) => localizeLabels(String(source ?? ""), labels)
     .replace(/<div data-widget="[^"]*"[^>]*><\/div>\n?/g, "")
     .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxTitle(name, lang)}**` : line))

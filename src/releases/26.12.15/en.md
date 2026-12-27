@@ -1,6 +1,5 @@
 ---
 title: Safer logins, and a Manager that stays quick under load
-navTitle: Safer logins, steadier under load
 description: Logging out and changing your password now reach every device you are logged in on. And when another program sends Manager a flood of requests, the people using it no longer have to wait.
 areas: [Security, Users, Performance]
 previous: 26.11.27

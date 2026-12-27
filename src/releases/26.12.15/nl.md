@@ -1,8 +1,7 @@
 ---
 title: "Veiliger inloggen, en een Manager die ook onder druk snel blijft"
-navTitle: "Veiliger inloggen, stabieler onder druk"
 description: "Uitloggen en je wachtwoord wijzigen werken nu door op elk apparaat waarop je bent ingelogd. En als een ander programma Manager overspoelt met verzoeken, hoeven de mensen die ermee werken niet meer te wachten."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Een kopie van de login van de laptop"
   "Before": "Vroeger"

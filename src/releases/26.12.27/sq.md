@@ -1,8 +1,7 @@
 ---
 title: "Mos e humbni kurrë gjurmën e mallrave që lëvizën para faturës"
-navTitle: "Mallrat e pafaturuara dhe statusi i porosive"
 description: "Dy kolona të reja tregojnë çfarë keni dorëzuar, por ende nuk e keni faturuar, dhe çfarë keni pranuar, por ende nuk ju është faturuar. Porositë marrin një Status të vetëm e të qartë. Dhe përkthimet në 62 gjuhë u vunë në rregull."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 karrige (një artikull stoku)"
   "10 hours of consulting": "10 orë konsulencë"

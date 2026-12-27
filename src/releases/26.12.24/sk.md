@@ -1,8 +1,7 @@
 ---
 title: "Používateľské povolenia sú teraz nepriestrelné"
-navTitle: "Nepriestrelné používateľské povolenia"
 description: "Bezpečnostná aktualizácia pre firmy s viac než jedným používateľom. Obmedzenia, ktoré nastavíte každému používateľovi, sa teraz zakaždým overujú dvakrát, nech sa požiadavka dostane do Managera akoukoľvek cestou."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Vymazať"
   "Users": "Používatelia"

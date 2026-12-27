@@ -1,8 +1,7 @@
 ---
 title: "Ar atpakaļejošu datumu ievadīti ieraksti tagad redzami katrā datumā"
-navTitle: "Atpakaļejoši ieraksti katrā datumā"
 description: "Ja ievadījāt transakciju ar datumu, kas ir agrāks par visu, kas kontā jau bija, atlikumos starpposma datumos tā varēja nebūt iekļauta. Tagad atlikumi ir pareizi katrā datumā."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. marts"
   "10 January": "10. janvāris"

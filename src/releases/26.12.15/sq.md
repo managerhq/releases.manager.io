@@ -1,8 +1,7 @@
 ---
 title: "Kyçje më të sigurta dhe një Manager që mbetet i shpejtë edhe nën ngarkesë"
-navTitle: "Kyçje më të sigurta, punë më e qëndrueshme"
 description: "Çkyçja dhe ndryshimi i fjalëkalimit tani vlejnë për çdo pajisje ku jeni të kyçur. Dhe kur një program tjetër i dërgon Manager-it një lumë kërkesash, njerëzit që punojnë me të nuk kanë më pse të presin."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Një kopje e kyçjes së laptopit"
   "Before": "Më parë"

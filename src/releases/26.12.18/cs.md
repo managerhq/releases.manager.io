@@ -1,8 +1,7 @@
 ---
 title: "Zpětně datované záznamy se teď projeví ke každému datu"
-navTitle: "Zpětně datované záznamy ke každému datu"
 description: "Pokud jste zadali transakci s dřívějším datem, než mělo cokoli, co už na účtu bylo, mohla v zůstatcích k datům mezi tím chybět. Teď jsou zůstatky správně ke každému datu."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. března"
   "10 January": "10. ledna"

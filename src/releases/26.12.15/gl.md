@@ -1,8 +1,7 @@
 ---
 title: "Inicios de sesión máis seguros, e un Manager que segue áxil con moita carga"
-navTitle: "Sesións máis seguras, máis estabilidade"
 description: "Pechar a sesión e cambiar o contrasinal chegan agora a todos os dispositivos nos que ten a sesión iniciada. E cando outro programa lle envía a Manager unha enxurrada de peticións, as persoas que o usan xa non teñen que agardar."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Unha copia da sesión do portátil"
   "Before": "Antes"

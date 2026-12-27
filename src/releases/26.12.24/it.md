@@ -1,8 +1,7 @@
 ---
 title: "I permessi degli utenti ora sono a tenuta stagna"
-navTitle: "Permessi utente a tenuta stagna"
 description: "Un aggiornamento di sicurezza per le aziende con più di un utente. I limiti che imposti a ciascun utente ora vengono ricontrollati ogni volta, in qualunque modo una richiesta arrivi a Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Elimina"
   "Users": "Utenti"

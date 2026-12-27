@@ -1,8 +1,7 @@
 ---
 title: "Drošāka pieteikšanās un Manager, kas arī slodzes laikā darbojas raiti"
-navTitle: "Drošāka pieteikšanās, stabilāks darbs slodzē"
 description: "Iziešana un paroles maiņa tagad attiecas uz visām ierīcēm, kurās esat pieteicies. Un, kad cita programma sūta Manager pieprasījumu straumi, cilvēkiem, kas ar to strādā, vairs nav jāgaida."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Klēpjdatora pieteikšanās kopija"
   "Before": "Iepriekš"

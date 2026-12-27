@@ -1,8 +1,7 @@
 ---
 title: "Ne perdez plus jamais de vue les marchandises parties avant la facture"
-navTitle: "Marchandises non facturées et statut des commandes"
 description: "Deux nouvelles colonnes montrent ce que vous avez livré sans l'avoir encore facturé, et ce que vous avez reçu sans qu'on vous l'ait encore facturé. Les commandes ont désormais un seul Statut, clair. Et les traductions dans 62 langues ont été remises au propre."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chaises (un item d'inventaire)"
   "10 hours of consulting": "10 heures de conseil"

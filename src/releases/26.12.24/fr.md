@@ -1,8 +1,7 @@
 ---
 title: "Les autorisations des utilisateurs sont désormais sans faille"
-navTitle: "Autorisations des utilisateurs sans faille"
 description: "Une mise à jour de sécurité pour les entreprises qui comptent plusieurs utilisateurs. Les limites que vous fixez à chaque utilisateur sont désormais vérifiées une seconde fois, à chaque fois, quelle que soit la façon dont une requête parvient à Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Supprimer"
   "Users": "Utilisateurs"

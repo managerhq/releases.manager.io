@@ -1,8 +1,7 @@
 ---
 title: "İstifadəçi hüquqları indi tam etibarlıdır"
-navTitle: "Tam etibarlı istifadəçi hüquqları"
 description: "Birdən çox istifadəçisi olan təşkilatlar üçün təhlükəsizlik yeniləməsi. Hər istifadəçi üçün qoyduğunuz məhdudiyyətlər indi, sorğu Manager-ə hansı yolla çatırsa çatsın, hər dəfə ikiqat yoxlanılır."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Sil"
   "Users": "İstifadəçilər"

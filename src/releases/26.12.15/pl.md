@@ -1,8 +1,7 @@
 ---
 title: "Bezpieczniejsze logowanie i Manager, który pozostaje szybki pod obciążeniem"
-navTitle: "Bezpieczniejsze logowanie, stabilniej pod obciążeniem"
 description: "Wylogowanie i zmiana hasła obejmują teraz każde urządzenie, na którym trwa Twoja sesja. A gdy inny program zasypuje Managera żądaniami, osoby, które z niego korzystają, nie muszą już czekać."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Kopia logowania z laptopa"
   "Before": "Wcześniej"

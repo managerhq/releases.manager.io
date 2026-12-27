@@ -1,8 +1,7 @@
 ---
 title: "Popravljena firma otvara se odmah"
-navTitle: "Popravljena firma otvara se odmah"
 description: "Nakon što bi Manager nadogradio ili popravio datoteku firme, mogao je i dalje prikazivati staru grešku sve dok ga ne biste ponovo pokrenuli. Sada se firma jednostavno otvori."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Nadogradnja"
   "Corrupt Database": "Kompromitirana baza podataka"

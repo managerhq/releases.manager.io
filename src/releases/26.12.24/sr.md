@@ -1,8 +1,7 @@
 ---
 title: "Korisnička prava su sada bez ijedne pukotine"
-navTitle: "Korisnička prava bez pukotina"
 description: "Bezbednosno ažuriranje za poslovne subjekte sa više korisnika. Ograničenja koja postavite svakom korisniku sada se svaki put dodatno proveravaju, kojim god putem zahtev stigao do Managera."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Izbrisati"
   "Users": "Korisnici"

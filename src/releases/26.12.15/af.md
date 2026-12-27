@@ -1,8 +1,7 @@
 ---
 title: "Veiliger aanmeldings, en 'n Manager wat vinnig bly onder druk"
-navTitle: "Veiliger aanmeldings, bestendiger onder druk"
 description: "Wanneer jy uitteken of jou wagwoord verander, geld dit nou vir elke toestel waarop jy ingeteken is. En wanneer 'n ander program Manager met versoeke oorstroom, hoef die mense wat dit gebruik nie meer te wag nie."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "'n Kopie van die skootrekenaar se aanmelding"
   "Before": "Voorheen"

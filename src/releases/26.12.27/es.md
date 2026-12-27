@@ -1,8 +1,7 @@
 ---
 title: "No pierda de vista la mercancía que se movió antes de la factura"
-navTitle: "Mercancía sin facturar y estado de las órdenes"
 description: "Dos columnas nuevas muestran lo que usted entregó pero aún no facturó, y lo que recibió pero aún no le facturaron. Las órdenes tienen ahora un solo Estado, claro. Y las traducciones a 62 idiomas quedaron más ordenadas."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sillas (un artículo de inventario)"
   "10 hours of consulting": "10 horas de consultoría"

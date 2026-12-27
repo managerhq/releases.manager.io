@@ -1,8 +1,7 @@
 ---
 title: "Lagfært fyrirtæki opnast strax"
-navTitle: "Lagfært fyrirtæki opnast strax"
 description: "Eftir að Manager uppfærði eða lagfærði fyrirtækjaskrá gat gamla villan birst áfram þar til þú endurræstir forritið. Nú opnast fyrirtækið einfaldlega."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "Uppfæra"
   "Corrupt Database": "Spilltur gagnagrunnur"

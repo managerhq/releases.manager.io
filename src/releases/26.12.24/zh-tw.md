@@ -1,8 +1,7 @@
 ---
 title: "使用者權限現在滴水不漏"
-navTitle: "滴水不漏的使用者權限"
 description: "為有多位使用者的企業提供的安全性更新。您為每位使用者設定的限制，現在每次都會再核對一次，無論請求以什麼方式到達 Manager。"
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "刪除"
   "Users": "使用者"

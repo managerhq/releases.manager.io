@@ -1,8 +1,7 @@
 ---
 title: "Miamala yenye tarehe ya nyuma sasa inaonekana katika kila tarehe"
-navTitle: "Miamala ya tarehe ya nyuma, kila tarehe"
 description: "Kama uliingiza muamala wenye tarehe ya mapema kuliko chochote kilichokuwa tayari kwenye akaunti, masalio ya tarehe za katikati yangeweza kuukosa. Sasa ni sahihi katika kila tarehe."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Machi"
   "10 January": "10 Januari"

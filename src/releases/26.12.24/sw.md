@@ -1,8 +1,7 @@
 ---
 title: "Ruhusa za watumiaji sasa hazina mwanya"
-navTitle: "Ruhusa za watumiaji zisizo na mwanya"
 description: "Sasisho la usalama kwa biashara zenye mtumiaji zaidi ya mmoja. Mipaka unayomwekea kila mtumiaji sasa inakaguliwa mara mbili kila wakati, kwa njia yoyote ile ombi linapoifikia Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Futa"
   "Users": "Watumiaji"

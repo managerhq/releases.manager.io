@@ -1,8 +1,7 @@
 ---
 title: "登入更安全，Manager 在繁忙時依然暢順"
-navTitle: "登入更安全，繁忙時更穩定"
 description: "登出和更改密碼，現在會影響你登入過的每一部裝置。另外，當其他程式向 Manager 送來大量請求時，正在使用它的人不用再等。"
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "手提電腦登入的複本"
   "Before": "以前"

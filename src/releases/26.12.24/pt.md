@@ -1,8 +1,7 @@
 ---
 title: "As permissões dos utilizadores são agora à prova de falhas"
-navTitle: "Permissões de utilizador à prova de falhas"
 description: "Uma atualização de segurança para empresas com mais de um utilizador. Os limites que define para cada utilizador são agora verificados duas vezes, sempre, seja qual for a forma como um pedido chega ao Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Eliminar"
   "Users": "Usuários"

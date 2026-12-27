@@ -1,8 +1,7 @@
 ---
 title: "더 안전해진 로그인, 그리고 부하가 걸려도 빠른 Manager"
-navTitle: "더 안전한 로그인, 부하에도 안정적"
 description: "로그아웃과 암호 변경이 이제 로그인되어 있는 모든 기기에 적용됩니다. 그리고 다른 프로그램이 Manager에 요청을 한꺼번에 쏟아 보내도, Manager를 사용하는 사람들은 더 이상 기다리지 않아도 됩니다."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "노트북 로그인의 복사본"
   "Before": "이전"

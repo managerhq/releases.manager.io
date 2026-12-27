@@ -1,8 +1,7 @@
 ---
 title: "Els permisos d'usuari ara no tenen cap escletxa"
-navTitle: "Permisos d'usuari sense escletxes"
 description: "Una actualització de seguretat per a les empreses amb més d'un usuari. Els límits que fixeu per a cada usuari ara es comproven dues vegades, sempre, arribi com arribi una petició a Manager."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Esborrar"
   "Users": "Usuaris"

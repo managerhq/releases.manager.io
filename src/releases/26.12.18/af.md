@@ -1,8 +1,7 @@
 ---
 title: "Teruggedateerde inskrywings wys nou op elke datum"
-navTitle: "Teruggedateerde inskrywings op elke datum"
 description: "As jy 'n transaksie ingevoer het met 'n datum vroeër as enigiets wat reeds in 'n rekening was, kon balanse vir die datums tussenin dit mis. Hulle is nou op elke datum reg."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Maart"
   "10 January": "10 Januarie"

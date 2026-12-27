@@ -1,8 +1,7 @@
 ---
 title: "Jangan lagi kehilangan jejak barang yang bergerak sebelum fakturnya"
-navTitle: "Barang belum difakturkan dan status pesanan"
 description: "Dua kolom baru menunjukkan apa yang sudah Anda kirim tetapi belum difakturkan, dan apa yang sudah Anda terima tetapi fakturnya belum datang. Pesanan mendapat satu Status yang jelas. Dan terjemahan dalam 62 bahasa telah dirapikan."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kursi (persediaan barang)"
   "10 hours of consulting": "10 jam konsultasi"

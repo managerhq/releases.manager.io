@@ -1,8 +1,7 @@
 ---
 title: "Vnosi s starejšim datumom so zdaj upoštevani na vsak datum"
-navTitle: "Vnosi za nazaj na vsak datum"
 description: "Če ste vnesli knjižbo z datumom pred vsem, kar je že bilo na kontu, so jo lahko saldi za vmesne datume izpustili. Zdaj so pravilni na vsak datum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. marec"
   "10 January": "10. januar"

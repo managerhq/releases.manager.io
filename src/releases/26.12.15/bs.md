@@ -1,8 +1,7 @@
 ---
 title: "Sigurnije prijave i Manager koji ostaje brz pod opterećenjem"
-navTitle: "Sigurnije prijave, stabilniji pod opterećenjem"
 description: "Odjava i promjena lozinke sada vrijede na svakom uređaju na kojem ste prijavljeni. A kada neki drugi program zatrpa Manager zahtjevima, ljudi koji u njemu rade više ne moraju čekati."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Kopija prijave s laptopa"
   "Before": "Prije"

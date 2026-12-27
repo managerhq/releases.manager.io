@@ -1,8 +1,7 @@
 ---
 title: "Không bao giờ để sót hàng đã đi trước hóa đơn"
-navTitle: "Hàng chưa lập hóa đơn và tình trạng đơn hàng"
 description: "Hai cột mới cho thấy những gì bạn đã giao nhưng chưa lập hóa đơn, và những gì bạn đã nhận nhưng chưa được lập hóa đơn. Các đơn hàng có một Tình trạng rõ ràng duy nhất. Và bản dịch của 62 ngôn ngữ đã được dọn dẹp gọn gàng."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 chiếc ghế (một mục hàng tồn kho)"
   "10 hours of consulting": "10 giờ tư vấn"

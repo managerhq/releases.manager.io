@@ -1,8 +1,7 @@
 ---
 title: "Turvallisempi kirjautuminen ja Manager, joka pysyy nopeana kuormituksessakin"
-navTitle: "Turvallisempi kirjautuminen, vakaampi kuormituksessa"
 description: "Uloskirjautuminen ja salasanan vaihtaminen ulottuvat nyt jokaiseen laitteeseen, jolla olet kirjautuneena. Ja kun toinen ohjelma lähettää Managerille pyyntöjä tulvimalla, Manageria käyttävien ihmisten ei enää tarvitse odottaa."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Kopio kannettavan kirjautumisesta"
   "Before": "Ennen"

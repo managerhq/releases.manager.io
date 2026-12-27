@@ -1,8 +1,7 @@
 ---
 title: "Nepameskite iš akių prekių, kurios pajudėjo anksčiau už sąskaitą"
-navTitle: "Prekės be sąskaitos ir užsakymų būsena"
 description: "Du nauji stulpeliai rodo, ką pristatėte, bet dar neišrašėte sąskaitos, ir ką gavote, bet sąskaitos dar negavote. Užsakymai gauna vieną aiškią būseną. O vertimai 62 kalbomis buvo sutvarkyti."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 kėdžių (inventoriaus elementas)"
   "10 hours of consulting": "10 valandų konsultacijų"

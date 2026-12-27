@@ -1,8 +1,7 @@
 ---
 title: "Varnejša prijava in Manager, ki ostane hiter tudi pod obremenitvijo"
-navTitle: "Varnejša prijava, zanesljivejši pod obremenitvijo"
 description: "Odjava in sprememba gesla zdaj veljata za vsako napravo, na kateri ste prijavljeni. In ko drug program Manager zasuje z zahtevami, ljudem, ki ga uporabljajo, ni več treba čakati."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Kopija prijave s prenosnika"
   "Before": "Prej"

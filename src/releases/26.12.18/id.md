@@ -1,8 +1,7 @@
 ---
 title: "Entri bertanggal mundur kini muncul di setiap tanggal"
-navTitle: "Entri bertanggal mundur di setiap tanggal"
 description: "Jika Anda mencatat transaksi dengan tanggal yang lebih awal daripada semua transaksi yang sudah ada di sebuah akun, saldo untuk tanggal-tanggal di antaranya bisa tidak memuatnya. Kini saldo benar di setiap tanggal."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1 Maret"
   "10 January": "10 Januari"

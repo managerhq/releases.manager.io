@@ -1,8 +1,7 @@
 ---
 title: "Sessões mais seguras e um Manager que se mantém rápido sob carga"
-navTitle: "Sessões mais seguras, mais estável sob carga"
 description: "Terminar sessão e alterar a palavra-passe passam a ter efeito em todos os dispositivos onde tem sessão iniciada. E quando outro programa envia ao Manager uma enxurrada de pedidos, as pessoas que o estão a usar já não têm de esperar."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Uma cópia da sessão do portátil"
   "Before": "Antes"

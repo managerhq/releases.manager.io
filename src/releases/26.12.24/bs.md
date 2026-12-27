@@ -1,8 +1,7 @@
 ---
 title: "Korisničke dozvole sada su nepropusne"
-navTitle: "Nepropusne korisničke dozvole"
 description: "Sigurnosno ažuriranje za firme s više od jednog korisnika. Ograničenja koja postavite svakom korisniku sada se svaki put dodatno provjeravaju, kojim god putem zahtjev stigao do Managera."
-sourceHash: "ba3747cb1c78"
+sourceHash: "93a2a8faa6e4"
 labels:
   "Delete": "Izbriši"
   "Users": "Korisnici"

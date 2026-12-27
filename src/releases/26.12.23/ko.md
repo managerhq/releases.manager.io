@@ -1,8 +1,7 @@
 ---
 title: "복구한 비즈니스가 바로 열립니다"
-navTitle: "복구한 비즈니스가 바로 열림"
 description: "Manager가 비즈니스 파일을 업그레이드하거나 복구한 뒤에도, 다시 시작하기 전까지 이전 오류가 계속 표시될 수 있었습니다. 이제 비즈니스가 그냥 열립니다."
-sourceHash: "209551868144"
+sourceHash: "e2c65ddf8c4b"
 labels:
   "Upgrade": "업그레이드"
   "Corrupt Database": "손상된 데이터베이스"

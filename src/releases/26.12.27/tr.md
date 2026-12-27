@@ -1,8 +1,7 @@
 ---
 title: "Faturadan önce yola çıkan malların izini asla kaybetmeyin"
-navTitle: "Faturalanmamış mallar ve sipariş durumu"
 description: "İki yeni sütun, teslim ettiğiniz ama henüz faturalamadığınız ve teslim aldığınız ama henüz size faturalanmamış olan malları gösteriyor. Siparişler tek ve net bir Durum kazanıyor. 62 dildeki çeviriler de elden geçirildi."
-sourceHash: "c7ffec6f8009"
+sourceHash: "2f67c0d713d5"
 strings:
   "10 chairs (an inventory item)": "10 sandalye (bir envanter ürünü)"
   "10 hours of consulting": "10 saat danışmanlık"

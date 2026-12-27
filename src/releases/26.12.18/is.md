@@ -1,8 +1,7 @@
 ---
 title: "Færslur dagsettar aftur í tímann sjást nú á öllum dagsetningum"
-navTitle: "Færslur aftur í tímann á öllum dagsetningum"
 description: "Ef þú skráðir færslu með eldri dagsetningu en allt sem fyrir var á reikningi gat hana vantað í stöðuna á dagsetningunum þar á milli. Nú er staðan rétt á öllum dagsetningum."
-sourceHash: "eb3049252941"
+sourceHash: "705c55d47e04"
 strings:
   "1 March": "1. mars"
   "10 January": "10. janúar"

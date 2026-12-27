@@ -1,8 +1,7 @@
 ---
 title: "Login lebih aman, dan Manager tetap gesit saat sedang sibuk"
-navTitle: "Login lebih aman, tetap gesit saat sibuk"
 description: "Keluar dan mengganti kata sandi kini berlaku di semua perangkat tempat Anda masuk. Dan ketika program lain membanjiri Manager dengan permintaan, orang yang sedang memakainya tidak perlu lagi menunggu."
-sourceHash: "62fe0dbb7bfb"
+sourceHash: "61c35f61ac2b"
 strings:
   "A copy of the laptop's login": "Salinan login laptop"
   "Before": "Dulu"

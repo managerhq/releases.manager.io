@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+{#
+    Front matter read here:
+      title        shown as "<title> | Manager.io Releases"
+      description  meta description, plain text
+      noindex      keeps the page out of search engines and out of sitemap.xml
+      widgets      interactive examples used on the page: file names in public/js/widgets/ without ".js"
+#}
+{%- set pageTitle = (((version + ": ") if version else "") + title + " | " + site.name) if title else site.name %}
+{%- set pageUrl = site.url + page.url %}
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ pageTitle }}</title>
+    {%- if description %}
+    <meta name="description" content="{{ description }}">
+    {%- endif %}
+    {%- if noindex %}
+    <meta name="robots" content="noindex, follow">
+    {%- else %}
+    <link rel="canonical" href="{{ pageUrl }}">
+    <meta property="og:type" content="{{ 'article' if version else 'website' }}">
+    <meta property="og:site_name" content="{{ site.name }}">
+    <meta property="og:title" content="{{ title or site.name }}">
+    {%- if description %}
+    <meta property="og:description" content="{{ description }}">
+    {%- endif %}
+    <meta property="og:url" content="{{ pageUrl }}">
+    <meta property="og:image" content="{{ site.url }}{{ site.image }}">
+    {%- if released %}
+    <meta property="article:published_time" content="{{ released | isoDate }}">
+    {%- endif %}
+    <meta name="twitter:card" content="summary">
+    {%- endif %}
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+    <link rel="alternate" type="text/plain" title="All releases as plain text" href="/llms-full.txt">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/js/site.js" defer></script>
+    {%- if widgets %}
+    <script src="/js/widgets/kit.js" defer></script>
+    {%- for widget in widgets %}
+    <script src="/js/widgets/{{ widget }}.js" defer></script>
+    {%- endfor %}
+    {%- endif %}
+</head>
+<body class="flex min-h-screen flex-col bg-white text-slate-700 antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">Skip to content</a>
+    {% include "header.njk" %}
+    <main id="main" class="flex-auto">
+        {{ content | safe }}
+    </main>
+    {% include "footer.njk" %}
+</body>
+</html>

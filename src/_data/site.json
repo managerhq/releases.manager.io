@@ -1,0 +1,12 @@
+{
+  "name": "Manager.io Releases",
+  "tagline": "What changed in each version of Manager, and why.",
+  "legalName": "NGSoftware Pty Ltd",
+  "url": "https://releases.manager.io",
+  "image": "/apple-touch-icon.png",
+  "main": "https://www.manager.io",
+  "guides": "https://guides.manager.io",
+  "forum": "https://forum.manager.io",
+  "source": "https://github.com/managerhq/Manager",
+  "repository": "https://github.com/managerhq/releases.manager.io"
+}

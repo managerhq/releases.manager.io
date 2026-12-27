@@ -1,0 +1,16 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> A chronological account of what changed in each published version of Manager.io accounting software (desktop, server and cloud editions), and why. Newest first.
+
+Version numbers are dates: 26.12.27 was released on 27 December 2026. Each release describes behaviour as it was when that version came out. For how Manager works today, use the guides: {{ site.guides }}/llms.txt
+
+Every release is also available as Markdown: add `index.md` to its address. All releases in one file: {{ site.url }}/llms-full.txt
+
+## Releases
+
+{% for release in collections.releases %}- [{{ release.data.version }}: {{ release.data.title | safe }}]({{ site.url }}{{ release.url }}index.md) ({{ release.data.released | isoDate }}): {{ release.data.description | safe }}
+{% endfor %}

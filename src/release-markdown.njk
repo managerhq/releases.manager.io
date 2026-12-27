@@ -1,0 +1,16 @@
+---
+pagination:
+  data: collections.releases
+  size: 1
+  alias: release
+permalink: "{{ release.url }}index.md"
+eleventyExcludeFromCollections: true
+---
+# {{ release.data.version }}: {{ release.data.title | safe }}
+
+Released: {{ release.data.released | isoDate }}
+Source: {{ site.url }}{{ release.url }}
+
+{{ release.data.description | safe }}
+
+{{ release.rawInput | portable | safe }}

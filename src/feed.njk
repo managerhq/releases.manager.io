@@ -1,0 +1,25 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{#- Atom feed of the 20 newest releases, with the full text of each. #}
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.name }}</title>
+  <subtitle>{{ site.tagline }}</subtitle>
+  <link href="{{ site.url }}/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/"/>
+  <id>{{ site.url }}/</id>
+  <updated>{{ collections.releases[0].data.released | isoTime }}</updated>
+  <author><name>Manager.io</name></author>
+{%- for release in collections.releases.slice(0, 20) %}
+  <entry>
+    <title>{{ release.data.version }}: {{ release.data.title }}</title>
+    <link href="{{ site.url }}{{ release.url }}"/>
+    <id>{{ site.url }}{{ release.url }}</id>
+    <updated>{{ release.data.released | isoTime }}</updated>
+    <summary>{{ release.data.description }}</summary>
+    <content type="html">{{ release.content | absolute(site.url) }}</content>
+  </entry>
+{%- endfor %}
+</feed>
